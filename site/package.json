@@ -10,11 +10,12 @@
     "test": "vitest run",
     "lint": "eslint src && tsc --noEmit",
     "format": "prettier --write src .storybook",
-    "prebuild": "tsx src/lib/content.ts && npm run maps",
+    "prebuild": "tsx src/lib/content.ts && npm run assets",
     "maps": "tsx scripts/maps.ts",
-    "predev": "npm run maps",
-    "prestorybook": "npm run maps",
-    "prebuild-storybook": "npm run maps"
+    "predev": "npm run assets",
+    "prestorybook": "npm run assets",
+    "prebuild-storybook": "npm run assets",
+    "assets": "npm run maps && tsx scripts/search.ts"
   },
   "dependencies": {
     "@fontsource/anek-bangla": "^5.2.0",

@@ -11,3 +11,4 @@ playwright-report/
 .DS_Store
 *.log
 site/public/*.svg
+site/public/search.json

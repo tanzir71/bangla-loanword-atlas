@@ -1,0 +1,65 @@
+.palette {
+  max-height: 80dvh;
+  width: min(680px, 94vw);
+  padding: 0;
+  overflow: hidden;
+}
+.palette > div {
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  max-height: 80dvh;
+}
+.search-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 8px 12px 8px 20px;
+}
+.search-input input {
+  font-size: 18px;
+  flex: 1;
+  min-width: 0;
+}
+.palette p {
+  margin: 18px 16px 10px;
+}
+#search-results {
+  overflow: auto;
+}
+#search-results a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 12px;
+  gap: 16px;
+}
+#search-results a[aria-selected="true"] {
+  background: var(--well);
+}
+#search-results .meta {
+  white-space: nowrap;
+  color: var(--ink-2);
+}
+@media (max-width: 767px) {
+  dialog.palette {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    border-radius: 0;
+  }
+  .palette > div {
+    height: 100%;
+    max-height: none;
+  }
+  #search-results a {
+    padding: 12px 8px;
+  }
+  #search-results .meta {
+    font-size: 10px;
+  }
+}
