@@ -1,18 +1,34 @@
 # ধার - Bangla Loanword Atlas
 
-Explore the origins, meanings and journeys of 286 Bengali words and 85 phrases in Bangla script and phonetic English.
+[Open the atlas](https://tanzir71.github.io/bangla-loanword-atlas/) · [Phonetic English](https://tanzir71.github.io/bangla-loanword-atlas/latin/) · [A–Z index](https://tanzir71.github.io/bangla-loanword-atlas/bn/a-z/) · [Storybook](https://tanzir71.github.io/bangla-loanword-atlas/storybook/)
 
-The [loanword bank](data/bank.json) supplies the entries. Read [Sources and method](SOURCES.md) for coverage and limitations. Run `node scripts/build.mjs --check` to verify the bank without regenerating files.
+Explore the origins and meanings of 286 Bengali words and 85 phrases. Follow routes into Bangla on the map, browse 17 themes or search in either script with Ctrl+K or ⌘K. Try [নিলাম (nilam)](https://tanzir71.github.io/bangla-loanword-atlas/bn/word/w-nilam/) or [দম (dom)](https://tanzir71.github.io/bangla-loanword-atlas/latin/word/w-dom/).
+
+## Data and sources
+
+[The bank](data/bank.json) supplies entries and spellings. [Sources and method](SOURCES.md) explains the 314 sourced origins, four partly sourced origins and 53 unverified ones. The two longer stories and the language summaries are marked as drafts. Other entries show the recorded journey and shared language context. A component without its own entry appears as plain text.
+
+Run `node scripts/build.mjs --check` to validate the bank without writing files. The app reads the bank and [historical material](content/) at build time. Tests pin the totals and the build checks citations, related entries, theme examples and inline script pairs.
 
 ## Running the site
 
-Use Node.js 24 and run the following from `site/`.
+Use Node.js 24. From `site/`, run `npm ci` and `npm run dev`, then open [localhost:3000](http://localhost:3000/). Run `npm run storybook` for the component library on port 6006.
 
 ```sh
-npm ci
-npm run dev
+npm run lint
+npm test
+npm run build
+npm run check-links
+npm run build-storybook -- --output-dir out/storybook
+python -m http.server 8000 --directory out
 ```
 
-Open [localhost:3000](http://localhost:3000/). Run `npm run storybook` for the component library on port 6006. Use `npm run lint`, `npm test`, `npm run build` and `npm run build-storybook` to reproduce the checks.
+With that server running, install the test browser with `npx playwright install chromium --only-shell` and run `npm run accessibility -- --storybook` and `npm run visual` in another terminal. Screenshots go to `site/test-results/screenshots/`.
 
-Pull requests build downloadable, seven-day previews including Storybook. Extract the Actions artifact and run `python -m http.server` inside it to preview at [localhost:8000](http://localhost:8000/).
+## GitHub Pages
+
+Pushes to main build and publish the static export under `/bangla-loanword-atlas/`. Pull requests produce downloadable previews including Storybook. Extract the seven-day Actions artifact and run `python -m http.server` in it to preview the site locally.
+
+Every page is exported in both scripts. Neutral paths such as `/word/w-nilam/` serve Bangla HTML and honor a saved phonetic preference before paint. Direct `/bn/` and `/latin/` links select their respective editions. Choosing a script or adding `?script=latin` or `?script=bn` remembers it for a year in a cookie scoped to the project.
+
+GitHub Pages supplies no country header to client code and cannot run Next.js middleware. Visitors with no saved preference therefore receive the unknown-country default, Bangla. The atlas makes no geolocation requests and collects no IP addresses.

@@ -1,9 +1,13 @@
 name: Atlas
 on:
   pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,6 +17,7 @@ jobs:
     env:
       NEXT_TELEMETRY_DISABLED: 1
       STORYBOOK_DISABLE_TELEMETRY: 1
+      NEXT_PUBLIC_BASE_PATH: ${{ github.event_name != 'pull_request' && '/bangla-loanword-atlas' || '' }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -27,9 +32,33 @@ jobs:
       - run: npm run build
       - run: npm run check-links
       - run: npm run build-storybook -- --output-dir out/storybook
-      - uses: actions/upload-artifact@v4
+      - name: Save temporary preview
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
         with:
           name: atlas-preview
           path: site/out
           retention-days: 7
           include-hidden-files: true
+      - name: Package the static site
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site/out
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: pages
