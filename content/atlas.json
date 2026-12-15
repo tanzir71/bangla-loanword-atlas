@@ -1,0 +1,23 @@
+{
+  "hero": "[[ধার করা শব্দ|dhar kora shobdo]]",
+  "lead": "Every word Bangla borrowed, where it started, and the road it took to get here.",
+  "legend": [
+    "13th c. to 1837",
+    "1528 on"
+  ],
+  "origins": "Persian and Arabic make up three in four entries. Most of the Arabic arrived already dressed in Persian.",
+  "routes": "Each road brought a different kind of word: the court brought words for power and feeling, the ports brought things, the empire brought machines.",
+  "stories": {
+    "w-nilam": {
+      "road": "From a public notice to a Bengal auction",
+      "use": "Everyday, and harsh when it is about people",
+      "cousins": "The same Portuguese word, across Asia",
+      "sea": "carried by sea"
+    },
+    "w-dom": {
+      "road": "With the court, over land",
+      "use": "A strong hook, with two warnings",
+      "nearby": "Also from Persian, about the body"
+    }
+  }
+}
