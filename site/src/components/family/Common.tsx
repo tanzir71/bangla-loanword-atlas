@@ -30,6 +30,10 @@ export function ScriptText({
           >
             {r.text}
           </span>
+        ) : /[\u0100-\u02FF\u0300-\u036f\u1e00-\u1eff]/u.test(r.text) ? (
+          <span key={i} className="ipa">
+            {r.text}
+          </span>
         ) : (
           r.text
         ),
