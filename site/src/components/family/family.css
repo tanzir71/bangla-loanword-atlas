@@ -1,29 +1,39 @@
+@import "@fontsource/anek-odia/oriya-400.css";
+@import "@fontsource/anek-odia/oriya-500.css";
+@import "@fontsource/anek-devanagari/devanagari-400.css";
+@import "@fontsource/anek-devanagari/devanagari-500.css";
+@import "@fontsource/noto-sans-syloti-nagri/syloti-nagri-400.css";
+@import "@fontsource/noto-sans-tirhuta/tirhuta-400.css";
+@import "@fontsource/noto-sans-myanmar/myanmar-400.css";
+@import "@fontsource/noto-sans/latin-400.css";
+@import "@fontsource/noto-sans/latin-ext-400.css";
+
 [lang="as"] {
   font-family: var(--font-bn);
 }
 [lang="mai"] {
-  font-family: var(--family-deva, "Anek Devanagari"), sans-serif;
+  font-family: "Anek Devanagari", sans-serif;
 }
 [lang="or"] {
-  font-family: var(--family-odia, "Anek Odia"), sans-serif;
+  font-family: "Anek Odia", sans-serif;
 }
 [lang="syl"] {
-  font-family: var(--family-nagri, "Noto Sans Syloti Nagri"), sans-serif;
+  font-family: "Noto Sans Syloti Nagri", sans-serif;
 }
 [lang="shn"] {
-  font-family: var(--family-myanmar, "Noto Sans Myanmar"), sans-serif;
+  font-family: "Noto Sans Myanmar", sans-serif;
 }
 [lang="mai"].tirhuta {
-  font-family: var(--family-tirhuta, "Noto Sans Tirhuta"), sans-serif;
+  font-family: "Noto Sans Tirhuta", sans-serif;
 }
 .ipa,
 .family .ipa {
-  font-family: var(--family-ipa, "Noto Sans"), sans-serif;
+  font-family: "Noto Sans", sans-serif;
   line-height: 1.35;
 }
 .native-key {
   font:
-    400 14px/1.35 var(--family-ipa, "Noto Sans"),
+    400 14px/1.35 "Noto Sans",
     sans-serif;
   color: var(--ink-3);
 }

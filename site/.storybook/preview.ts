@@ -1,4 +1,3 @@
-import "./family-fonts.css";
 import "../src/app/globals.css";
 export default {
   globalTypes: {
