@@ -105,13 +105,13 @@ export function LanguageStrip() {
             key={f}
             href={"#wall-" + f}
             style={{ flex: groups[f].length, background: fill(f) }}
-            aria-label={languages[f].label + " " + groups[f].length}
+            aria-label={groups[f].length + " " + languages[f].label}
             onClick={() => pick(f)}
           >
             <FamilyTip family={f} />
             {i < 5 && (
               <span className="count">
-                <span className="t-en-h2">{groups[f].length}</span>
+                <span className="t-en-h2">{groups[f].length} </span>
                 <span className="meta">{languages[f].label}</span>
               </span>
             )}

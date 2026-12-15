@@ -93,7 +93,7 @@ function EntryHeader({ entry: e, story }: Props) {
             <Word entry={e} size="headword" />
           </h1>
           <div className="pronounce">
-            <Word entry={e} secondary size={s === "bn" ? "title" : "title"} />
+            <Word entry={e} secondary size="title" />
             {e.sing && <span className="meta">{sayIt(e, s)}</span>}
           </div>
           <p className="t-en-display">

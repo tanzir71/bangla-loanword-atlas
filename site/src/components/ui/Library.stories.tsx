@@ -109,3 +109,6 @@ InteractiveStates.play = async ({
 }: {
   canvasElement: HTMLElement;
 }) => canvasElement.querySelector("a")?.focus();
+
+MobileNavigation.parameters = { viewport: { defaultViewport: "mobile2" } };
+BottomBar.parameters = MobileNavigation.parameters;

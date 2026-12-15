@@ -470,3 +470,16 @@ body:has(dialog[open]) {
     min-height: 40px;
   }
 }
+@media (max-width: 767px) {
+  .sticky-bottom a.ink span:not(.icon) {
+    font-size: 12px;
+    white-space: normal;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .sticky-bottom a.ink {
+    height: auto;
+    min-height: 48px;
+    padding: 6px 12px;
+  }
+}

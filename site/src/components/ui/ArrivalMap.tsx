@@ -36,7 +36,7 @@ const positions: Record<string, number[]> = {
   english: [36, 14],
   dutch: [182, 40],
   Japanese: [754, 97],
-  Chinese: [688, 158],
+  Chinese: [688, 212],
   Malay: [640, 292],
   Greek: [232, 128],
 };
@@ -256,9 +256,7 @@ export function ArrivalMap({
                 className={"map-label " + (f === "other" ? "far" : "")}
                 style={{ ...pos(position), opacity: dim(f) }}
                 {...behavior(f)}
-                aria-label={
-                  (f === "other" ? key : languages[f].label) + " " + n
-                }
+                aria-label={small ? languages[f].label + " " + n : undefined}
               >
                 {f !== "other" && <Dot family={f} />}
                 {!small && (f === "other" ? key : languages[f].label)}
