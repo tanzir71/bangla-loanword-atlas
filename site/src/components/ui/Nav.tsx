@@ -1,4 +1,5 @@
 "use client";
+import { CommandPalette } from "./CommandPalette";
 import { useRef, useState } from "react";
 import { prevNextInTheme, total } from "../../lib/bank";
 import type { Entry, Script } from "../../lib/types";
@@ -171,6 +172,7 @@ export function Nav({ active, word }: { active?: string; word?: boolean }) {
       <a className="skip" href="#main">
         Skip to content
       </a>
+      <CommandPalette />
       <NavDesktop active={active} />
       <NavMobile active={active} word={word} />
     </>

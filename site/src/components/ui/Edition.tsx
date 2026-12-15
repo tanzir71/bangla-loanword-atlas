@@ -5,7 +5,9 @@ import { wordForm, langFor, opposite, inlineTokens } from "../../lib/script";
 import { pathFor } from "../../lib/paths";
 
 const Edition = createContext<Script>("bn");
-export const EditionProvider = Edition.Provider;
+export function EditionProvider({value,children}:{value:Script;children:React.ReactNode}) {
+  return <Edition.Provider value={value}>{children}</Edition.Provider>;
+}
 export const useEdition = () => useContext(Edition);
 export function useLink() {
   const script = useEdition();
