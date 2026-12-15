@@ -153,8 +153,15 @@ footer {
   flex-wrap: wrap;
   margin-top: 20px;
 }
-footer > p.meta {
+.foot-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
   margin-top: 40px;
+}
+.foot-bottom > p:first-child {
   max-width: 780px;
   font-size: 11px;
 }

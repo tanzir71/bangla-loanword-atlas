@@ -507,3 +507,15 @@ body:has(dialog[open]) {
     gap: 0 7px;
   }
 }
+
+.builder-credit a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.builder-credit a:hover {
+  color: var(--ink-2);
+}
