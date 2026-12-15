@@ -417,7 +417,7 @@ export function FamilyHub() {
     : [];
   return (
     <div className="wrap family">
-      <Nav />
+      <Nav active="Family" />
       <main id="main">
         <div className={"network-hero" + (selected ? " has-profile" : "")}>
           {selected && !mobile ? (

@@ -29,7 +29,7 @@ function Shell({ id, children }: { id: string; children: ReactNode }) {
     n = graph.node(id);
   return (
     <div className="wrap family">
-      <Nav />
+      <Nav active="Family" />
       <main id="main">
         <nav className="crumbs meta" aria-label="Breadcrumb">
           <a href={link("family/")}>family network</a> /{" "}

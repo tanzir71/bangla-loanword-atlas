@@ -148,6 +148,21 @@ try {
       for (const width of [1440, 1024, 768, 390]) {
         const url = edition + "/family/" + path;
         await open(url, width);
+        const menu = page.locator(
+          width < 768 ? ".mobile-links" : ".nav-desktop .sections",
+        );
+        assert.deepEqual(await menu.locator("a").allTextContents(), [
+          "Atlas",
+          "Family",
+          "Index",
+          "Sources",
+        ]);
+        const active = menu.locator('a[aria-current="page"]');
+        assert.equal(await active.textContent(), "Family");
+        assert.equal(
+          await active.evaluate((a) => a.href),
+          site + edition + "/family/",
+        );
         const name =
           edition +
           "-" +
@@ -165,10 +180,6 @@ try {
         if (!path) {
           assert.equal(await page.locator(".net-dot:visible").count(), 45);
           assert.equal(await page.locator(".list-rows button").count(), 45);
-          assert.equal(
-            await page.locator(".nav-desktop .sections a").count(),
-            3,
-          );
           if (width >= 768)
             assert.equal(
               await page
