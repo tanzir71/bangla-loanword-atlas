@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+storybook-static/
+*.tsbuildinfo
+next-env.d.ts
+.playwright/
+test-results/
+playwright-report/
+.env*
+.DS_Store
+*.log
