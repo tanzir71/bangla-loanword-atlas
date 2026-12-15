@@ -1,0 +1,266 @@
+{
+ "unicode-indic": {
+  "title": "Unicode Standard · South and Central Asia I",
+  "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/"
+ },
+ "unicode-nagri": {
+  "title": "Unicode · Syloti Nagri character chart",
+  "url": "https://www.unicode.org/charts/PDF/UA800.pdf"
+ },
+ "eia": {
+  "title": "Wikipedia · Eastern Indo-Aryan languages",
+  "url": "https://en.wikipedia.org/wiki/Eastern_Indo-Aryan_languages"
+ },
+ "bas": {
+  "title": "Wikipedia · Bengali–Assamese script",
+  "url": "https://en.wikipedia.org/wiki/Bengali%E2%80%93Assamese_script"
+ },
+ "asm": {
+  "title": "Wikipedia · Assamese language",
+  "url": "https://en.wikipedia.org/wiki/Assamese_language"
+ },
+ "rkt": {
+  "title": "Wikipedia · Rangpuri language",
+  "url": "https://en.wikipedia.org/wiki/Rangpuri_language"
+ },
+ "krnb": {
+  "title": "Wikipedia · KRNB lects (after Toulmin 2006, 2009)",
+  "url": "https://en.wikipedia.org/wiki/KRNB_lects"
+ },
+ "krds": {
+  "title": "Wikipedia · KRDS lects",
+  "url": "https://en.wikipedia.org/wiki/KRDS_lects"
+ },
+ "syl": {
+  "title": "Wikipedia · Sylheti language",
+  "url": "https://en.wikipedia.org/wiki/Sylheti_language"
+ },
+ "sylnagri": {
+  "title": "Wikipedia · Sylheti Nagri",
+  "url": "https://en.wikipedia.org/wiki/Sylheti_Nagri"
+ },
+ "gope16": {
+  "title": "Gope 2016 · The phonetics and phonology of Sylheti tonogenesis (IIT Guwahati thesis abstract)",
+  "url": "https://gyan.iitg.ac.in/bitstreams/fd451ed1-9d1a-4b4b-a19a-3cc690034114/download"
+ },
+ "gope14": {
+  "title": "Gope & Mahanta 2014 · Lexical tones in Sylheti (TAL 2014)",
+  "url": "https://www.isca-archive.org/tal_2014/gope14_tal.html"
+ },
+ "gope21": {
+  "title": "Gope 2021 · The phonetics of tone and voice quality interactions in Sylheti (Languages 6:154)",
+  "url": "https://doi.org/10.3390/languages6040154"
+ },
+ "mai": {
+  "title": "Wikipedia · Maithili language",
+  "url": "https://en.wikipedia.org/wiki/Maithili_language"
+ },
+ "mgram": {
+  "title": "Wikipedia · Maithili grammar",
+  "url": "https://en.wikipedia.org/wiki/Maithili_grammar"
+ },
+ "bhmm": {
+  "title": "Kumar et al. 2020 · Linguistic resources for Bhojpuri, Magahi and Maithili (arXiv 2004.13945)",
+  "url": "https://arxiv.org/abs/2004.13945"
+ },
+ "odia": {
+  "title": "Wikipedia · Odia language",
+  "url": "https://en.wikipedia.org/wiki/Odia_language"
+ },
+ "odscript": {
+  "title": "Wikipedia · Odia script",
+  "url": "https://en.wikipedia.org/wiki/Odia_script"
+ },
+ "odlit": {
+  "title": "Wikipedia · Odia literature",
+  "url": "https://en.wikipedia.org/wiki/Odia_literature"
+ },
+ "odtel": {
+  "title": "Pradhan 2019 · Influence of Dravidian, especially Telugu, on Odia (Shodhganga)",
+  "url": "http://hdl.handle.net/10603/281425"
+ },
+ "ahom": {
+  "title": "Wikipedia · Ahom language",
+  "url": "https://en.wikipedia.org/wiki/Ahom_language"
+ },
+ "ahomloans": {
+  "title": "Rasmeecharoen · Assamese loanwords in Tai Ahom (Liberal Arts journal, tci-thaijo)",
+  "url": "https://so03.tci-thaijo.org/index.php/liberalartsjournal/article/download/95648/74701/238239"
+ },
+ "bodo": {
+  "title": "Chainary & Basumatary · Word structure of Boro, Garo, Rabha, Dimasa and Kokborok (eScholarship)",
+  "url": "https://escholarship.org/content/qt9hs839n5/qt9hs839n5.pdf"
+ },
+ "garo": {
+  "title": "Wiktionary · kam (Garo)",
+  "url": "https://en.wiktionary.org/wiki/kam"
+ },
+ "wk-bozar": {
+  "title": "Wiktionary · বজাৰ (Assamese)",
+  "url": "https://en.wiktionary.org/wiki/%E0%A6%AC%E0%A6%9C%E0%A6%BE%E0%A7%B0"
+ },
+ "wk-hazar": {
+  "title": "Wiktionary · হাজাৰ (Assamese)",
+  "url": "https://en.wiktionary.org/wiki/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A7%B0"
+ },
+ "wk-sohor": {
+  "title": "Wiktionary · চহৰ (Assamese)",
+  "url": "https://en.wiktionary.org/wiki/%E0%A6%9A%E0%A6%B9%E0%A7%B0"
+ },
+ "wk-nilam": {
+  "title": "Wiktionary · নিলাম / ନିଲାମ",
+  "url": "https://en.wiktionary.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%AE"
+ },
+ "wk-bojaro": {
+  "title": "Wiktionary · ବଜାର (Odia)",
+  "url": "https://en.wiktionary.org/wiki/%E0%AC%AC%E0%AC%9C%E0%AC%BE%E0%AC%B0"
+ },
+ "wk-kitap": {
+  "title": "Wiktionary · किताप (Maithili)",
+  "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%A4%E0%A4%BE%E0%A4%AA"
+ },
+ "wk-ab": {
+  "title": "Wiktionary · ꠀꠛ (Sylheti)",
+  "url": "https://en.wiktionary.org/wiki/%EA%A0%80%EA%A0%9B"
+ },
+ "wk-fani": {
+  "title": "Wiktionary · ꠙꠣꠘꠤ (Sylheti)",
+  "url": "https://en.wiktionary.org/wiki/%EA%A0%99%EA%A0%A3%EA%A0%98%EA%A0%A4"
+ },
+ "bank": {
+  "title": "Loanword bank · data/bank.json",
+  "url": "data/bank.json"
+ },
+ "brief": {
+  "title": "Editorial · closeness ratings from the project brief",
+  "url": ""
+ },
+ "omni-as": {
+  "title": "Omniglot · Numbers in Assamese",
+  "url": "https://www.omniglot.com/language/numbers/assamese.htm"
+ },
+ "omni-syl": {
+  "title": "Omniglot · Numbers in Sylheti",
+  "url": "https://www.omniglot.com/language/numbers/sylheti.htm"
+ },
+ "omni-mai": {
+  "title": "Omniglot · Numbers in Maithili",
+  "url": "https://www.omniglot.com/language/numbers/maithili.htm"
+ },
+ "odnum": {
+  "title": "Wikipedia · Odia numerals",
+  "url": "https://en.wikipedia.org/wiki/Odia_numerals"
+ },
+ "asgram": {
+  "title": "Wikipedia · Assamese grammar",
+  "url": "https://en.wikipedia.org/wiki/Assamese_grammar"
+ },
+ "odgram": {
+  "title": "Wikipedia · Odia grammar",
+  "url": "https://en.wikipedia.org/wiki/Odia_grammar"
+ },
+ "omni-asp": {
+  "title": "Omniglot · Useful Assamese phrases",
+  "url": "https://www.omniglot.com/language/phrases/assamese.php"
+ },
+ "omni-maip": {
+  "title": "Omniglot · Useful Maithili phrases",
+  "url": "https://www.omniglot.com/language/phrases/maithili.php"
+ },
+ "omni-orp": {
+  "title": "Omniglot · Useful Odia phrases",
+  "url": "https://www.omniglot.com/language/phrases/oriya.php"
+ },
+ "swadesh": {
+  "title": "Wiktionary · Appendix: Indo-Aryan Swadesh lists",
+  "url": "https://en.wiktionary.org/wiki/Appendix:Indo-Aryan_Swadesh_lists"
+ },
+ "shan": {
+  "title": "Wikipedia · Shan language",
+  "url": "https://en.wikipedia.org/wiki/Shan_language"
+ },
+ "bank-editorial": {
+  "title": "Editorial · Bangla reference column written by the bank",
+  "url": ""
+ },
+ "telangana": {
+  "title": "India Code · Telangana Official Languages Act",
+  "url": "https://www.indiacode.nic.in/bitstream/123456789/8491/1/act_9_of_1966.pdf#page=2"
+ },
+ "profile-kamrupi": {
+  "title": "Wikipedia · Kamrupi dialects",
+  "url": "https://en.wikipedia.org/wiki/Kamrupi_dialects"
+ },
+ "profile-goalpariya": {
+  "title": "Wikipedia · Goalpariya dialects",
+  "url": "https://en.wikipedia.org/wiki/Goalpariya_dialects"
+ },
+ "profile-hajong": {
+  "title": "Virginia Phillips · Hajong Verbal Morphology, SIL Bangladesh",
+  "url": "https://www.silbangladesh.org/resources/archives/75129"
+ },
+ "profile-tai-ahom": {
+  "title": "Ministry of Culture, India · Text and Tradition, Tai Ahom manuscripts",
+  "url": "https://culture.gov.in/files/reports_documents/Book_Abstracts.pdf#page=72"
+ },
+ "profile-bodo": {
+  "title": "Assam Gazette · Official language ordinance, December 2020",
+  "url": "https://prsindia.org/files/bills_acts/bills_states/assam/2020/Ordinance%209%20of%202020%20Assam.pdf#page=2"
+ },
+ "profile-garo": {
+  "title": "Omniglot · Garo language and alphabet",
+  "url": "https://omniglot.com/writing/garo.htm"
+ },
+ "profile-khamti": {
+  "title": "Wikipedia · Khamti language",
+  "url": "https://en.wikipedia.org/wiki/Khamti_language"
+ },
+ "profile-dimasa": {
+  "title": "University of North Texas · Dimasa Language Resource",
+  "url": "https://digital.library.unt.edu/explore/collections/DLR/"
+ },
+ "profile-kokborok": {
+  "title": "Tripura Tribal Areas Autonomous District Council · Learn Kokborok",
+  "url": "https://tripura.gov.in/sites/default/files/Learn%20Kokborok%20Language%20Tripura%20Tribal%20Area%20Autonomous%20District%20Council.pdf#page=2"
+ },
+ "profile-rabha": {
+  "title": "U. V. Joseph · Rabha, International Institute for Asian Studies",
+  "url": "https://www.iias.asia/books/rabha"
+ },
+ "profile-surjapuri": {
+  "title": "The Indian Express · Surjapuri and Bajjika in Bihar",
+  "url": "https://indianexpress.com/article/explained/explained-culture/what-surjapuri-and-bajjika-dialects-and-why-bihar-govt-promoting-them-8174150/lite/"
+ },
+ "profile-rajbanshi-np": {
+  "title": "Tribhuvan University · Sociolinguistic survey of Rajbanshi and Tajpuriya",
+  "url": "https://portal.tu.edu.np/downloads/RajbansiandTajpuriya_2023_09_20_21_37_25.pdf#page=93"
+ },
+ "profile-kewat": {
+  "title": "Wikipedia · Kewat language",
+  "url": "https://en.wikipedia.org/wiki/Kewat_language"
+ },
+ "profile-bhojpuri": {
+  "title": "Wikipedia · Bhojpuri language",
+  "url": "https://en.wikipedia.org/wiki/Bhojpuri_language"
+ },
+ "profile-magahi": {
+  "title": "Prasad & Mukherjee · Magadhi / Magahi, Linguistic Survey of India, Bihar",
+  "url": "https://censusindia.gov.in/nada/index.php/catalog/45247/download/48954/LSI_BIHAR.pdf#page=519"
+ },
+ "profile-sambalpuri": {
+  "title": "Wikipedia · Sambalpuri language",
+  "url": "https://en.wikipedia.org/wiki/Sambalpuri_language"
+ },
+ "profile-desia": {
+  "title": "Wikipedia · Desia language",
+  "url": "https://en.wikipedia.org/wiki/Desia_language"
+ },
+ "profile-telugu": {
+  "title": "Unicode Standard · Telugu, section 12.7",
+  "url": "https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf#page=639"
+ },
+ "or-roman": {
+  "title": "Library of Congress · Odia romanization table",
+  "url": "https://www.loc.gov/catdir/cpso/romanization/odia-oriya.pdf"
+ }
+}

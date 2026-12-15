@@ -1,0 +1,654 @@
+{
+ "id": "maithili",
+ "name": "Maithili",
+ "native": {
+  "text": "मैथिली",
+  "script": "Deva",
+  "bn": "মৈথিলী",
+  "alt": {
+   "text": "𑒧𑒻𑒟𑒱𑒪𑒲",
+   "script": "Tirh",
+   "glyph": "tirh-name"
+  }
+ },
+ "iso": "mai",
+ "ipa": null,
+ "region": "Bihar, Nepal",
+ "scripts": "Devanagari (historically Tirhuta)",
+ "closeness": {
+  "phrase": "Moderate (shared Magadhan grammar)",
+  "levels": [
+   [
+    "",
+    3
+   ]
+  ],
+  "source": "brief"
+ },
+ "standfirst": "Maithili looks foreign on the page, written today in Devanagari, yet its grammar grows from the same Magadhan root as Bangla’s.",
+ "callout": null,
+ "mutual": [
+  "persian"
+ ],
+ "alike": [
+  [
+   "Magadhan root",
+   "Like Bangla, it descends from Magadhi Prakrit.",
+   [
+    "mai"
+   ]
+  ],
+  [
+   "Counting words",
+   "Numbers take classifiers, as they do in Bangla and Odia.",
+   [
+    "mgram"
+   ]
+  ],
+  [
+   "No gender in verbs",
+   "Verbs and pronouns don’t mark gender, as in Bangla.",
+   [
+    "mgram"
+   ]
+  ],
+  [
+   "A sister script",
+   "Its old script, Tirhuta, is closely related to the Bengali–Assamese script.",
+   [
+    "mai"
+   ]
+  ]
+ ],
+ "different": [
+  [
+   "Devanagari today",
+   "Officially written in Devanagari; Tirhuta was the main script until the 20th century.",
+   [
+    "mai"
+   ]
+  ],
+  [
+   "Layers of respect",
+   "Verbs carry an extensive system of honorifics.",
+   [
+    "mgram"
+   ]
+  ],
+  [
+   "Number goes unmarked",
+   "Grammatical number is not marked on the noun.",
+   [
+    "mgram"
+   ]
+  ],
+  [
+   "‘With’ sounds different",
+   "-e, -ẽ, sə̃ or dea, where Bangla uses -te or ke die.",
+   [
+    "eia"
+   ]
+  ],
+  [
+   "Across a border",
+   "The second most spoken language of Nepal.",
+   [
+    "mai"
+   ]
+  ]
+ ],
+ "script": {
+  "pairs": [
+   [
+    "Devanagari, today",
+    "মৈথিলী",
+    "मैथिली"
+   ],
+   [
+    "Tirhuta, until the 20th century",
+    "মৈথিলী",
+    "glyph:tirh-name"
+   ]
+  ],
+  "note": "Tirhuta, Bengali–Assamese and Odia are closely related scripts. Maithili moved to Devanagari in the 20th century.",
+  "sources": [
+   "mai"
+  ]
+ },
+ "words": [
+  [
+   "কিতাব",
+   "kitab",
+   "book",
+   "किताप",
+   "kitāp",
+   "",
+   [
+    "wk-kitap"
+   ],
+   "Both from Persian kitāb. Not in the bank yet."
+  ]
+ ],
+ "connections": [
+  "bhojpuri",
+  "magahi"
+ ],
+ "beyond": {},
+ "sources": [
+  "bank-editorial",
+  "bhmm",
+  "brief",
+  "eia",
+  "mai",
+  "mgram",
+  "omni-mai",
+  "omni-maip",
+  "wk-kitap"
+ ],
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "rows": [
+     {
+      "label": "speakers",
+      "value": "over 75 million, per Wikipedia; estimates vary widely",
+      "source": "mai"
+     },
+     {
+      "label": "status",
+      "value": "One of India’s 22 scheduled languages; provincial official language in Nepal",
+      "source": "mai"
+     },
+     {
+      "label": "branch",
+      "value": "Eastern Indo-Aryan · Bihari",
+      "source": "eia"
+     },
+     {
+      "label": "written in",
+      "value": "Devanagari (Tirhuta until the 20th century)",
+      "source": "mai"
+     }
+    ],
+    "sources": [
+     "eia",
+     "mai"
+    ]
+   },
+   {
+    "kind": "phrases",
+    "title": "say it",
+    "rows": [
+     {
+      "en": "Welcome",
+      "sister": {
+       "latin": "Swagatam"
+      }
+     },
+     {
+      "en": "Hello",
+      "sister": {
+       "text": "प्रनाम",
+       "latin": "Pranaam"
+      }
+     },
+     {
+      "en": "How are you?",
+      "sister": {
+       "latin": "Saab kushal mangal?"
+      }
+     },
+     {
+      "en": "I’m fine, thanks",
+      "sister": {
+       "latin": "Hum thik chhi"
+      }
+     },
+     {
+      "en": "What’s your name?",
+      "sister": {
+       "latin": "Anhake naam ki achhi?"
+      }
+     },
+     {
+      "en": "My name is …",
+      "sister": {
+       "latin": "Hamar naam … aichh"
+      }
+     },
+     {
+      "en": "Where are you from?",
+      "sister": {
+       "latin": "Aanha kat sa chhi?"
+      }
+     },
+     {
+      "en": "Good morning",
+      "sister": {
+       "latin": "Suprabhaat"
+      }
+     },
+     {
+      "en": "Goodbye",
+      "sister": {
+       "latin": "Alavidaa"
+      }
+     },
+     {
+      "en": "Sorry",
+      "sister": {
+       "latin": "Badd dukh bhel"
+      }
+     },
+     {
+      "en": "Please",
+      "sister": {
+       "latin": "Kripa karu"
+      }
+     },
+     {
+      "en": "Thank you",
+      "sister": {
+       "latin": "Dhanyabad"
+      }
+     },
+     {
+      "en": "Yes",
+      "sister": {
+       "text": "हँ",
+       "latin": "Hô"
+      }
+     },
+     {
+      "en": "No",
+      "sister": {
+       "latin": "Nai"
+      }
+     },
+     {
+      "en": "I don’t understand",
+      "sister": {
+       "latin": "Ham nai bujhali"
+      }
+     },
+     {
+      "en": "Help!",
+      "sister": {
+       "latin": "Kani madad karu!"
+      }
+     }
+    ],
+    "sources": [
+     "omni-maip"
+    ],
+    "bangla": "bangla-reference.phrases[en]",
+    "note": "Omniglot gives most Maithili phrases in romanization only"
+   },
+   {
+    "kind": "table",
+    "title": "question words",
+    "rows": [
+     {
+      "en": "who",
+      "bangla": {
+       "text": "কে",
+       "latin": "ke"
+      },
+      "sister": {
+       "text": "के",
+       "latin": "kē"
+      }
+     },
+     {
+      "en": "what",
+      "bangla": {
+       "text": "কী",
+       "latin": "ki"
+      },
+      "sister": {
+       "text": "की",
+       "latin": "kī"
+      }
+     },
+     {
+      "en": "whose",
+      "bangla": {
+       "text": "কার",
+       "latin": "kar"
+      },
+      "sister": {
+       "text": "ककर",
+       "latin": "kakar"
+      }
+     },
+     {
+      "en": "to whom",
+      "bangla": {
+       "text": "কাকে",
+       "latin": "kake"
+      },
+      "sister": {
+       "text": "ककरा",
+       "latin": "kakarā"
+      }
+     }
+    ],
+    "sources": [
+     "mgram",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "numbers",
+    "title": "numbers 1–10",
+    "rows": [
+     {
+      "n": 1,
+      "sister": {
+       "latin": "ek"
+      }
+     },
+     {
+      "n": 2,
+      "sister": {
+       "latin": "dū"
+      }
+     },
+     {
+      "n": 3,
+      "sister": {
+       "latin": "tīn"
+      }
+     },
+     {
+      "n": 4,
+      "sister": {
+       "latin": "cāri"
+      }
+     },
+     {
+      "n": 5,
+      "sister": {
+       "latin": "pãc"
+      }
+     },
+     {
+      "n": 6,
+      "sister": {
+       "latin": "cha:"
+      }
+     },
+     {
+      "n": 7,
+      "sister": {
+       "latin": "sāt"
+      }
+     },
+     {
+      "n": 8,
+      "sister": {
+       "latin": "āṭh"
+      }
+     },
+     {
+      "n": 9,
+      "sister": {
+       "latin": "náu"
+      }
+     },
+     {
+      "n": 10,
+      "sister": {
+       "latin": "dash"
+      }
+     }
+    ],
+    "sources": [
+     "omni-mai"
+    ]
+   },
+   {
+    "kind": "pronouns",
+    "title": "pronouns",
+    "rows": [
+     {
+      "en": "I",
+      "sister": {
+       "text": "हम",
+       "latin": "ham"
+      }
+     },
+     {
+      "en": "we",
+      "sister": {
+       "text": "अपना सभ",
+       "latin": "apnā sabh"
+      }
+     },
+     {
+      "en": "you",
+      "sister": {
+       "text": "तोँह",
+       "latin": "tō̃h"
+      }
+     },
+     {
+      "en": "you, polite",
+      "sister": {
+       "text": "अहाँ",
+       "latin": "ahā̃"
+      }
+     },
+     {
+      "en": "he, she",
+      "sister": {
+       "text": "से",
+       "latin": "sē"
+      }
+     },
+     {
+      "en": "they",
+      "sister": {
+       "text": "+ सभ",
+       "latin": "add sabh"
+      }
+     }
+    ],
+    "sources": [
+     "mgram"
+    ],
+    "note": "we: inclusive form. Plurals add सभ sabh."
+   },
+   {
+    "kind": "table",
+    "title": "the verb ‘tell’",
+    "rows": [
+     {
+      "en": "I tell",
+      "bangla": {
+       "text": "বলি",
+       "latin": "boli"
+      },
+      "sister": {
+       "text": "कही",
+       "latin": "kahī"
+      }
+     },
+     {
+      "en": "I told",
+      "bangla": {
+       "text": "বললাম",
+       "latin": "bollam"
+      },
+      "sister": {
+       "text": "कहली",
+       "latin": "kahalī"
+      }
+     },
+     {
+      "en": "I will tell",
+      "bangla": {
+       "text": "বলব",
+       "latin": "bolbo"
+      },
+      "sister": {
+       "text": "कहब",
+       "latin": "kahab"
+      }
+     }
+    ],
+    "sources": [
+     "mgram",
+     "bank-editorial"
+    ],
+    "note": "said to someone you address politely"
+   },
+   {
+    "kind": "rules",
+    "title": "saying no",
+    "rules": [
+     {
+      "rule": "न na",
+      "detail": "The negative word, like Bangla না: Ham nai bujhali ‘I don’t understand’."
+     }
+    ],
+    "sources": [
+     "mgram",
+     "omni-maip"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "case endings and postpositions",
+    "rows": [
+     {
+      "en": "doer (south)",
+      "bangla": null,
+      "sister": {
+       "text": "-एँ, ने",
+       "latin": "-ē̃, nē"
+      }
+     },
+     {
+      "en": "object, to",
+      "bangla": {
+       "text": "-কে",
+       "latin": "-ke"
+      },
+      "sister": {
+       "text": "केँ",
+       "latin": "kē̃"
+      }
+     },
+     {
+      "en": "with",
+      "bangla": {
+       "text": "দিয়ে",
+       "latin": "diye"
+      },
+      "sister": {
+       "text": "-एँ",
+       "latin": "-ē̃"
+      }
+     },
+     {
+      "en": "of",
+      "bangla": {
+       "text": "-র, -এর",
+       "latin": "-r, -er"
+      },
+      "sister": {
+       "text": "-अक, केर",
+       "latin": "-ak, kēr"
+      }
+     },
+     {
+      "en": "in",
+      "bangla": {
+       "text": "-এ, -তে",
+       "latin": "-e, -te"
+      },
+      "sister": {
+       "text": "-ए, मे",
+       "latin": "-ē, mē"
+      }
+     },
+     {
+      "en": "on",
+      "bangla": {
+       "text": "ওপরে",
+       "latin": "opore"
+      },
+      "sister": {
+       "text": "पर",
+       "latin": "par"
+      }
+     },
+     {
+      "en": "from",
+      "bangla": {
+       "text": "থেকে",
+       "latin": "theke"
+      },
+      "sister": {
+       "text": "सँ",
+       "latin": "sã̃"
+      }
+     }
+    ],
+    "sources": [
+     "mgram",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "plurals and respect",
+    "rules": [
+     {
+      "rule": "add सभ sabh",
+      "detail": "Number isn’t marked on the noun; [[सभ|सभ sabh]] after a word makes it plural: हम सभ ham sabh."
+     },
+     {
+      "rule": "many levels of respect",
+      "detail": "You: तोँह tō̃h (intimate), अहाँ ahā̃ (honorific), अपने apnē (formal)."
+     },
+     {
+      "rule": "no gender",
+      "detail": "Verbs and pronouns don’t mark gender, as in Bangla."
+     }
+    ],
+    "sources": [
+     "mgram"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "sounds",
+    "rules": [
+     {
+      "rule": "fricatives mostly in loans",
+      "detail": "Maithili’s fricatives turn up mainly in Sanskrit and Perso-Arabic words."
+     }
+    ],
+    "sources": [
+     "mgram"
+    ]
+   }
+  ],
+  "letters": {
+   "mode": "map",
+   "rule": "Generate from Unicode: the Bengali, Odia and Devanagari blocks are parallel (Odia = Bengali + 0x180, Devanagari = Bengali − 0x80). Show sister letter, Bangla letter, latin key."
+  },
+  "gaps": [
+   "everyday words",
+   "example sentences"
+  ]
+ },
+ "order": 4,
+ "prev": "sylheti",
+ "next": "odia",
+ "_status": "reviewed"
+}

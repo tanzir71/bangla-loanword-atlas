@@ -1,0 +1,42 @@
+{
+  "id": "rajbanshi-np",
+  "family": "Eastern Indo-Aryan",
+  "standfirst": "This profile follows Rajbanshi in Nepal’s southeastern lowlands. Its separate place on the map reflects the regional variety studied there.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "where",
+            "value": "Southeastern Terai, Nepal",
+            "source": "profile-rajbanshi-np"
+          },
+          {
+            "label": "districts",
+            "value": "Jhapa and Morang",
+            "source": "profile-rajbanshi-np"
+          },
+          {
+            "label": "survey",
+            "value": "Researchers studied Rajbanshi alongside Tajpuriya",
+            "source": "profile-rajbanshi-np"
+          }
+        ],
+        "sources": [
+          "profile-rajbanshi-np"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-rajbanshi-np"
+  ],
+  "_status": "sourced"
+}

@@ -1,0 +1,328 @@
+.family-header + .family-section {
+  margin-top: 80px;
+}
+.learn-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.learn-header p.t-en-small {
+  margin-top: 10px;
+}
+.learn-actions {
+  font: 500 13px/1.35 var(--font-sans);
+}
+.learn-actions button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.learn-mobile,
+.learn-tabs,
+.accordion-toggle {
+  display: none;
+}
+.learn {
+  gap: 16px;
+}
+.learn-header {
+  margin-bottom: 12px;
+}
+.masonry {
+  position: relative;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.cheat-panel {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-content: start;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.cheat-panel dl {
+  display: grid;
+  gap: 12px;
+}
+.cheat-panel dt,
+.cheat-head,
+.gap-cell {
+  font: 400 10px/1.4 var(--font-mono);
+  color: var(--ink-3);
+}
+.cheat-panel dt,
+.cheat-panel h4 {
+  margin-bottom: 4px;
+}
+.cheat-panel .citations {
+  margin-top: 6px;
+}
+.cheat-panel .citation {
+  font-size: 10px;
+}
+.cheat-row,
+.cheat-head {
+  display: grid;
+  grid-template-columns: minmax(0, 24.1%) repeat(2, minmax(0, 1fr));
+  column-gap: 12px;
+  align-items: start;
+}
+.cheat-row {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.cheat-head {
+  padding-bottom: 6px;
+}
+.cheat-row:last-child {
+  padding-bottom: 0;
+}
+.cheat-row > [role="rowheader"] {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.cheat-row > *,
+.cheat-head > *,
+.vocab-rows > div > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.form-text {
+  font-size: 16px;
+  line-height: 1.35;
+  display: block;
+}
+.form-key {
+  display: block;
+  color: var(--ink-3);
+  font-size: 11px;
+  line-height: 1.4;
+  margin-top: 2px;
+}
+.form-text:has(> [lang="syl"]),
+.form-text:has(> [lang="or"]) {
+  line-height: 1.55;
+}
+.cheat-table .t-ph-word {
+  font-size: 16px;
+}
+.pattern {
+  gap: 16px;
+  align-items: start;
+}
+.pattern .form-text {
+  font-size: 26px;
+}
+.pattern .form-key {
+  font-size: 14px;
+}
+.example {
+  font-size: 15px;
+}
+.letter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.letter-group > div {
+  width: 56px;
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink-3);
+  font-size: 13px;
+}
+.letter-group > div > span:first-child {
+  font-size: 28px;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.letter-group > div.inverse,
+.letter-group > div.inverse > span {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+.letter-group small {
+  font: 10px/1.4 var(--font-mono);
+}
+.vocab-rows {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.vocab-rows > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) repeat(2, minmax(0, 1.15fr));
+  align-items: baseline;
+  gap: 8px;
+  padding: 12px;
+  background: var(--paper);
+  border-radius: 8px;
+}
+@media (max-width: 1199px) {
+  .vocab-rows {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media screen and (max-width: 767px) {
+  .family-header + .family-section {
+    margin-top: 56px;
+  }
+  .learn-header {
+    gap: 14px;
+    margin-bottom: 0;
+  }
+  .learn-actions {
+    gap: 20px;
+  }
+  .learn-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 0;
+    background: var(--paper);
+  }
+  .learn-tabs .chip {
+    padding-inline: 11px;
+    font-size: 12px;
+  }
+  .learn-mobile {
+    display: block;
+  }
+  .learn,
+  .masonry {
+    gap: 12px;
+  }
+  .accordion-row:not(.open) .accordion-content {
+    display: none;
+  }
+  .accordion-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 16px 18px;
+    background: var(--surface);
+    font: 11px/1.45 var(--font-mono);
+    text-align: left;
+  }
+  .accordion-toggle > span:last-child {
+    font-size: 18px;
+    color: var(--ink-3);
+  }
+  .accordion-row.open .accordion-toggle {
+    border-radius: 16px 16px 0 0;
+    padding-bottom: 8px;
+  }
+  .accordion-row.open .cheat-panel {
+    border-radius: 0 0 16px 16px;
+    padding-top: 4px;
+  }
+  .accordion-row .cheat-panel > h3 {
+    display: none;
+  }
+  .cheat-panel {
+    padding: 18px;
+  }
+  .cheat-row,
+  .cheat-head {
+    grid-template-columns: 64px repeat(2, minmax(0, 1fr));
+  }
+  .long-labels :is(.cheat-row, .cheat-head) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 5px;
+  }
+  .long-labels [role="rowheader"] {
+    grid-column: 1/-1;
+  }
+  .long-labels .cheat-head > span:first-child {
+    display: none;
+  }
+  .vocab-rows {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vocab:not(.expanded) .vocab-rows > div:nth-child(n + 9) {
+    display: none;
+  }
+  .vocab button {
+    justify-self: start;
+  }
+}
+@page {
+  size: A4;
+  margin: 12mm;
+}
+@media print {
+  body:has(.learn) {
+    background: white;
+    print-color-adjust: exact;
+  }
+  .family:has(.learn) {
+    width: 100%;
+    padding: 0;
+  }
+  .family:has(.learn) > :not(main),
+  .family:has(.learn) main > :not(.learn),
+  .learn-actions,
+  .learn-tabs,
+  .accordion-toggle,
+  .learn-mobile {
+    display: none !important;
+  }
+  .family main .learn {
+    display: block;
+    margin: 0;
+  }
+  .learn .masonry {
+    display: block;
+    columns: 2;
+    column-gap: 12px;
+    height: auto !important;
+  }
+  .learn .accordion-row {
+    position: static !important;
+    width: auto !important;
+    break-inside: avoid;
+    margin-bottom: 12px;
+  }
+  .learn .cheat-panel {
+    display: block;
+    padding: 12px;
+  }
+  .learn .cheat-panel > * + * {
+    margin-top: 8px;
+  }
+  .learn .cheat-row {
+    padding: 5px 0;
+    break-inside: avoid;
+  }
+  .learn .cheat-row,
+  .learn .cheat-head {
+    column-gap: 9px;
+  }
+  .learn .cheat-row > *,
+  .learn .cheat-panel,
+  .learn .form-text {
+    font-size: 12px;
+  }
+  .learn .vocab-rows {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .learn .vocab-rows > div,
+  .learn .letter-group > div {
+    break-inside: avoid;
+  }
+}

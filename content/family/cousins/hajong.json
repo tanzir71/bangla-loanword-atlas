@@ -1,0 +1,42 @@
+{
+  "id": "hajong",
+  "family": "Eastern Indo-Aryan",
+  "standfirst": "Hajong belongs to the Bengali–Assamese group. Its speakers live on both sides of the border between India and Bangladesh.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "in India",
+            "value": "Assam and Meghalaya",
+            "source": "profile-hajong"
+          },
+          {
+            "label": "in Bangladesh",
+            "value": "Mymensingh and Netrokona districts",
+            "source": "profile-hajong"
+          },
+          {
+            "label": "branch",
+            "value": "Bengali–Assamese",
+            "source": "profile-hajong"
+          }
+        ],
+        "sources": [
+          "profile-hajong"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-hajong"
+  ],
+  "_status": "sourced"
+}

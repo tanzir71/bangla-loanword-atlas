@@ -1,0 +1,42 @@
+{
+  "id": "khamti",
+  "family": "Southwestern Tai",
+  "standfirst": "Khamti and Shan both connect to Bangla through Tai Ahom. Written Khamti also has a visible connection to Shan in the shapes of its letters.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "where",
+            "value": "India and Myanmar",
+            "source": "profile-khamti"
+          },
+          {
+            "label": "writing system",
+            "value": "Lik-Tai, also used by Tai Phake and Tai Aiton speakers",
+            "source": "profile-khamti"
+          },
+          {
+            "label": "letter shapes",
+            "value": "The script resembles northern Shan, with some differences",
+            "source": "profile-khamti"
+          }
+        ],
+        "sources": [
+          "profile-khamti"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-khamti"
+  ],
+  "_status": "sourced"
+}

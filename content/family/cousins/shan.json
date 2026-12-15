@@ -1,0 +1,108 @@
+{
+ "id": "shan",
+ "name": "Shan",
+ "degree": 3,
+ "native": {
+  "text": "ၵႂၢမ်းတႆး",
+  "script": "Mymr",
+  "latin": "kwam tai",
+  "gloss": "Tai language"
+ },
+ "iso": "shn",
+ "family": "Kra–Dai · Tai · Southwestern",
+ "standfirst": "Shan shares no words with Bangla in the bank. You are related through Tai Ahom, the language of the Ahom court, which took hundreds of words from Assamese.",
+ "path": [
+  "bangla",
+  "assamese",
+  "tai-ahom",
+  "shan"
+ ],
+ "mutual": [
+  "tai-ahom"
+ ],
+ "alsoThrough": {
+  "tai-ahom": [
+   "khamti"
+  ]
+ },
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "rows": [
+     {
+      "label": "speakers",
+      "value": "4.7 million (2017); Ethnologue 2019 gives 3.3 million",
+      "source": "shan"
+     },
+     {
+      "label": "where",
+      "value": "Mainly Shan State, Myanmar; also northern Thailand, Yunnan and Laos",
+      "source": "shan"
+     },
+     {
+      "label": "script",
+      "value": "Shan alphabet (Mon–Burmese)",
+      "source": "shan"
+     },
+     {
+      "label": "status",
+      "value": "Recognised minority language in Myanmar",
+      "source": "shan"
+     },
+     {
+      "label": "tones",
+      "value": "Five, plus a sixth used for emphasis",
+      "source": "shan"
+     }
+    ],
+    "sources": [
+     "shan"
+    ]
+   },
+   {
+    "kind": "compare",
+    "title": "compared with bangla",
+    "rows": [
+     {
+      "en": "family",
+      "bangla": "Indo-Aryan, Eastern",
+      "sister": "Kra–Dai, Southwestern Tai"
+     },
+     {
+      "en": "script",
+      "bangla": "Bengali–Assamese",
+      "sister": "Shan (Mon–Burmese)"
+     },
+     {
+      "en": "tones",
+      "bangla": "none",
+      "sister": "five, plus an emphatic sixth"
+     },
+     {
+      "en": "heartland",
+      "bangla": "Bengal",
+      "sister": "Shan State, Myanmar"
+     }
+    ],
+    "sources": [
+     "shan",
+     "bas"
+    ]
+   }
+  ],
+  "gaps": [
+   "numbers",
+   "pronouns",
+   "survival phrases"
+  ]
+ },
+ "sources": [
+  "shan",
+  "ahom",
+  "ahomloans",
+  "bas"
+ ],
+ "_status": "reviewed"
+}

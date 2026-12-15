@@ -1,0 +1,44 @@
+{
+  "id": "telugu",
+  "family": "Dravidian",
+  "standfirst": "The connection here comes from contact. Telugu has influenced Odia even though the two languages belong to different families.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "where",
+            "value": "Andhra Pradesh, India",
+            "source": "profile-telugu"
+          },
+          {
+            "label": "writing",
+            "value": "The Telugu script also serves some speakers of Gondi and Lambadi",
+            "source": "profile-telugu"
+          },
+          {
+            "label": "in Telangana",
+            "value": "State law designates Telugu an official language",
+            "source": "telangana"
+          }
+        ],
+        "sources": [
+          "profile-telugu",
+          "telangana"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-telugu",
+    "telangana"
+  ],
+  "_status": "sourced"
+}

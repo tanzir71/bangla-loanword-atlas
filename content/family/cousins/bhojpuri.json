@@ -1,0 +1,42 @@
+{
+  "id": "bhojpuri",
+  "family": "Indo-Aryan",
+  "standfirst": "Bhojpuri crosses the India–Nepal border. It connects to Bangla here through Maithili, with Magahi on the neighbouring branch.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "in India",
+            "value": "Eastern Uttar Pradesh, western Bihar and northwestern Jharkhand",
+            "source": "profile-bhojpuri"
+          },
+          {
+            "label": "in Nepal",
+            "value": "Parts of the Terai, including western Madhesh",
+            "source": "profile-bhojpuri"
+          },
+          {
+            "label": "writing",
+            "value": "Devanagari and Kaithi",
+            "source": "profile-bhojpuri"
+          }
+        ],
+        "sources": [
+          "profile-bhojpuri"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-bhojpuri"
+  ],
+  "_status": "sourced"
+}

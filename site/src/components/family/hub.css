@@ -1,0 +1,344 @@
+.hub-mobile,
+.family-row.hub-mobile {
+  display: none;
+}
+.network-hero {
+  display: grid;
+  grid-template-columns: minmax(300px, 380fr) minmax(0, 900fr);
+  align-items: start;
+  gap: 32px;
+  margin-top: 64px;
+}
+.network-intro {
+  padding-top: 34px;
+}
+.network-intro h1 {
+  margin: 14px 0 16px;
+  text-wrap: balance;
+}
+.degree-stats {
+  display: flex;
+  gap: 40px;
+  margin: 30px 0;
+}
+.network-intro .family-legend {
+  margin-bottom: 8px;
+}
+.hint {
+  margin-top: 24px;
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.explorer-toolbar {
+  margin: 24px 0 36px;
+}
+.find-language {
+  position: relative;
+  z-index: 3;
+}
+.find-language label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 10px 16px;
+}
+.find-language input {
+  font-size: 13px;
+  width: 120px;
+  min-width: 0;
+}
+.find-language input::placeholder {
+  color: var(--ink-3);
+}
+.language-results {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 5px);
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 8px;
+  width: 208px;
+  max-height: 240px;
+  overflow: auto;
+}
+.language-results > * {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  text-align: left;
+  border-radius: 8px;
+}
+.language-results button:hover {
+  background: var(--well);
+}
+.sister-grid,
+.cousin-grid,
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+.sister-card,
+.cousin-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: stretch;
+}
+.sister-card > div {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.sister-card .rating p,
+.cousin-card p {
+  line-height: 1.45;
+}
+.native-display {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 4px 0 10px;
+}
+.native-display .native-key {
+  display: block;
+  font-size: 12px;
+}
+.sister-card .rating p {
+  min-height: 3em;
+}
+.cousin-card {
+  gap: 16px;
+  justify-content: flex-start;
+}
+.cousin-card > div:last-child {
+  margin-top: auto;
+}
+.family-table {
+  table-layout: fixed;
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+}
+.family-table :is(td, th) {
+  padding: 20px 18px 20px 0;
+  text-align: left;
+  font-weight: 400;
+}
+.family-table tr + tr,
+.family-table tbody {
+  border-top: 1px solid var(--line);
+}
+.family-table th:last-child {
+  width: 29%;
+}
+.family-table .rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.family-table .rating p {
+  flex: 1 1 170px;
+}
+.method-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+}
+.method-grid h3 {
+  margin-bottom: 10px;
+}
+.list-rows {
+  padding: 0 16px;
+  background: var(--surface);
+  border-radius: 16px;
+}
+.list-rows button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  padding: 14px 0;
+  font-size: 15px;
+}
+.list-rows button + button {
+  border-top: 1px solid var(--line);
+}
+.list-rows button > span:first-of-type {
+  flex: 1;
+}
+.list-rows small {
+  display: block;
+  color: var(--ink-3);
+}
+.list-rows strong {
+  font-weight: 500;
+}
+.list-rows i {
+  width: 9px;
+  height: 9px;
+}
+@media (min-width: 768px) {
+  .connection-list:not(:focus-within) {
+    position: absolute;
+    width: min(500px, 90vw);
+    clip-path: inset(50%);
+    pointer-events: none;
+    left: 0;
+    top: 0;
+    margin: 0;
+  }
+  .connection-list:focus-within {
+    position: fixed;
+    z-index: 11;
+    inset: 10% 25%;
+    padding: 20px;
+    border-radius: 16px;
+    overflow: auto;
+    background: var(--surface);
+    margin: 0;
+  }
+  .network-intro h1 {
+    max-width: 310px;
+  }
+}
+@media (max-width: 1350px) {
+  .sister-card,
+  .cousin-card {
+    padding: 18px;
+  }
+  .native-display {
+    font-size: 34px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .network-hero {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .network-intro,
+  .profile-panel {
+    max-width: 720px;
+  }
+  .explorer {
+    width: 100%;
+    max-width: 900px;
+    justify-self: center;
+  }
+  .sister-grid,
+  .cousin-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .family-table {
+    font-size: 14px;
+  }
+  .method-grid {
+    gap: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .hub-mobile {
+    display: block;
+  }
+  .family-row.hub-mobile {
+    display: flex;
+  }
+  .hub-desktop,
+  .family-section.hub-desktop,
+  .list-rows .desktop-row {
+    display: none;
+  }
+  .network-hero {
+    display: block;
+    margin-top: 28px;
+  }
+  .network-intro {
+    padding: 0;
+  }
+  .network-intro h1 {
+    margin: 12px 0;
+  }
+  .degree-stats {
+    margin: 20px 0;
+    gap: 28px;
+  }
+  .degree-stats .t-en-stat {
+    font-size: 24px;
+  }
+  .explorer-toolbar {
+    margin: 24px 0 10px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .explorer-toolbar .family-row {
+    gap: 4px;
+  }
+  .explorer-toolbar .chip {
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+  .find-language label {
+    padding: 8px 10px;
+  }
+  .find-language input {
+    width: 94px;
+    font-size: 11px;
+  }
+  .find-language:focus-within input {
+    width: 124px;
+  }
+  .find-language:focus-within {
+    margin-left: auto;
+  }
+  .explorer > p {
+    font-size: 11px;
+    margin-top: 10px;
+  }
+  .sister-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .sister-card {
+    scroll-snap-align: start;
+    flex: 0 0 248px;
+  }
+  .cousin-grid,
+  .method-grid {
+    grid-template-columns: 1fr;
+  }
+  .cousin-grid:not(.all) > :nth-child(n + 3) {
+    display: none;
+  }
+  .method-grid {
+    gap: 22px;
+  }
+  .connection-list > button {
+    justify-self: start;
+  }
+  .cousin-card {
+    gap: 12px;
+  }
+  .network-hero.has-profile .network-intro > :not(.meta) {
+    display: none;
+  }
+  .has-profile .explorer-toolbar {
+    display: none;
+  }
+  .has-profile .network {
+    margin-top: 10px;
+  }
+  .has-profile .explorer > p {
+    display: none;
+  }
+  .has-profile {
+    min-height: 75vh;
+  }
+}

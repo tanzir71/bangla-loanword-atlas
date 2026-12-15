@@ -1,0 +1,44 @@
+{
+  "id": "tai-ahom",
+  "family": "Southwestern Tai",
+  "standfirst": "The Ahom court adopted Assamese. A written record in Tai Ahom also survives in Assam, including chronicles known as buranjis.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "where",
+            "value": "Assam, India",
+            "source": "profile-tai-ahom"
+          },
+          {
+            "label": "historical writing",
+            "value": "Buranjis record the past in handwritten chronicles",
+            "source": "profile-tai-ahom"
+          },
+          {
+            "label": "contact",
+            "value": "A study identifies 290 words borrowed from Assamese",
+            "source": "ahomloans"
+          }
+        ],
+        "sources": [
+          "profile-tai-ahom",
+          "ahomloans"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-tai-ahom",
+    "ahomloans"
+  ],
+  "_status": "sourced"
+}

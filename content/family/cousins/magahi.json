@@ -1,0 +1,42 @@
+{
+  "id": "magahi",
+  "family": "Indo-Aryan",
+  "standfirst": "The name Magahi recalls Magadha, the ancient kingdom centred south of the Ganges. You may also see this language called Magadhi.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "another name",
+            "value": "Magadhi",
+            "source": "profile-magahi"
+          },
+          {
+            "label": "region",
+            "value": "Bihar, India",
+            "source": "profile-magahi"
+          },
+          {
+            "label": "name history",
+            "value": "The name comes from Magadhi Prakrit",
+            "source": "profile-magahi"
+          }
+        ],
+        "sources": [
+          "profile-magahi"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-magahi"
+  ],
+  "_status": "sourced"
+}

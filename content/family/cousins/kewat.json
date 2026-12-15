@@ -1,0 +1,42 @@
+{
+  "id": "kewat",
+  "family": "Eastern Indo-Aryan",
+  "standfirst": "Kewat is also known as Kayort. The route to Bangla runs through Rajbongshi and the speech varieties descended from Proto-Kamta.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "another name",
+            "value": "Kayort",
+            "source": "profile-kewat"
+          },
+          {
+            "label": "where",
+            "value": "The Terai and nearby lowlands of southern Nepal",
+            "source": "profile-kewat"
+          },
+          {
+            "label": "branch",
+            "value": "Bengali–Assamese",
+            "source": "profile-kewat"
+          }
+        ],
+        "sources": [
+          "profile-kewat"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-kewat"
+  ],
+  "_status": "sourced"
+}

@@ -1,0 +1,629 @@
+{
+ "id": "sylheti",
+ "name": "Sylheti",
+ "native": {
+  "text": "ꠍꠤꠟꠐꠤ",
+  "script": "Sylo",
+  "glyph": "syl-name",
+  "bn": "সিলেটি"
+ },
+ "iso": "syl",
+ "ipa": null,
+ "region": "Sylhet, Barak Valley, Tripura",
+ "scripts": "Bengali, Sylheti Nagri",
+ "closeness": {
+  "phrase": "Moderate to high (distinct pronunciation)",
+  "levels": [
+   [
+    "",
+    3.5
+   ]
+  ],
+  "source": "brief"
+ },
+ "standfirst": "Most Sylheti speakers write standard Bangla, but the spoken language has its own sounds, its own tones and a script of its own.",
+ "callout": null,
+ "mutual": [
+  "persian"
+ ],
+ "alike": [
+  [
+   "Written in Bangla",
+   "Many speakers write standard Bengali and use it in formal settings, alongside spoken Sylheti.",
+   [
+    "syl"
+   ]
+  ],
+  [
+   "Close kin",
+   "Described both as a variety of Bengali and as a language of its own.",
+   [
+    "syl"
+   ]
+  ],
+  [
+   "Persian in common",
+   "A large number of Persian words came in after the conquest of Sylhet in 1303.",
+   [
+    "syl"
+   ]
+  ]
+ ],
+ "different": [
+  [
+   "A script of its own",
+   "Sylheti Nagri, used for puthi literature from about the 15th century.",
+   [
+    "sylnagri"
+   ]
+  ],
+  [
+   "Softer stops",
+   "p and k turn into fricatives: [phul] becomes [ɸul], ‘flower’.",
+   [
+    "gope16"
+   ]
+  ],
+  [
+   "Lost aspiration",
+   "[dhan] becomes [dan], ‘paddy’.",
+   [
+    "gope16"
+   ]
+  ],
+  [
+   "Tone",
+   "Pitch alone separates [dán] ‘paddy’ from [dàn] ‘donate’.",
+   [
+    "gope21"
+   ]
+  ],
+  [
+   "Hard to follow from the west",
+   "Grierson noted that eastern Sylheti was not intelligible to western Bengalis.",
+   [
+    "syl"
+   ]
+  ]
+ ],
+ "script": {
+  "pairs": [
+   [
+    "the name",
+    "সিলেটি",
+    "glyph:syl-name"
+   ],
+   [
+    "water",
+    "পানি",
+    "glyph:syl-fani"
+   ]
+  ],
+  "note": "Sylheti Nagri was used for puthi literature from about the 15th century; most speakers today write standard Bangla.",
+  "sources": [
+   "sylnagri",
+   "syl"
+  ]
+ },
+ "words": [
+  [
+   "আবহাওয়া",
+   "abohawa",
+   "weather",
+   "glyph:syl-ab",
+   "āb, water",
+   "w-abohawa",
+   [
+    "wk-ab"
+   ],
+   "Persian āb, ‘water’. Bangla keeps it only inside আবহাওয়া."
+  ],
+  [
+   "পানি",
+   "pani",
+   "water",
+   "glyph:syl-fani",
+   "fani",
+   "",
+   [
+    "wk-fani"
+   ],
+   "The p has softened to f."
+  ]
+ ],
+ "connections": [],
+ "beyond": {},
+ "sources": [
+  "bank-editorial",
+  "brief",
+  "gope14",
+  "gope16",
+  "gope21",
+  "omni-syl",
+  "rkt",
+  "syl",
+  "sylnagri"
+ ],
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "rows": [
+     {
+      "label": "speakers",
+      "value": "about 11 million",
+      "source": "syl"
+     },
+     {
+      "label": "status",
+      "value": "No official status in Bangladesh or India",
+      "source": "syl"
+     },
+     {
+      "label": "branch",
+      "value": "Eastern Indo-Aryan · Bengali–Assamese",
+      "source": "syl"
+     },
+     {
+      "label": "written in",
+      "value": "Bengali; Sylheti Nagri",
+      "source": "syl"
+     }
+    ],
+    "sources": [
+     "syl"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "read Bangla, say Sylheti",
+    "rules": [
+     {
+      "rule": "p and ph become f (ɸ)",
+      "detail": "[phul] → [ɸul] ‘flower’; পানি pani → fani"
+     },
+     {
+      "rule": "k becomes x",
+      "detail": "[kali] → [xali] ‘ink’; করা kora → xora ‘to do’"
+     },
+     {
+      "rule": "aspiration drops",
+      "detail": "[dhan] → [dan] ‘paddy’; [bhai] → [bai] ‘brother’"
+     },
+     {
+      "rule": "tone does the work",
+      "detail": "[dán] ‘paddy’ and [dàn] ‘donate’ differ only in pitch"
+     }
+    ],
+    "sources": [
+     "gope16",
+     "gope14",
+     "gope21",
+     "syl"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "question words",
+    "rows": [
+     {
+      "en": "who",
+      "bangla": {
+       "text": "কে",
+       "latin": "ke"
+      },
+      "sister": {
+       "text": "ꠇꠦ",
+       "latin": "xe, xegu, kigu"
+      }
+     },
+     {
+      "en": "whose",
+      "bangla": {
+       "text": "কার",
+       "latin": "kar"
+      },
+      "sister": {
+       "text": "ꠇꠣꠞ",
+       "latin": "xar, xegur"
+      }
+     },
+     {
+      "en": "to whom",
+      "bangla": {
+       "text": "কাকে",
+       "latin": "kake"
+      },
+      "sister": {
+       "text": "ꠇꠣꠞꠦ",
+       "latin": "kare"
+      }
+     },
+     {
+      "en": "which",
+      "bangla": {
+       "text": "কোন",
+       "latin": "kon"
+      },
+      "sister": {
+       "text": "ꠇꠥꠘ",
+       "latin": "kun"
+      }
+     },
+     {
+      "en": "what",
+      "bangla": {
+       "text": "কী",
+       "latin": "ki"
+      },
+      "sister": {
+       "text": "ꠇꠤꠔꠣ",
+       "latin": "kita"
+      }
+     }
+    ],
+    "sources": [
+     "syl",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "numbers",
+    "title": "numbers 1–10",
+    "rows": [
+     {
+      "n": 1,
+      "sister": {
+       "text": "ꠄꠇ",
+       "latin": "ex"
+      }
+     },
+     {
+      "n": 2,
+      "sister": {
+       "text": "ꠖꠥꠁ",
+       "latin": "dui"
+      }
+     },
+     {
+      "n": 3,
+      "sister": {
+       "text": "ꠔꠤꠘ",
+       "latin": "tin"
+      }
+     },
+     {
+      "n": 4,
+      "sister": {
+       "text": "ꠌꠣꠞ",
+       "latin": "sar"
+      }
+     },
+     {
+      "n": 5,
+      "sister": {
+       "text": "ꠙꠣꠌ",
+       "latin": "fas"
+      }
+     },
+     {
+      "n": 6,
+      "sister": {
+       "text": "ꠍꠄ",
+       "latin": "soe"
+      }
+     },
+     {
+      "n": 7,
+      "sister": {
+       "text": "ꠡꠣꠔ",
+       "latin": "shat"
+      }
+     },
+     {
+      "n": 8,
+      "sister": {
+       "text": "ꠀꠐ",
+       "latin": "aţ"
+      }
+     },
+     {
+      "n": 9,
+      "sister": {
+       "text": "ꠘꠄ",
+       "latin": "noe"
+      }
+     },
+     {
+      "n": 10,
+      "sister": {
+       "text": "ꠖꠡ",
+       "latin": "dosh"
+      }
+     }
+    ],
+    "sources": [
+     "omni-syl"
+    ]
+   },
+   {
+    "kind": "pronouns",
+    "title": "pronouns",
+    "rows": [
+     {
+      "en": "I",
+      "sister": {
+       "text": "ꠀꠝꠤ",
+       "latin": "ami (mui)"
+      }
+     },
+     {
+      "en": "we",
+      "sister": {
+       "text": "ꠀꠝꠞꠣ",
+       "latin": "amra"
+      }
+     },
+     {
+      "en": "you",
+      "sister": {
+       "text": "ꠔꠥꠝꠤ",
+       "latin": "tumi"
+      }
+     },
+     {
+      "en": "you, polite",
+      "sister": {
+       "text": "ꠀꠙꠘꠦ",
+       "latin": "afne"
+      }
+     },
+     {
+      "en": "he, she",
+      "sister": {
+       "text": "ꠢꠦ / ꠔꠣꠁ",
+       "latin": "he / tai"
+      }
+     },
+     {
+      "en": "they",
+      "sister": {
+       "text": "ꠔꠣꠞꠣ",
+       "latin": "tara"
+      }
+     }
+    ],
+    "sources": [
+     "syl"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "saying no",
+    "rules": [
+     {
+      "rule": "nae after the verb",
+      "detail": "The general negator follows the finite verb, as না does in Bangla."
+     },
+     {
+      "rule": "nai",
+      "detail": "Negates ‘there is’: like Bangla নেই."
+     },
+     {
+      "rule": "-na",
+      "detail": "Ending for the present and past perfect."
+     }
+    ],
+    "sources": [
+     "syl"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "case endings and postpositions",
+    "rows": [
+     {
+      "en": "doer",
+      "bangla": null,
+      "sister": {
+       "latin": "-e (Punom-e)"
+      }
+     },
+     {
+      "en": "of",
+      "bangla": {
+       "text": "-র, -এর",
+       "latin": "-r, -er"
+      },
+      "sister": {
+       "latin": "-or, -r (gusor, fuar)"
+      }
+     },
+     {
+      "en": "in, at",
+      "bangla": {
+       "text": "-এ, -তে",
+       "latin": "-e, -te"
+      },
+      "sister": {
+       "latin": "-o, -t (siloṭo)"
+      }
+     },
+     {
+      "en": "me (object)",
+      "bangla": {
+       "text": "আমাকে",
+       "latin": "amake"
+      },
+      "sister": {
+       "text": "ꠝꠞꠦ",
+       "latin": "more"
+      }
+     },
+     {
+      "en": "than",
+      "bangla": {
+       "text": "চেয়ে",
+       "latin": "cheye"
+      },
+      "sister": {
+       "text": "ꠕꠣꠇꠤ / ꠕꠘꠤ",
+       "latin": "táki, tóni"
+      }
+     },
+     {
+      "en": "like",
+      "bangla": {
+       "text": "মতো",
+       "latin": "moto"
+      },
+      "sister": {
+       "text": "ꠟꠣꠇꠣꠘ",
+       "latin": "laxan"
+      }
+     },
+     {
+      "en": "for",
+      "bangla": {
+       "text": "জন্য",
+       "latin": "jonno"
+      },
+      "sister": {
+       "text": "ꠟꠣꠉꠤ",
+       "latin": "lagi"
+      }
+     }
+    ],
+    "sources": [
+     "syl",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "plurals and counting words",
+    "rules": [
+     {
+      "rule": "-oxol for people",
+      "detail": "hikṛa-oxol ‘the students’"
+     },
+     {
+      "rule": "-guin, -gesin, -zuŗa for things",
+      "detail": "zuta-guin ‘the shoes’"
+     },
+     {
+      "rule": "measure words are required",
+      "detail": "gu, ṭa, xán in general; zon for people: bout-zon manush ‘many people’. Leaving them out is ungrammatical."
+     }
+    ],
+    "sources": [
+     "syl"
+    ]
+   },
+   {
+    "kind": "examples",
+    "title": "sentences",
+    "rows": [
+     {
+      "nagri": "ꠙꠥꠘꠝꠦ ꠜꠣꠔ ꠈꠞ",
+      "latin": "Punom-e bát xár",
+      "bangla": "পুনম ভাত খাচ্ছে",
+      "en": "Punom is eating rice"
+     },
+     {
+      "nagri": "ꠝꠤꠘꠣ ꠈꠥꠛ ꠌꠣꠟꠣꠇ",
+      "latin": "Mina xúb salax",
+      "bangla": "মিনা খুব চালাক",
+      "en": "Mina is very clever"
+     },
+     {
+      "nagri": "ꠇꠞꠤꠝ ꠞꠢꠤꠝꠞ ꠕꠘꠤ ꠟꠣꠝ꠆ꠙꠣ",
+      "latin": "Xorim Rohimor tóni lampa",
+      "bangla": "করিম রহিমের চেয়ে লম্বা",
+      "en": "Karim is taller than Rahim"
+     }
+    ],
+    "sources": [
+     "syl",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "verbs",
+    "rows": [
+     {
+      "en": "I do",
+      "bangla": {
+       "text": "আমি করি",
+       "latin": "ami kori"
+      },
+      "sister": {
+       "latin": "ami ~ mui xorí"
+      }
+     },
+     {
+      "en": "I am doing",
+      "bangla": {
+       "text": "আমি করছি",
+       "latin": "ami korchhi"
+      },
+      "sister": {
+       "latin": "ami ~ mui xoriar ~ xorram"
+      }
+     },
+     {
+      "en": "I did",
+      "bangla": {
+       "text": "আমি করলাম",
+       "latin": "ami korlam"
+      },
+      "sister": {
+       "latin": "ami ~ mui xorlam"
+      }
+     },
+     {
+      "en": "to eat",
+      "bangla": {
+       "text": "খাওয়া",
+       "latin": "khaoa"
+      },
+      "sister": {
+       "text": "ꠈꠣꠘꠤ",
+       "latin": "xani"
+      }
+     },
+     {
+      "en": "is eating",
+      "bangla": {
+       "text": "খাচ্ছে",
+       "latin": "khachchhe"
+      },
+      "sister": {
+       "text": "ꠈꠞ",
+       "latin": "xár"
+      }
+     }
+    ],
+    "sources": [
+     "rkt",
+     "syl",
+     "bank-editorial"
+    ]
+   }
+  ],
+  "letters": {
+   "mode": "nagri",
+   "rule": "27 consonants + 5 vowels of Syloti Nagri (U+A800–A82F), each with its Bangla counterpart by Unicode name (KO→ক … RRO→ড়, SO→শ, HO→হ)."
+  },
+  "gaps": [
+   "survival phrases",
+   "everyday words"
+  ]
+ },
+ "order": 3,
+ "prev": "rajbongshi",
+ "next": "maithili",
+ "_status": "reviewed"
+}

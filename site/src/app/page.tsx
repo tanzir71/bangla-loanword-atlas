@@ -1,3 +1,4 @@
+import { FamilyTeaser } from "../components/family/Teaser";
 import { WordWall } from "../components/sections/atlas/WordWall";
 import { ThemesGrid, Footer } from "../components/sections/atlas/End";
 import { Nav } from "../components/ui/Nav";
@@ -16,6 +17,7 @@ export default function Atlas() {
         <WaysIn />
         <WordWall />
         <ThemesGrid />
+        <FamilyTeaser />
       </main>
       <Footer />
     </div>
