@@ -7,9 +7,10 @@
     "build": "next build",
     "storybook": "cross-env NEXT_PRIVATE_LOCAL_WEBPACK=true storybook dev -p 6006 --no-open",
     "build-storybook": "cross-env NEXT_PRIVATE_LOCAL_WEBPACK=true storybook build --quiet",
-    "test": "vitest run --passWithNoTests",
+    "test": "vitest run",
     "lint": "eslint src && tsc --noEmit",
-    "format": "prettier --write src .storybook"
+    "format": "prettier --write src .storybook",
+    "prebuild": "tsx src/lib/content.ts"
   },
   "dependencies": {
     "@fontsource/anek-bangla": "^5.2.0",

@@ -1,0 +1,118 @@
+{
+  "id": "w-dom",
+  "status": "draft",
+  "checked": "2026-12-15",
+  "summary": "A Persian word for breath that came in with the court and grew a whole family of Bangla phrases.",
+  "glossHeadline": "breath",
+  "glossRest": "Also stamina, staying power, and the wind-up of a spring.",
+  "journey": [
+    {
+      "lang": "Persian",
+      "family": "persian",
+      "form": "دم",
+      "translit": "dam",
+      "gloss": "breath, moment",
+      "script": "fa",
+      "dir": "rtl",
+      "source": 1
+    },
+    {
+      "lang": "Bangla",
+      "family": null,
+      "form": "দম",
+      "translit": "dom",
+      "gloss": "breath",
+      "script": "bn",
+      "dir": "ltr",
+      "source": 1
+    }
+  ],
+  "chapters": [
+    {
+      "step": "13th century to 1837",
+      "title": "The language of the state",
+      "body": "For six centuries Persian was the language of government in Bengal: its courts, revenue offices, letters and poetry. Everyday Persian words like [[দম|dom]] settled into Bangla over that long contact.",
+      "mapLeg": "persian",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "step": "today",
+      "title": "One breath, many phrases",
+      "body": "Bangla built a whole family on [[দম|dom]], from [[এক দমে|ek dome]], in one breath, to [[পুরোদমে|purodome]], at full force.",
+      "mapLeg": null,
+      "sources": []
+    }
+  ],
+  "map": {
+    "variant": "crop-dom",
+    "route": "persian",
+    "pins": [
+      {
+        "place": "isfahan",
+        "label": "Persia",
+        "form": "دم",
+        "script": "fa"
+      },
+      {
+        "place": "delhi",
+        "label": "Delhi"
+      },
+      {
+        "place": "gaur",
+        "label": "Gaur",
+        "form": "দম",
+        "script": "bn"
+      }
+    ],
+    "indicator": "over land, with the court"
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Wiktionary · দম",
+      "detail": "Bangla দম from Persian dam",
+      "url": "https://en.wiktionary.org/wiki/%E0%A6%A6%E0%A6%AE#Bengali",
+      "usedFor": "origin, journey"
+    },
+    {
+      "n": 2,
+      "title": "Banglapedia · Persian",
+      "detail": "State language of Bengal from the early 13th century",
+      "url": "https://en.banglapedia.org/index.php/Persian",
+      "usedFor": "chapter 1"
+    },
+    {
+      "n": 3,
+      "title": "Wikipedia · Persian in the Indian subcontinent",
+      "detail": "Lost official status in 1837",
+      "url": "https://en.wikipedia.org/wiki/Persian_language_in_the_Indian_subcontinent",
+      "usedFor": "chapter 1"
+    }
+  ],
+  "related": {
+    "nearby": [
+      "w-jaan",
+      "w-sina",
+      "w-panja",
+      "w-bedom"
+    ]
+  },
+  "family": {
+    "_about": "Phrases whose loanword includes দম, picks first. Derived at build; listed here only to check the derivation.",
+    "ids": [
+      "p-dom-achhe",
+      "p-ek-dome",
+      "p-dom-dhore",
+      "p-dome-dome",
+      "p-purodome",
+      "p-dom-bondho",
+      "p-dom-neoa",
+      "p-dom-phata",
+      "p-dom-phurano",
+      "p-dom-phuray-na"
+    ]
+  }
+}

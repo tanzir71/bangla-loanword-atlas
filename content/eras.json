@@ -1,0 +1,99 @@
+{
+  "_about": "Bars on the Atlas timeline (axis 1200 to today). Label colour per fill: --on-ink inside persian, arabic and turkic bars; --ink inside portuguese and english bars; dutch puts its label outside, right of the bar, in --ink. A label that does not fit inside its bar also goes to the right.",
+  "axis": {
+    "from": 1200,
+    "to": 2026,
+    "ticksEvery": 100
+  },
+  "bars": [
+    {
+      "family": "persian",
+      "from": 1204,
+      "to": 1837,
+      "label": "Persian, language of the state"
+    },
+    {
+      "family": "portuguese",
+      "from": 1528,
+      "to": 1666,
+      "label": "Portuguese at Chittagong and Hooghly"
+    },
+    {
+      "family": "dutch",
+      "from": 1627,
+      "to": 1825,
+      "label": "Dutch at Pipli and Chinsurah"
+    },
+    {
+      "family": "english",
+      "from": 1757,
+      "to": 1947,
+      "label": "British rule"
+    }
+  ],
+  "waysIn": [
+    {
+      "id": "court",
+      "title": "By the court",
+      "years": "c. 1204–1837",
+      "families": [
+        "persian",
+        "arabic",
+        "turkic"
+      ],
+      "hero": "w-dom",
+      "also": [
+        "জবাব",
+        "খবর",
+        "হিসাব"
+      ],
+      "body": "Persian ran the courts, the revenue offices and the poetry for six centuries. Arabic and Turkic words mostly rode in on it."
+    },
+    {
+      "id": "sea",
+      "title": "By the sea",
+      "years": "1528–1825",
+      "families": [
+        "portuguese",
+        "dutch"
+      ],
+      "hero": "w-chabi",
+      "also": [
+        "জানালা",
+        "বালতি",
+        "তুরুপ"
+      ],
+      "body": "Traders at Chittagong, Hooghly and Chinsurah left names for what they handled: keys, windows, buckets, playing cards."
+    },
+    {
+      "id": "empire",
+      "title": "By the empire",
+      "years": "1757 on",
+      "families": [
+        "english"
+      ],
+      "hero": "w-istishon",
+      "also": [
+        "লণ্ঠন",
+        "ইঞ্জিন",
+        "হুইসেল"
+      ],
+      "body": "Railways, lanterns and engines came with British rule and kept their English names, reshaped to fit Bangla."
+    },
+    {
+      "id": "afield",
+      "title": "From further afield",
+      "years": "many routes",
+      "families": [
+        "other"
+      ],
+      "hero": "w-riksha",
+      "also": [
+        "সাম্পান",
+        "সুড়ঙ্গ",
+        "বুমেরাং"
+      ],
+      "body": "Some took long roads: [[রিকশা|riksha]] is Japanese by way of English, [[সুড়ঙ্গ|shurongo]] is Greek by way of Sanskrit."
+    }
+  ]
+}
