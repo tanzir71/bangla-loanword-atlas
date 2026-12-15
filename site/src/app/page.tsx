@@ -1,7 +1,18 @@
+import { Nav } from "../components/ui/Nav";
+import {
+  Hero,
+  LanguageStrip,
+  WaysIn,
+} from "../components/sections/atlas/Overview";
 export default function Atlas() {
   return (
-    <main>
-      <h1>Bangla Loanword Atlas</h1>
-    </main>
+    <div className="wrap">
+      <Nav />
+      <main id="main">
+        <Hero />
+        <LanguageStrip />
+        <WaysIn />
+      </main>
+    </div>
   );
 }

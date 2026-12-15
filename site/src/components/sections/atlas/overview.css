@@ -1,0 +1,337 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(390px, 440fr) minmax(0, 848fr);
+  gap: 24px;
+  padding-top: 72px;
+  align-items: start;
+}
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: start;
+}
+.intro .t-en-lead {
+  color: var(--ink-2);
+  max-width: 400px;
+}
+.intro .subtitle {
+  color: var(--ink-3);
+  font-size: 18px;
+}
+.stats {
+  display: flex;
+  gap: 36px;
+  padding-top: 8px;
+}
+.legend {
+  padding-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+.legend > div {
+  display: flex;
+  align-items: center;
+  color: var(--ink-2);
+  white-space: pre;
+}
+.legend > div > span:first-child {
+  display: flex;
+  gap: 3px;
+  margin-right: 12px;
+}
+.legend i {
+  width: 18px;
+  height: 4px;
+  border-radius: 2px;
+}
+.legend p {
+  font-size: 11px;
+}
+.section {
+  margin-top: 136px;
+}
+.glance {
+  padding-bottom: 100px;
+}
+.minor {
+  text-align: right;
+  margin: 28px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.minor a + a {
+  margin-left: 16px;
+}
+.strip {
+  display: flex;
+  gap: 2px;
+}
+.strip a {
+  height: 40px;
+  border-radius: 4px;
+  position: relative;
+}
+.strip .family-tip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 8px);
+  z-index: 2;
+  left: 0;
+}
+.strip .align-end .family-tip {
+  right: 0;
+  left: auto;
+}
+.strip a:is(:hover, :focus-visible) .family-tip {
+  display: block;
+}
+.strip .count {
+  position: absolute;
+  top: 84px;
+  display: grid;
+  white-space: nowrap;
+}
+.strip-list {
+  display: none;
+}
+.ways {
+  display: grid;
+  gap: 40px;
+}
+.timeline {
+  height: 196px;
+}
+.era {
+  position: relative;
+  height: 28px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.era a {
+  display: block;
+  white-space: nowrap;
+  padding: 0 10px;
+  font-size: 13px;
+  line-height: 28px;
+  font-weight: 500;
+}
+.era.persian a {
+  color: var(--on-ink);
+}
+.era:is(.dutch, .portuguese) a {
+  position: absolute;
+  left: 100%;
+  top: 0;
+}
+.era span {
+  font: 11px var(--font-mono);
+  margin-left: 8px;
+}
+.axis {
+  position: relative;
+  background: var(--line);
+  height: 1px;
+  margin-top: 20px;
+}
+.axis span {
+  position: absolute;
+  top: 4px;
+  font-size: 11px;
+}
+.axis span:before {
+  content: "";
+  width: 1px;
+  height: 6px;
+  position: absolute;
+  top: -4px;
+  left: -2px;
+  background: var(--ink-3);
+}
+.way-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.way-card {
+  padding: 28px;
+  min-height: 435px;
+  border-radius: 24px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.way-card p,
+.way-word .meta {
+  color: var(--ink-2);
+}
+.way-card > .meta {
+  margin-top: auto;
+  color: var(--ink-3);
+}
+.way-card .meta {
+  font-size: 11px;
+}
+.way-chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.way-chips .chip {
+  gap: 6px;
+  padding: 6px 11px;
+}
+.way-word {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+  align-self: start;
+}
+.way-word:hover > span:first-child,
+.more-words a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 1300px) {
+  .way-card {
+    padding: 20px;
+  }
+  .way-chips .chip {
+    padding: 6px 8px;
+  }
+  .stats {
+    gap: 24px;
+  }
+}
+@media (max-width: 1199px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .hero > .desktop {
+    max-width: 848px;
+  }
+  .way-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .way-card {
+    padding: 28px;
+  }
+  .era.dutch a {
+    white-space: normal;
+    line-height: 14px;
+    width: clamp(145px, 22vw, 280px);
+  }
+  .era.english a {
+    font-size: 12px;
+  }
+  .era.english span {
+    font-size: 10px;
+  }
+  .strip .count .meta {
+    font-size: 10px;
+  }
+  .section {
+    margin-top: 104px;
+  }
+}
+@media (max-width: 767px) {
+  .hero {
+    padding-top: 40px;
+    gap: 32px;
+  }
+  .intro {
+    gap: 16px;
+  }
+  .intro .t-en-lead,
+  .intro .subtitle {
+    font-size: 15px;
+  }
+  .stats {
+    padding-top: 4px;
+    gap: clamp(12px, 6vw, 32px);
+  }
+  .legend {
+    font-size: 11px;
+    gap: 7px;
+  }
+  .section {
+    margin-top: 80px;
+  }
+  .glance {
+    padding: 0;
+  }
+  .strip {
+    margin: 24px 0 12px;
+  }
+  .strip a {
+    height: 24px;
+  }
+  .strip a:after {
+    content: "";
+    position: absolute;
+    inset: -8px 0;
+  }
+  .strip .count,
+  .strip .family-tip {
+    display: none !important;
+  }
+  .strip-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 20px;
+    font-size: 13px;
+  }
+  .strip-list a {
+    min-height: 40px;
+  }
+  .ways {
+    gap: 24px;
+  }
+  .way-grid {
+    display: flex;
+    overflow: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0 -16px;
+    padding: 0 16px;
+    scrollbar-width: none;
+  }
+  .way-card {
+    flex: 0 0 272px;
+    min-height: 408px;
+    padding: 22px;
+    gap: 16px;
+    scroll-snap-align: center;
+  }
+  .way-card:first-child {
+    scroll-snap-align: start;
+    scroll-margin-left: 16px;
+  }
+  .way-card .chip {
+    font-size: 12px;
+    padding: 4px 7px;
+  }
+  .page-dots {
+    height: 16px;
+    display: flex;
+    align-items: center;
+  }
+  .page-dots button {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+  }
+  .page-dots button:before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 12px;
+    background: var(--land);
+  }
+  .page-dots button[aria-pressed="true"]:before {
+    background: var(--ink);
+    width: 18px;
+  }
+}

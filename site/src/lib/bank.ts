@@ -151,3 +151,4 @@ export function roadFor(e: Entry, story?: Story): Story["chapters"] {
     },
   ];
 }
+export { default as copy } from "../../../content/atlas.json";
