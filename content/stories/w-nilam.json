@@ -1,0 +1,272 @@
+{
+  "id": "w-nilam",
+  "status": "draft",
+  "checked": "2026-12-15",
+  "summary": "An Arabic word for a public notice became the Portuguese word for an auction, then sailed to the ports of Bengal with Portuguese traders.",
+  "journey": [
+    {
+      "lang": "Arabic",
+      "family": "arabic",
+      "form": "الإعلام",
+      "translit": "al-iʿlām",
+      "gloss": "notice, instruction",
+      "script": "ar",
+      "dir": "rtl",
+      "source": 2
+    },
+    {
+      "lang": "Portuguese",
+      "family": "portuguese",
+      "form": "leilão",
+      "translit": null,
+      "gloss": "auction",
+      "script": "pt",
+      "dir": "ltr",
+      "source": 2
+    },
+    {
+      "lang": "Bangla",
+      "family": null,
+      "form": "নিলাম",
+      "translit": "nilam",
+      "gloss": "auction",
+      "script": "bn",
+      "dir": "ltr",
+      "source": 1
+    }
+  ],
+  "chapters": [
+    {
+      "step": "01 · Arabic, in Iberia",
+      "title": "A word for a public notice",
+      "body": "In Arabic, al-iʿlām is a notice or an instruction. Portuguese borrowed it as leilão, and there it means an auction.",
+      "mapLeg": "leg1",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "step": "02 · Portuguese, by sea",
+      "title": "Carried to the ports of Bengal",
+      "body": "From 1528 Portuguese traders worked out of Chittagong, which they called Porto Grande, and later Hooghly. Bangla kept the names of what they bought, sold and built: [[চাবি|chabi]] from chave, [[জানালা|janala]] from janela, [[নিলাম|nilam]] from leilão.",
+      "mapLeg": "leg2",
+      "sources": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "step": "03 · Bangla",
+      "title": "Made to fit Bangla",
+      "body": "The opening l turned to n and the nasal -ão settled as -am. The same Portuguese word reached Hindi as नीलाम, Gujarati as લિલામ, Marathi as लिलाव and Malay as lelong.",
+      "mapLeg": "cousins",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "mapLegs": {
+    "leg1": {
+      "family": "arabic",
+      "waypoints": [
+        [
+          24.5,
+          44.5
+        ],
+        [
+          29.0,
+          38.0
+        ],
+        [
+          30.04,
+          31.24
+        ],
+        [
+          32.3,
+          20.0
+        ],
+        [
+          35.6,
+          4.0
+        ],
+        [
+          35.9,
+          -5.4
+        ],
+        [
+          37.0,
+          -8.6
+        ],
+        [
+          38.72,
+          -9.14
+        ]
+      ],
+      "precomputed": "routes.story-nilam.leg1"
+    },
+    "leg2": {
+      "family": "portuguese",
+      "waypoints": "lisbon + waypoints.sea_trunk + [20.6,91.0] + chittagong",
+      "precomputed": "routes.story-nilam.leg2"
+    }
+  },
+  "mapPins": [
+    {
+      "place": "arabia",
+      "label": "01",
+      "form": "الإعلام",
+      "script": "ar"
+    },
+    {
+      "place": "lisbon",
+      "label": "02",
+      "form": "leilão"
+    },
+    {
+      "place": "chittagong",
+      "label": "03",
+      "form": "নিলাম",
+      "script": "bn",
+      "note": "Chittagong · Porto Grande"
+    },
+    {
+      "place": "hooghly",
+      "note": "Hooghly · Porto Pequeno"
+    }
+  ],
+  "soundAlignment": {
+    "from": "leilão",
+    "to": "nilam",
+    "pairs": [
+      {
+        "a": "l",
+        "b": "n",
+        "changed": true,
+        "note": "the opening l is heard as n"
+      },
+      {
+        "a": "ei",
+        "b": "i",
+        "changed": true,
+        "note": "the diphthong flattens"
+      },
+      {
+        "a": "l",
+        "b": "l",
+        "changed": false,
+        "note": "kept"
+      },
+      {
+        "a": "ão",
+        "b": "am",
+        "changed": true,
+        "note": "the nasal ending settles as -am"
+      }
+    ],
+    "disclaimer": "A side-by-side of the two spellings, not a rule of Bangla sound change."
+  },
+  "cousins": [
+    {
+      "lang": "Hindi",
+      "form": "नीलाम",
+      "translit": "nīlām",
+      "script": "hi",
+      "place": "delhi"
+    },
+    {
+      "lang": "Urdu",
+      "form": "نیلام",
+      "translit": "nīlām",
+      "script": "ur",
+      "dir": "rtl",
+      "place": null
+    },
+    {
+      "lang": "Gujarati",
+      "form": "લિલામ",
+      "translit": "lilām",
+      "script": "gu",
+      "place": "ahmedabad"
+    },
+    {
+      "lang": "Marathi",
+      "form": "लिलाव",
+      "translit": "lilāv",
+      "script": "mr",
+      "place": "pune"
+    },
+    {
+      "lang": "Malay",
+      "form": "lelong",
+      "translit": null,
+      "script": "ms",
+      "place": "malacca"
+    },
+    {
+      "lang": "Indonesian",
+      "form": "lelang",
+      "translit": null,
+      "script": "id",
+      "place": null
+    }
+  ],
+  "cousinsNote": "From the descendants listed on the Wiktionary entry for leilão. These are not in the bank.",
+  "usage": {
+    "meaningLong": "A public sale where the highest bid wins. Heard at customs sales, land and property auctions, and in the news.",
+    "phrase": {
+      "bn": "নিলামে তোলা",
+      "translit": "nilame tola",
+      "gloss": "to put up for auction"
+    }
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Wiktionary · নিলাম",
+      "detail": "The Bangla word is borrowed from Portuguese leilão",
+      "url": "https://en.wiktionary.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%AE#Bengali",
+      "usedFor": "origin"
+    },
+    {
+      "n": 2,
+      "title": "Wiktionary · leilão",
+      "detail": "Portuguese, from Arabic al-iʿlām; descendants across Asia",
+      "url": "https://en.wiktionary.org/wiki/leil%C3%A3o",
+      "usedFor": "journey, cousins"
+    },
+    {
+      "n": 3,
+      "title": "Wikipedia · Portuguese settlement in Chittagong",
+      "detail": "Trading post from 1528, the Porto Grande of Bengal",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Chittagong",
+      "usedFor": "chapter 02"
+    },
+    {
+      "n": 4,
+      "title": "Banglapedia · Portuguese, The",
+      "detail": "The Portuguese in Bengal, at Chittagong and Satgaon",
+      "url": "https://en.banglapedia.org/index.php/Portuguese,_The",
+      "usedFor": "chapter 02"
+    }
+  ],
+  "related": {
+    "_about": "Curated for this story. Without it, use the default rules in 02-content-model.md §4.",
+    "sameRoad": [
+      "w-chabi",
+      "w-janala",
+      "w-balti",
+      "w-ispat",
+      "w-perek",
+      "w-almari"
+    ],
+    "sameRoute": [
+      "w-alkatra"
+    ],
+    "sameTheme": [
+      "w-hishab",
+      "w-ojon",
+      "w-nogod"
+    ]
+  }
+}

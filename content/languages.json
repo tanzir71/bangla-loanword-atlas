@@ -1,0 +1,232 @@
+{
+  "_about": "Language-level context. Every word page uses its family's entry here for the 'road' section when it has no story file. Counts are NOT stored here: derive them from data/bank.json. status 'draft' = written from the listed sources on 15 Dec 2026, needs a human read before publishing. Inline Bangla is written as [[বাংলা|latin]] tokens: the Bangla edition renders the left side, the phonetic edition the right.",
+  "order": [
+    "persian",
+    "arabic",
+    "portuguese",
+    "english",
+    "turkic",
+    "dutch",
+    "other"
+  ],
+  "stripOrder": [
+    "persian",
+    "arabic",
+    "portuguese",
+    "english",
+    "other",
+    "turkic",
+    "dutch"
+  ],
+  "families": {
+    "persian": {
+      "label": "Persian",
+      "native": "فارسی",
+      "nativeLang": "fa",
+      "dir": "rtl",
+      "road": "land",
+      "roadLabel": "by land, with the court",
+      "era": {
+        "from": 1204,
+        "to": 1837,
+        "label": "c. 1204–1837"
+      },
+      "summary": "Persian was the language of the state in Bengal from the early 13th century until 1837: its courts, revenue offices, letters and poetry. Everyday Persian words settled into Bangla over that long contact.",
+      "wallNote": "direct, as the language of the state",
+      "map": {
+        "origin": "isfahan",
+        "originLabel": "Persia",
+        "terminus": "gaur",
+        "route": "persian"
+      },
+      "status": "draft",
+      "sources": [
+        {
+          "title": "Banglapedia · Persian",
+          "url": "https://en.banglapedia.org/index.php/Persian",
+          "usedFor": "state language from the early 13th century"
+        },
+        {
+          "title": "Wikipedia · Persian language in the Indian subcontinent",
+          "url": "https://en.wikipedia.org/wiki/Persian_language_in_the_Indian_subcontinent",
+          "usedFor": "lost official status in 1837"
+        }
+      ]
+    },
+    "arabic": {
+      "label": "Arabic",
+      "native": "العربية",
+      "nativeLang": "ar",
+      "dir": "rtl",
+      "road": "land",
+      "roadLabel": "by land, mostly through Persian",
+      "era": {
+        "from": 1204,
+        "to": 1837,
+        "label": "with Persian"
+      },
+      "summary": "Most Arabic words in the bank reached Bangla already inside Persian. A handful came direct, through Islamic usage.",
+      "wallNote": "{viaPersian} of {total} entries came via Persian",
+      "map": {
+        "origin": "arabia",
+        "originLabel": "Arabia",
+        "terminus": "gaur",
+        "route": "arabic"
+      },
+      "status": "draft",
+      "sources": [
+        {
+          "title": "Bank data · origin.route",
+          "url": "../data/bank.json",
+          "usedFor": "counts of direct vs via Persian"
+        }
+      ]
+    },
+    "portuguese": {
+      "label": "Portuguese",
+      "native": "Português",
+      "nativeLang": "pt",
+      "dir": "ltr",
+      "road": "sea",
+      "roadLabel": "by sea, with the traders",
+      "era": {
+        "from": 1528,
+        "to": 1666,
+        "label": "1528–1666"
+      },
+      "summary": "Portuguese traders worked out of Chittagong, which they called Porto Grande, from 1528, and later out of Hooghly. Bangla kept many of their names for everyday things: keys, windows, buckets, cupboards.",
+      "wallNote": "by sea, through the ports, 1528 on",
+      "map": {
+        "origin": "lisbon",
+        "originLabel": "Lisbon",
+        "terminus": "chittagong",
+        "route": "portuguese"
+      },
+      "status": "draft",
+      "sources": [
+        {
+          "title": "Wikipedia · Portuguese settlement in Chittagong",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_Chittagong",
+          "usedFor": "1528–1666, Porto Grande"
+        },
+        {
+          "title": "Banglapedia · Portuguese, The",
+          "url": "https://en.banglapedia.org/index.php/Portuguese,_The",
+          "usedFor": "Portuguese at Chittagong and Satgaon"
+        }
+      ]
+    },
+    "english": {
+      "label": "English",
+      "native": "English",
+      "nativeLang": "en",
+      "dir": "ltr",
+      "road": "sea",
+      "roadLabel": "by sea, with the empire",
+      "era": {
+        "from": 1757,
+        "to": 1947,
+        "label": "1757–1947"
+      },
+      "summary": "English words came with the East India Company and then British rule: railways, lanterns, engines, police. Many were reshaped to fit Bangla, as station became [[ইস্টিশন|istishon]].",
+      "wallNote": "with British rule, 1757 on",
+      "map": {
+        "origin": "london",
+        "originLabel": "London",
+        "terminus": "calcutta",
+        "route": "english"
+      },
+      "status": "draft",
+      "sources": []
+    },
+    "dutch": {
+      "label": "Dutch",
+      "native": "Nederlands",
+      "nativeLang": "nl",
+      "dir": "ltr",
+      "road": "sea",
+      "roadLabel": "by sea, with the traders",
+      "era": {
+        "from": 1627,
+        "to": 1825,
+        "label": "1627–1825"
+      },
+      "summary": "The Dutch East India Company traded from Pipli from 1627 and from Chinsurah, beside Hooghly, until 1825. Every Dutch word in the bank comes from the card table.",
+      "wallNote": "all four are card-table words",
+      "map": {
+        "origin": "amsterdam",
+        "originLabel": "Amsterdam",
+        "terminus": "hooghly",
+        "route": "dutch"
+      },
+      "status": "draft",
+      "sources": [
+        {
+          "title": "Wikipedia · Dutch Bengal",
+          "url": "https://en.wikipedia.org/wiki/Dutch_Bengal",
+          "usedFor": "1627–1825, Pipli and Chinsurah"
+        }
+      ]
+    },
+    "turkic": {
+      "label": "Turkic",
+      "native": "Türkî",
+      "nativeLang": "tr",
+      "dir": "ltr",
+      "road": "land",
+      "roadLabel": "by land, through Persian",
+      "era": {
+        "from": 1204,
+        "to": 1837,
+        "label": "with Persian"
+      },
+      "summary": "The bank's Turkic words came through Persian, with the same courts and armies.",
+      "wallNote": "{viaPersian} of {total} entries came via Persian",
+      "map": {
+        "origin": "samarkand",
+        "originLabel": "Central Asia",
+        "terminus": "gaur",
+        "route": "turkic"
+      },
+      "status": "draft",
+      "sources": []
+    },
+    "other": {
+      "label": "Further afield",
+      "native": "21 languages",
+      "nativeLang": "en",
+      "dir": "ltr",
+      "road": "other",
+      "roadLabel": "many routes",
+      "era": null,
+      "summary": "Some words took long roads: [[রিকশা|riksha]] is Japanese by way of English, [[সুড়ঙ্গ|shurongo]] is Greek by way of Sanskrit, [[বুমেরাং|bumerang]] is Dharug by way of English.",
+      "wallNote": "Japanese, Chinese, Greek, Malay and more",
+      "map": {
+        "origin": null,
+        "terminus": "gaur",
+        "route": null
+      },
+      "status": "draft",
+      "sources": []
+    }
+  },
+  "otherOrigins": {
+    "_about": "Map pin for 'other' roots (origin.root string -> place key in assets/geo.json places). null = no pin.",
+    "Japanese": "tokyo",
+    "Chinese": "guangzhou",
+    "Greek": "athens",
+    "Malay": "malacca",
+    "Italian": "rome",
+    "French": "paris",
+    "Spanish": "madrid",
+    "Gujarati": "ahmedabad",
+    "Marathi": "mumbai",
+    "Hindustani (Hindi/Urdu)": "delhi",
+    "Hindustani": "delhi",
+    "Hindustani, Persian": "delhi",
+    "Hindustani, English": "delhi",
+    "Burmese or Persian": "yangon",
+    "Dharug (Australia)": null,
+    "Unsettled": null
+  }
+}
