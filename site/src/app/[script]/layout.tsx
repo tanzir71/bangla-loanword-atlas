@@ -1,5 +1,5 @@
 import { EditionProvider } from "../../components/ui/Edition";
-import type { Script } from "../../lib/types";
+
 export const dynamicParams = false;
 export const generateStaticParams = () => [
   { script: "bn" },
@@ -10,9 +10,11 @@ export default async function EditionLayout({
   params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ script: Script }>;
+  params: Promise<{ script: string }>;
 }) {
   return (
-    <EditionProvider value={(await params).script}>{children}</EditionProvider>
+    <EditionProvider value={(await params).script === "latin" ? "latin" : "bn"}>
+      {children}
+    </EditionProvider>
   );
 }
