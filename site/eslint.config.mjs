@@ -1,0 +1,6 @@
+import { FlatCompat } from '@eslint/eslintrc';
+const compat = new FlatCompat({baseDirectory: import.meta.dirname});
+export default [...compat.extends("next/core-web-vitals", "next/typescript"), {
+  // Static links work from a Pages subdirectory, even without hydration.
+  rules: { "@next/next/no-html-link-for-pages": "off" }
+}];
