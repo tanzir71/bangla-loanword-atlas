@@ -1,0 +1,42 @@
+{
+  "id": "garo",
+  "family": "Tibeto-Burman",
+  "standfirst": "One small word links Garo with Assamese. Garo speakers use kam for work, a borrowing from Assamese.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "where",
+            "value": "The Garo Hills in Meghalaya and parts of neighbouring states, as well as Bangladesh",
+            "source": "profile-garo"
+          },
+          {
+            "label": "education",
+            "value": "Garo is taught in primary schools in Meghalaya",
+            "source": "profile-garo"
+          },
+          {
+            "label": "writing",
+            "value": "Some writers in Bangladesh use a form of the Bengali alphabet",
+            "source": "profile-garo"
+          }
+        ],
+        "sources": [
+          "profile-garo"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-garo"
+  ],
+  "_status": "sourced"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kamrupi",
+  "family": "Eastern Indo-Aryan",
+  "standfirst": "Kamrupi and eastern Assamese share parts of their grammar. Their sound patterns can differ even where the two varieties have common roots.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "region",
+            "value": "Kamrup in Assam, India",
+            "source": "profile-kamrupi"
+          },
+          {
+            "label": "shared features",
+            "value": "Case endings and pronoun roots overlap with eastern Assamese",
+            "source": "profile-kamrupi"
+          },
+          {
+            "label": "sound change",
+            "value": "The cluster ks can become kh",
+            "source": "profile-kamrupi"
+          }
+        ],
+        "sources": [
+          "profile-kamrupi"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-kamrupi"
+  ],
+  "_status": "sourced"
+}

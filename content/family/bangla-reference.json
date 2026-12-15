@@ -1,0 +1,170 @@
+{
+ "_about": "Bangla column for every cheatsheet. Written by the bank (editorial), standard colloquial Bangla. Render the text in the Bangla edition and the latin in the phonetic edition.",
+ "source": "bank-editorial",
+ "phrases": {
+  "Hello": {
+   "text": "নমস্কার",
+   "latin": "nomoshkar"
+  },
+  "How are you?": {
+   "text": "আপনি কেমন আছেন?",
+   "latin": "apni kemon achhen?"
+  },
+  "I’m fine, thanks": {
+   "text": "আমি ভালো আছি, ধন্যবাদ",
+   "latin": "ami bhalo achhi, dhonnobad"
+  },
+  "What’s your name?": {
+   "text": "আপনার নাম কী?",
+   "latin": "apnar nam ki?"
+  },
+  "My name is …": {
+   "text": "আমার নাম …",
+   "latin": "amar nam …"
+  },
+  "Where are you from?": {
+   "text": "আপনি কোথা থেকে এসেছেন?",
+   "latin": "apni kotha theke eshechhen?"
+  },
+  "Pleased to meet you": {
+   "text": "আপনার সঙ্গে দেখা হয়ে ভালো লাগল",
+   "latin": "apnar shonge dekha hoye bhalo laglo"
+  },
+  "Good morning": {
+   "text": "সুপ্রভাত",
+   "latin": "suprobhat"
+  },
+  "Good night": {
+   "text": "শুভরাত্রি",
+   "latin": "shubhoratri"
+  },
+  "Goodbye": {
+   "text": "বিদায়",
+   "latin": "biday"
+  },
+  "Sorry": {
+   "text": "দুঃখিত",
+   "latin": "dukkhito"
+  },
+  "Please": {
+   "text": "অনুগ্রহ করে",
+   "latin": "onugroho kore"
+  },
+  "Thank you": {
+   "text": "ধন্যবাদ",
+   "latin": "dhonnobad"
+  },
+  "Yes": {
+   "text": "হ্যাঁ",
+   "latin": "hyã"
+  },
+  "No": {
+   "text": "না",
+   "latin": "na"
+  },
+  "I don’t understand": {
+   "text": "আমি বুঝতে পারছি না",
+   "latin": "ami bujhte parchhi na"
+  },
+  "How much is this?": {
+   "text": "এটার দাম কত?",
+   "latin": "etar dam koto?"
+  },
+  "Where’s the toilet?": {
+   "text": "টয়লেট কোথায়?",
+   "latin": "toilet kothay?"
+  },
+  "Help!": {
+   "text": "বাঁচাও!",
+   "latin": "bãchao!"
+  },
+  "Welcome": {
+   "text": "স্বাগতম",
+   "latin": "shagotom"
+  }
+ },
+ "numbers": [
+  {
+   "n": 1,
+   "text": "এক",
+   "latin": "ek"
+  },
+  {
+   "n": 2,
+   "text": "দুই",
+   "latin": "dui"
+  },
+  {
+   "n": 3,
+   "text": "তিন",
+   "latin": "tin"
+  },
+  {
+   "n": 4,
+   "text": "চার",
+   "latin": "char"
+  },
+  {
+   "n": 5,
+   "text": "পাঁচ",
+   "latin": "pãch"
+  },
+  {
+   "n": 6,
+   "text": "ছয়",
+   "latin": "chhoy"
+  },
+  {
+   "n": 7,
+   "text": "সাত",
+   "latin": "sat"
+  },
+  {
+   "n": 8,
+   "text": "আট",
+   "latin": "at"
+  },
+  {
+   "n": 9,
+   "text": "নয়",
+   "latin": "noy"
+  },
+  {
+   "n": 10,
+   "text": "দশ",
+   "latin": "dosh"
+  }
+ ],
+ "pronouns": [
+  {
+   "en": "I",
+   "text": "আমি",
+   "latin": "ami"
+  },
+  {
+   "en": "we",
+   "text": "আমরা",
+   "latin": "amra"
+  },
+  {
+   "en": "you",
+   "text": "তুমি",
+   "latin": "tumi"
+  },
+  {
+   "en": "you, polite",
+   "text": "আপনি",
+   "latin": "apni"
+  },
+  {
+   "en": "he, she",
+   "text": "সে",
+   "latin": "she"
+  },
+  {
+   "en": "they",
+   "text": "তারা",
+   "latin": "tara"
+  }
+ ]
+}

@@ -12,3 +12,4 @@ playwright-report/
 *.log
 site/public/*.svg
 site/public/search.json
+site/src/lib/family-pages.json

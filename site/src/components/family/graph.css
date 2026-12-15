@@ -1,0 +1,136 @@
+.network {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+}
+.network > svg,
+.ego > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.network.preview {
+  pointer-events: none;
+}
+.net-dot {
+  cursor: pointer;
+  outline: none;
+}
+.net-dot:focus-visible > circle:first-child {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.net-dot:focus-visible,
+.net-dot:hover {
+  opacity: 1;
+}
+.net-line,
+.net-dot > g,
+.net-dot circle {
+  transition: opacity 180ms;
+}
+.net-count,
+.ring-name {
+  font: 11px var(--font-mono);
+}
+.cluster-name {
+  font-size: 13px;
+}
+.net-native {
+  font-size: 13px;
+  font-weight: 400;
+}
+.net-self {
+  font-weight: 500;
+}
+.net-tip {
+  position: absolute;
+  transform: translate(-50%, calc(-100% - 18px));
+  pointer-events: none;
+  max-width: 50%;
+  width: max-content;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--on-ink);
+  padding: 7px 12px;
+  font: 12px/1.4 var(--font-sans);
+}
+.draw-path {
+  stroke-dasharray: 1;
+  animation: family-draw 300ms ease-out;
+}
+@keyframes family-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .network .net-line {
+    transition: opacity 180ms !important;
+  }
+  .draw-path {
+    animation: none;
+  }
+}
+.ego {
+  align-self: start;
+  display: grid;
+  gap: 16px;
+  max-width: 624px;
+  width: 100%;
+  align-content: center;
+  padding-top: 48px;
+}
+.family-legend span {
+  white-space: nowrap;
+}
+.ego figcaption {
+  color: var(--ink-2);
+}
+.ego a:hover text {
+  text-decoration: underline;
+}
+.compact-graph
+  :is(
+    .cluster-name,
+    .ring-name,
+    .net-native,
+    .net-dot:not(.net-sister, .selected) .net-label
+  ) {
+  display: none;
+}
+@media (max-width: 767px) {
+  .network
+    :is(
+      .cluster-name,
+      .ring-name,
+      .net-native,
+      .net-dot:not(.net-sister, .selected) .net-label
+    ) {
+    display: none;
+  }
+  .network .net-label text,
+  .compact-graph .net-label text {
+    font-size: 21px;
+  }
+  .network .net-self {
+    font-size: 35px;
+  }
+  .network .net-tip {
+    font-size: 11px;
+  }
+  .ego {
+    gap: 12px;
+    padding-top: 20px;
+  }
+  .ego .meta {
+    font-size: 10px;
+  }
+  .ego figcaption {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,1008 @@
+{
+ "id": "assamese",
+ "name": "Assamese",
+ "native": {
+  "text": "অসমীয়া",
+  "script": "Beng"
+ },
+ "iso": "as · asm",
+ "ipa": "[ɔxɔmija]",
+ "region": "Assam",
+ "scripts": "Bengali–Assamese",
+ "closeness": {
+  "phrase": "Very high (written); moderate (spoken)",
+  "levels": [
+   [
+    "written",
+    5
+   ],
+   [
+    "spoken",
+    3
+   ]
+  ],
+  "source": "brief"
+ },
+ "standfirst": "On the page, Assamese is almost Bangla: one alphabet, two letters apart. Read aloud, it is its own language, with sounds and verb endings Bangla doesn’t have.",
+ "callout": null,
+ "mutual": [
+  "rajbongshi"
+ ],
+ "alike": [
+  [
+   "One alphabet",
+   "Both use the Bengali–Assamese script, and the two alphabets are virtually identical.",
+   [
+    "bas"
+   ]
+  ],
+  [
+   "One branch",
+   "Both are Eastern Indo-Aryan languages, descended from Magadhi Prakrit.",
+   [
+    "eia"
+   ]
+  ],
+  [
+   "Same borrowed words",
+   "Persian reached both: [[বাজার|bajar]] is বজাৰ, [[হাজার|hajar]] is হাজাৰ, [[শহর|shohor]] is চহৰ.",
+   [
+    "wk-bozar",
+    "wk-hazar",
+    "wk-sohor"
+   ]
+  ]
+ ],
+ "different": [
+  [
+   "Two letters apart",
+   "Assamese writes r as ৰ rather than র, and has ৱ for w and v.",
+   [
+    "bas"
+   ]
+  ],
+  [
+   "ক্ষ is a letter",
+   "Assamese counts ক্ষ as a letter of its own, not a joined pair.",
+   [
+    "bas"
+   ]
+  ],
+  [
+   "A sound of its own",
+   "The velar fricative /x/, unusual in Eastern Indo-Aryan, is in the language’s own name: [ɔxɔmija].",
+   [
+    "asm"
+   ]
+  ],
+  [
+   "Its own verb endings",
+   "‘I do’ is moe korü̃ in Assamese and [[আমি করি|ami kori]] in Bangla.",
+   [
+    "rkt"
+   ]
+  ]
+ ],
+ "script": {
+  "pairs": [
+   [
+    "r",
+    "র",
+    "ৰ"
+   ],
+   [
+    "w, v",
+    "—",
+    "ৱ"
+   ],
+   [
+    "kṣa",
+    "ক্ষ",
+    "ক্ষ"
+   ],
+   [
+    "market",
+    "বাজার",
+    "বজাৰ"
+   ]
+  ],
+  "note": "Same letters almost throughout. Assamese adds ৰ and ৱ, and treats ক্ষ as a single letter.",
+  "sources": [
+   "bas"
+  ]
+ },
+ "words": [
+  [
+   "বাজার",
+   "bajar",
+   "market",
+   "বজাৰ",
+   "bozar",
+   "w-bajar",
+   [
+    "wk-bozar"
+   ]
+  ],
+  [
+   "হাজার",
+   "hajar",
+   "thousand",
+   "হাজাৰ",
+   "hazar",
+   "w-hajar",
+   [
+    "wk-hazar"
+   ]
+  ],
+  [
+   "শহর",
+   "shohor",
+   "city",
+   "চহৰ",
+   "sohor",
+   "w-shohor",
+   [
+    "wk-sohor"
+   ]
+  ],
+  [
+   "নিলাম",
+   "nilam",
+   "auction",
+   "নিলাম",
+   "nilam",
+   "w-nilam",
+   [
+    "wk-nilam"
+   ]
+  ]
+ ],
+ "connections": [
+  "kamrupi",
+  "goalpariya",
+  "hajong",
+  "tai-ahom",
+  "bodo",
+  "garo"
+ ],
+ "beyond": {
+  "tai-ahom": [
+   "shan",
+   "khamti"
+  ],
+  "bodo": [
+   "dimasa",
+   "kokborok",
+   "rabha"
+  ]
+ },
+ "sources": [
+  "ahom",
+  "ahomloans",
+  "asgram",
+  "asm",
+  "bank-editorial",
+  "bas",
+  "bodo",
+  "brief",
+  "eia",
+  "garo",
+  "omni-as",
+  "omni-asp",
+  "rkt",
+  "swadesh",
+  "wk-bozar",
+  "wk-hazar",
+  "wk-nilam",
+  "wk-sohor"
+ ],
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "rows": [
+     {
+      "label": "speakers",
+      "value": "15 million (first language, 2011)",
+      "source": "asm"
+     },
+     {
+      "label": "status",
+      "value": "Official language of Assam; one of India’s 22 scheduled languages",
+      "source": "asm"
+     },
+     {
+      "label": "branch",
+      "value": "Eastern Indo-Aryan · Bengali–Assamese",
+      "source": "eia"
+     },
+     {
+      "label": "written in",
+      "value": "Bengali–Assamese script",
+      "source": "bas"
+     }
+    ],
+    "sources": [
+     "asm",
+     "bas",
+     "eia"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "read it like Bangla, then adjust",
+    "rules": [
+     {
+      "rule": "স, শ, ষ are said x",
+      "detail": "সাত xat ‘seven’ · সহায় xôhay ‘help’ · সুপ্ৰভাত xuprôbhat"
+     },
+     {
+      "rule": "চ and ছ are said s",
+      "detail": "চাৰি sari ‘four’ · চকু soku ‘eye’ · ছয় soy ‘six’"
+     },
+     {
+      "rule": "র is written ৰ",
+      "detail": "বাজার → বজাৰ · হাজার → হাজাৰ"
+     },
+     {
+      "rule": "ৱ is a letter",
+      "detail": "Assamese writes w and v with ৱ, a letter Bangla lacks"
+     }
+    ],
+    "sources": [
+     "omni-as",
+     "omni-asp",
+     "asm",
+     "bas"
+    ]
+   },
+   {
+    "kind": "phrases",
+    "title": "say it",
+    "rows": [
+     {
+      "en": "Hello",
+      "sister": {
+       "text": "নমস্কাৰ",
+       "latin": "nômôskar"
+      }
+     },
+     {
+      "en": "How are you?",
+      "sister": {
+       "text": "আপুনি কেনে আছে?",
+       "latin": "apuni kene asse?"
+      }
+     },
+     {
+      "en": "What’s your name?",
+      "sister": {
+       "text": "আপোনাৰ নাম কি?",
+       "latin": "apûnar nam ki?"
+      }
+     },
+     {
+      "en": "My name is …",
+      "sister": {
+       "text": "মোৰ নাম …",
+       "latin": "mûr nam …"
+      }
+     },
+     {
+      "en": "Where are you from?",
+      "sister": {
+       "text": "আপুনি ক’ৰ পৰা আহিছে?",
+       "latin": "apuni kor pôra ahisse?"
+      }
+     },
+     {
+      "en": "Pleased to meet you",
+      "sister": {
+       "text": "আপোনাক লগ পাই ভাল লাগিল",
+       "latin": "apûnak lôg pai bhal lagil"
+      }
+     },
+     {
+      "en": "Good morning",
+      "sister": {
+       "text": "সুপ্ৰভাত",
+       "latin": "xuprôbhat"
+      }
+     },
+     {
+      "en": "Good night",
+      "sister": {
+       "text": "শুভৰাত্ৰি",
+       "latin": "xubhôratri"
+      }
+     },
+     {
+      "en": "Goodbye",
+      "sister": {
+       "text": "বিদায়",
+       "latin": "biday"
+      }
+     },
+     {
+      "en": "Sorry",
+      "sister": {
+       "text": "ক্ষমা কৰিব",
+       "latin": "khyôma kôribô"
+      }
+     },
+     {
+      "en": "Please",
+      "sister": {
+       "text": "অনুগ্ৰহ কৰি",
+       "latin": "ônugrôh kôri"
+      }
+     },
+     {
+      "en": "Thank you",
+      "sister": {
+       "text": "ধন্যবাদ",
+       "latin": "dhônyôbad"
+      }
+     },
+     {
+      "en": "I don’t understand",
+      "sister": {
+       "text": "মই বুজি নাপাওঁ",
+       "latin": "môi buzi napaû"
+      }
+     },
+     {
+      "en": "How much is this?",
+      "sister": {
+       "text": "ইয়াৰ দাম কিমান?",
+       "latin": "iyar dam kiman?"
+      }
+     },
+     {
+      "en": "Where’s the toilet?",
+      "sister": {
+       "text": "শৌচালয় ক’ত আছে?",
+       "latin": "xhôusalôy kot asse?"
+      }
+     },
+     {
+      "en": "Help!",
+      "sister": {
+       "text": "সহায়!",
+       "latin": "xôhay!"
+      }
+     }
+    ],
+    "sources": [
+     "omni-asp"
+    ],
+    "bangla": "bangla-reference.phrases[en]"
+   },
+   {
+    "kind": "numbers",
+    "title": "numbers 1–10",
+    "rows": [
+     {
+      "n": 1,
+      "sister": {
+       "text": "এক",
+       "latin": "ek"
+      }
+     },
+     {
+      "n": 2,
+      "sister": {
+       "text": "দুই",
+       "latin": "dui"
+      }
+     },
+     {
+      "n": 3,
+      "sister": {
+       "text": "তিনি",
+       "latin": "tini"
+      }
+     },
+     {
+      "n": 4,
+      "sister": {
+       "text": "চাৰি",
+       "latin": "sari"
+      }
+     },
+     {
+      "n": 5,
+      "sister": {
+       "text": "পাঁচ",
+       "latin": "pas"
+      }
+     },
+     {
+      "n": 6,
+      "sister": {
+       "text": "ছয়",
+       "latin": "soy"
+      }
+     },
+     {
+      "n": 7,
+      "sister": {
+       "text": "সাত",
+       "latin": "xat"
+      }
+     },
+     {
+      "n": 8,
+      "sister": {
+       "text": "আঠ",
+       "latin": "ath"
+      }
+     },
+     {
+      "n": 9,
+      "sister": {
+       "text": "ন",
+       "latin": "no"
+      }
+     },
+     {
+      "n": 10,
+      "sister": {
+       "text": "দহ",
+       "latin": "doh"
+      }
+     }
+    ],
+    "sources": [
+     "omni-as"
+    ]
+   },
+   {
+    "kind": "pronouns",
+    "title": "pronouns",
+    "rows": [
+     {
+      "en": "I",
+      "sister": {
+       "text": "মই",
+       "latin": "moi"
+      }
+     },
+     {
+      "en": "we",
+      "sister": {
+       "text": "আমি",
+       "latin": "ami"
+      }
+     },
+     {
+      "en": "you",
+      "sister": {
+       "text": "তুমি",
+       "latin": "tumi"
+      }
+     },
+     {
+      "en": "you, polite",
+      "sister": {
+       "text": "আপুনি",
+       "latin": "apuni"
+      }
+     },
+     {
+      "en": "he, she",
+      "sister": {
+       "text": "সি / তাই",
+       "latin": "xi / tai"
+      }
+     },
+     {
+      "en": "they",
+      "sister": {
+       "text": "সিহঁত",
+       "latin": "xihõt"
+      }
+     }
+    ],
+    "sources": [
+     "asgram"
+    ],
+    "note": "he, she and they: distal forms"
+   },
+   {
+    "kind": "table",
+    "title": "question words",
+    "rows": [
+     {
+      "en": "what",
+      "bangla": {
+       "text": "কী",
+       "latin": "ki"
+      },
+      "sister": {
+       "text": "কি",
+       "latin": "ki"
+      }
+     },
+     {
+      "en": "where",
+      "bangla": {
+       "text": "কোথায়",
+       "latin": "kothay"
+      },
+      "sister": {
+       "text": "ক’ত",
+       "latin": "kot"
+      }
+     },
+     {
+      "en": "how much",
+      "bangla": {
+       "text": "কত",
+       "latin": "koto"
+      },
+      "sister": {
+       "text": "কিমান",
+       "latin": "kiman"
+      }
+     },
+     {
+      "en": "from where",
+      "bangla": {
+       "text": "কোথা থেকে",
+       "latin": "kotha theke"
+      },
+      "sister": {
+       "text": "ক’ৰ পৰা",
+       "latin": "kor pôra"
+      }
+     }
+    ],
+    "sources": [
+     "omni-asp",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "the verb ‘eat’",
+    "rows": [
+     {
+      "en": "I eat",
+      "bangla": {
+       "text": "খাই",
+       "latin": "khai"
+      },
+      "sister": {
+       "latin": "khaü"
+      }
+     },
+     {
+      "en": "you eat",
+      "bangla": {
+       "text": "খাও",
+       "latin": "khao"
+      },
+      "sister": {
+       "latin": "khao"
+      }
+     },
+     {
+      "en": "I ate",
+      "bangla": {
+       "text": "খেলাম",
+       "latin": "khelam"
+      },
+      "sister": {
+       "latin": "khalü"
+      }
+     },
+     {
+      "en": "you ate",
+      "bangla": {
+       "text": "খেলে",
+       "latin": "khele"
+      },
+      "sister": {
+       "latin": "khali"
+      }
+     },
+     {
+      "en": "I had eaten",
+      "bangla": {
+       "text": "খেয়েছিলাম",
+       "latin": "kheyechhilam"
+      },
+      "sister": {
+       "latin": "khaisilü"
+      }
+     },
+     {
+      "en": "I will eat",
+      "bangla": {
+       "text": "খাব",
+       "latin": "khabo"
+      },
+      "sister": {
+       "latin": "kham"
+      }
+     },
+     {
+      "en": "you will eat",
+      "bangla": {
+       "text": "খাবে",
+       "latin": "khabe"
+      },
+      "sister": {
+       "latin": "khabi"
+      }
+     }
+    ],
+    "sources": [
+     "asgram",
+     "bank-editorial"
+    ],
+    "note": "you = familiar"
+   },
+   {
+    "kind": "rules",
+    "title": "saying no",
+    "rules": [
+     {
+      "rule": "n- goes before the verb",
+      "detail": "It takes the verb’s first vowel: tumi khelila ‘you played’ → tumi nekhelila ‘you didn’t play’."
+     },
+     {
+      "rule": "I don’t eat",
+      "detail": "nakhaü ~ nekhaü. Bangla puts না after the verb: খাই না."
+     },
+     {
+      "rule": "I don’t understand",
+      "detail": "মই বুজি নাপাওঁ, môi buzi napaû"
+     }
+    ],
+    "sources": [
+     "asgram",
+     "omni-asp"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "case endings",
+    "rows": [
+     {
+      "en": "doer (ergative)",
+      "bangla": null,
+      "sister": {
+       "text": "-এ",
+       "latin": "-e, -i"
+      }
+     },
+     {
+      "en": "object",
+      "bangla": {
+       "text": "-কে",
+       "latin": "-ke"
+      },
+      "sister": {
+       "text": "-অক",
+       "latin": "-(o)k"
+      }
+     },
+     {
+      "en": "of",
+      "bangla": {
+       "text": "-র, -এর",
+       "latin": "-r, -er"
+      },
+      "sister": {
+       "text": "-অৰ",
+       "latin": "-(o)r"
+      }
+     },
+     {
+      "en": "to",
+      "bangla": {
+       "text": "-কে",
+       "latin": "-ke"
+      },
+      "sister": {
+       "text": "-অলৈ",
+       "latin": "-(o)lói"
+      }
+     },
+     {
+      "en": "with",
+      "bangla": {
+       "text": "দিয়ে",
+       "latin": "diye"
+      },
+      "sister": {
+       "text": "-এৰে",
+       "latin": "-(e)re"
+      }
+     },
+     {
+      "en": "in, at",
+      "bangla": {
+       "text": "-এ, -তে",
+       "latin": "-e, -te"
+      },
+      "sister": {
+       "text": "-অত",
+       "latin": "-(o)t"
+      }
+     },
+     {
+      "en": "up to",
+      "bangla": {
+       "text": "পর্যন্ত",
+       "latin": "porjonto"
+      },
+      "sister": {
+       "text": "-অলৈকে",
+       "latin": "-(o)lóike"
+      }
+     }
+    ],
+    "sources": [
+     "asgram",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "plurals and counting words",
+    "rules": [
+     {
+      "rule": "-হঁত, -লোক, -সকল",
+      "detail": "Plural endings: তহঁত tohõt ‘you all (familiar)’, তোমালোক tümalük, তেখেতসকল tekhetxokol."
+     },
+     {
+      "rule": "zɔn, zɔni",
+      "detail": "People: zɔn for men, with respect; zɔni for women."
+     },
+     {
+      "rule": "tʊ, khɔn, dal",
+      "detail": "Things: tʊ for specific objects, khɔn for flat things, dal for long, round ones. Bangla uses -টা, -খানা, -জন."
+     }
+    ],
+    "sources": [
+     "asgram"
+    ]
+   },
+   {
+    "kind": "pattern",
+    "title": "sentence pattern",
+    "words": [
+     {
+      "text": "মোৰ",
+      "latin": "mûr",
+      "gloss": "my"
+     },
+     {
+      "text": "নাম",
+      "latin": "nam",
+      "gloss": "name"
+     },
+     {
+      "text": "…",
+      "latin": "",
+      "gloss": "…"
+     }
+    ],
+    "sources": [
+     "omni-asp"
+    ],
+    "equivalent": "মোৰ নাম … = আমার নাম …"
+   },
+   {
+    "kind": "vocab",
+    "title": "everyday words",
+    "rows": [
+     {
+      "en": "water",
+      "bangla": {
+       "text": "পানি",
+       "latin": "pani"
+      },
+      "sister": {
+       "text": "পানী",
+       "latin": "pani"
+      }
+     },
+     {
+      "en": "sun",
+      "bangla": {
+       "text": "সূর্য",
+       "latin": "shurjo"
+      },
+      "sister": {
+       "text": "বেলি",
+       "latin": "beli"
+      }
+     },
+     {
+      "en": "moon",
+      "bangla": {
+       "text": "চাঁদ",
+       "latin": "chãd"
+      },
+      "sister": {
+       "text": "জোন",
+       "latin": "zun"
+      }
+     },
+     {
+      "en": "night",
+      "bangla": {
+       "text": "রাত",
+       "latin": "rat"
+      },
+      "sister": {
+       "text": "ৰাতি",
+       "latin": "rati"
+      }
+     },
+     {
+      "en": "day",
+      "bangla": {
+       "text": "দিন",
+       "latin": "din"
+      },
+      "sister": {
+       "text": "দিন",
+       "latin": "din"
+      }
+     },
+     {
+      "en": "eye",
+      "bangla": {
+       "text": "চোখ",
+       "latin": "chokh"
+      },
+      "sister": {
+       "text": "চকু",
+       "latin": "soku"
+      }
+     },
+     {
+      "en": "hand",
+      "bangla": {
+       "text": "হাত",
+       "latin": "hat"
+      },
+      "sister": {
+       "text": "হাত",
+       "latin": "hat"
+      }
+     },
+     {
+      "en": "dog",
+      "bangla": {
+       "text": "কুকুর",
+       "latin": "kukur"
+      },
+      "sister": {
+       "text": "কুকুৰ",
+       "latin": "kukur"
+      }
+     },
+     {
+      "en": "fish",
+      "bangla": {
+       "text": "মাছ",
+       "latin": "machh"
+      },
+      "sister": {
+       "text": "মাছ",
+       "latin": "mas"
+      }
+     },
+     {
+      "en": "tree",
+      "bangla": {
+       "text": "গাছ",
+       "latin": "gachh"
+      },
+      "sister": {
+       "text": "গছ",
+       "latin": "gos"
+      }
+     },
+     {
+      "en": "to eat",
+      "bangla": {
+       "text": "খাওয়া",
+       "latin": "khaoa"
+      },
+      "sister": {
+       "text": "খোৱা",
+       "latin": "khüa"
+      }
+     },
+     {
+      "en": "to drink",
+      "bangla": {
+       "text": "পান করা",
+       "latin": "pan kora"
+      },
+      "sister": {
+       "text": "পিয়া",
+       "latin": "pia"
+      }
+     },
+     {
+      "en": "to come",
+      "bangla": {
+       "text": "আসা",
+       "latin": "asha"
+      },
+      "sister": {
+       "text": "অহা",
+       "latin": "oha"
+      }
+     },
+     {
+      "en": "to give",
+      "bangla": {
+       "text": "দেওয়া",
+       "latin": "deoa"
+      },
+      "sister": {
+       "text": "দিয়া",
+       "latin": "dia"
+      }
+     },
+     {
+      "en": "name",
+      "bangla": {
+       "text": "নাম",
+       "latin": "nam"
+      },
+      "sister": {
+       "text": "নাম",
+       "latin": "nam"
+      }
+     },
+     {
+      "en": "mother",
+      "bangla": {
+       "text": "মা",
+       "latin": "ma"
+      },
+      "sister": {
+       "text": "মা",
+       "latin": "ma"
+      }
+     },
+     {
+      "en": "father",
+      "bangla": {
+       "text": "বাবা",
+       "latin": "baba"
+      },
+      "sister": {
+       "text": "দেউতা",
+       "latin": "deuta"
+      }
+     }
+    ],
+    "sources": [
+     "swadesh"
+    ],
+    "note": "Assamese spelled by the bank from the romanized list"
+   }
+  ],
+  "letters": {
+   "mode": "diff",
+   "rule": "Same as Bangla except: র → ৰ, add ৱ (wa), ক্ষ listed as a letter. Highlight those three."
+  },
+  "gaps": []
+ },
+ "order": 1,
+ "prev": "odia",
+ "next": "rajbongshi",
+ "_status": "reviewed"
+}

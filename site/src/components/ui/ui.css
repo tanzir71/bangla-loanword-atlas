@@ -348,8 +348,10 @@ body:has(dialog[open]) {
     gap: 0;
   }
   .sections {
-    position: static;
-    transform: none;
+    left: 50%;
+  }
+  .nav-start {
+    gap: 4px;
   }
 }
 @media (max-width: 767px) {

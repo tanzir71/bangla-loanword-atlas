@@ -1,0 +1,42 @@
+{
+  "id": "sambalpuri",
+  "family": "Indo-Aryan",
+  "standfirst": "In western Odisha, Sambalpuri belongs to the cluster of speech varieties that links this part of the map to Odia.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "where",
+            "value": "Western Odisha, India",
+            "source": "profile-sambalpuri"
+          },
+          {
+            "label": "writing in the region",
+            "value": "The Odia script appears in local inscriptions and literature",
+            "source": "profile-sambalpuri"
+          },
+          {
+            "label": "historical example",
+            "value": "A stone inscription at Sonepur dates to 1268",
+            "source": "profile-sambalpuri"
+          }
+        ],
+        "sources": [
+          "profile-sambalpuri"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-sambalpuri"
+  ],
+  "_status": "sourced"
+}

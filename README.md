@@ -10,6 +10,14 @@ Explore the origins and meanings of 286 Bengali words and 85 phrases. Follow rou
 
 Run `node scripts/build.mjs --check` to validate the bank without writing files. The app reads the bank and [historical material](content/) at build time. Tests pin the totals and the build checks citations, related entries, theme examples and inline script pairs.
 
+## Language family network
+
+[Explore the network](https://tanzir71.github.io/bangla-loanword-atlas/family/) or follow the [path to Shan](https://tanzir71.github.io/bangla-loanword-atlas/family/?select=shan). The five comparisons and nineteen cousin profiles draw on [family data](content/family/) and its [source register](content/family/sources.json). A degree counts steps across documented family, borrowing and contact links. Closeness ratings are editorial.
+
+Run `node scripts/check-family.mjs` from the repository root to check the supplied network snapshot. From `site/`, `npm run family` also validates every profile and citation with Zod and collects the pages for the static build. The app calculates the shortest paths and lender counts from the current bank. Adding a cousin to the network creates an automatic profile. A matching JSON file under `content/family/cousins/` adds sourced material.
+
+After building, install Chromium with `npx playwright install chromium --only-shell` and run `npm run test:family`. It serves the export on a temporary loopback port and saves visual checks to `test-results/family/`. Keep `NEXT_PUBLIC_BASE_PATH` the same for the build and checks. The Family stories have a Bangla and phonetic edition selector.
+
 ## Running the site
 
 Use Node.js 24. From `site/`, run `npm ci` and `npm run dev`, then open [localhost:3000](http://localhost:3000/). Run `npm run storybook` for the component library on port 6006.

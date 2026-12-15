@@ -1,0 +1,44 @@
+{
+  "id": "bodo",
+  "family": "Tibeto-Burman",
+  "standfirst": "Bodo, also called Boro, connects Assamese to three more languages on this map. Assam’s 2020 language ordinance names the script used for official purposes.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "also called",
+            "value": "Boro",
+            "source": "bodo"
+          },
+          {
+            "label": "script",
+            "value": "Devanagari",
+            "source": "profile-bodo"
+          },
+          {
+            "label": "official use",
+            "value": "The 2020 ordinance designated Bodo an associate official language of Assam",
+            "source": "profile-bodo"
+          }
+        ],
+        "sources": [
+          "bodo",
+          "profile-bodo"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "bodo",
+    "profile-bodo"
+  ],
+  "_status": "sourced"
+}

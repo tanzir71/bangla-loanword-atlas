@@ -66,8 +66,6 @@ function Links({ active, close }: { active: string; close?: () => void }) {
       {Object.entries({
         Atlas: "",
         Index: "a-z/",
-        Routes: "#routes",
-        Themes: "#themes",
         Sources: "sources/",
       }).map(([label, path]) => (
         <a

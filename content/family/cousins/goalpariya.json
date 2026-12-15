@@ -1,0 +1,42 @@
+{
+  "id": "goalpariya",
+  "family": "Eastern Indo-Aryan",
+  "standfirst": "Around Goalpara, the speech of neighbouring communities shares features with both Bangla and Assamese. Its classification depends on where the boundary is drawn.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "region",
+            "value": "Western Assam, around Goalpara and Abhayapuri",
+            "source": "profile-goalpariya"
+          },
+          {
+            "label": "variation",
+            "value": "Local varieties include the speech around Krishnai and Dudhnai",
+            "source": "profile-goalpariya"
+          },
+          {
+            "label": "classification",
+            "value": "Some descriptions group Goalpariya with western Assamese",
+            "source": "profile-goalpariya"
+          }
+        ],
+        "sources": [
+          "profile-goalpariya"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-goalpariya"
+  ],
+  "_status": "sourced"
+}

@@ -1,3 +1,4 @@
+import { familyFonts } from "./family-fonts";
 import "./globals.css";
 import { readFileSync } from "node:fs";
 import { base } from "../lib/paths";
@@ -34,7 +35,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           dangerouslySetInnerHTML={{ __html: edition }}
         />
       </head>
-      <body>{children}</body>
+      <body className={familyFonts}>{children}</body>
     </html>
   );
 }

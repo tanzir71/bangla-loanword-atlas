@@ -1,0 +1,42 @@
+{
+  "id": "rabha",
+  "family": "Tibeto-Burman",
+  "standfirst": "The path through Bodo shows a family relationship. Assamese also figures in accounts of language shift among Rabha speakers.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "variety",
+            "value": "Róngdani is one documented variety of Rabha",
+            "source": "profile-rabha"
+          },
+          {
+            "label": "documentation",
+            "value": "U. V. Joseph wrote a grammar of Róngdani",
+            "source": "profile-rabha"
+          },
+          {
+            "label": "language shift",
+            "value": "The grammar’s description notes a shift toward Assamese",
+            "source": "profile-rabha"
+          }
+        ],
+        "sources": [
+          "profile-rabha"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-rabha"
+  ],
+  "_status": "sourced"
+}

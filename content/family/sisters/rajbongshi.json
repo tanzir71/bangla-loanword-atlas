@@ -1,0 +1,266 @@
+{
+ "id": "rajbongshi",
+ "name": "Rajbongshi",
+ "native": {
+  "text": "রংপুরী",
+  "script": "Beng"
+ },
+ "aka": "Rangpuri, Kamtapuri",
+ "iso": "rkt",
+ "ipa": null,
+ "region": "North Bengal, West Assam, Rangpur",
+ "scripts": "Bengali–Assamese",
+ "closeness": {
+  "phrase": "High (bridge between Bangla and Assamese)",
+  "levels": [
+   [
+    "",
+    4
+   ]
+  ],
+  "source": "brief"
+ },
+ "standfirst": "Spoken from Rangpur through North Bengal into western Assam, Rajbongshi sits between Bangla and Assamese, and leads on to relatives in Nepal and Bihar.",
+ "callout": [
+  "Why a bridge",
+  "Proto-Kamarupa split in two: the western branch, proto-Kamta, is Rajbongshi’s ancestor; the eastern branch became Assamese.",
+  [
+   "krnb"
+  ]
+ ],
+ "mutual": [
+  "assamese"
+ ],
+ "alike": [
+  [
+   "Same script",
+   "Written in the Bengali–Assamese script.",
+   [
+    "rkt"
+   ]
+  ],
+  [
+   "Shared speakers",
+   "Many speakers also speak Bengali or Assamese.",
+   [
+    "rkt"
+   ]
+  ],
+  [
+   "Same branch",
+   "An Eastern Indo-Aryan language, like Bangla.",
+   [
+    "eia"
+   ]
+  ]
+ ],
+ "different": [
+  [
+   "A different ‘I’",
+   "The first-person pronoun is muĩ, not [[আমি|ami]].",
+   [
+    "rkt"
+   ]
+  ],
+  [
+   "Its own verb endings",
+   "‘I did’ is muĩ korilung; Bangla says [[আমি করলাম|ami korlam]].",
+   [
+    "rkt"
+   ]
+  ],
+  [
+   "‘With’ takes -di",
+   "The instrumental ending is -di, where Bangla uses -te or ke die.",
+   [
+    "eia"
+   ]
+  ],
+  [
+   "No written standard",
+   "It was not standardised in the 19th and 20th centuries.",
+   [
+    "rkt"
+   ]
+  ]
+ ],
+ "script": {
+  "pairs": [
+   [
+    "the name",
+    "রংপুরী",
+    "রংপুরী"
+   ]
+  ],
+  "note": "One script, the same letters. The differences are in speech.",
+  "sources": [
+   "rkt"
+  ]
+ },
+ "words": [],
+ "connections": [
+  "surjapuri",
+  "rajbanshi-np",
+  "kewat"
+ ],
+ "beyond": {},
+ "sources": [
+  "bank-editorial",
+  "brief",
+  "eia",
+  "krds",
+  "krnb",
+  "rkt"
+ ],
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "rows": [
+     {
+      "label": "speakers",
+      "value": "10 million (2007)",
+      "source": "rkt"
+     },
+     {
+      "label": "status",
+      "value": "Additional official language in West Bengal",
+      "source": "rkt"
+     },
+     {
+      "label": "branch",
+      "value": "Eastern Indo-Aryan · Kamarupic (KRDS)",
+      "source": "krnb"
+     },
+     {
+      "label": "written in",
+      "value": "Bengali–Assamese script",
+      "source": "rkt"
+     },
+     {
+      "label": "also called",
+      "value": "Kamtapuri, Kamta, Bahe, Deshi bhasha",
+      "source": "rkt"
+     }
+    ],
+    "sources": [
+     "krnb",
+     "rkt"
+    ]
+   },
+   {
+    "kind": "pronouns",
+    "title": "pronouns",
+    "rows": [
+     {
+      "en": "I",
+      "sister": {
+       "latin": "muĩ"
+      }
+     },
+     {
+      "en": "we",
+      "sister": null
+     },
+     {
+      "en": "you",
+      "sister": null
+     },
+     {
+      "en": "you, polite",
+      "sister": null
+     },
+     {
+      "en": "he, she",
+      "sister": null
+     },
+     {
+      "en": "they",
+      "sister": null
+     }
+    ],
+    "sources": [
+     "rkt"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "verbs, three ways",
+    "rows": [
+     {
+      "en": "I do",
+      "bangla": {
+       "text": "আমি করি",
+       "latin": "ami kori"
+      },
+      "sister": {
+       "latin": "muĩ korong"
+      }
+     },
+     {
+      "en": "I am doing",
+      "bangla": {
+       "text": "আমি করছি",
+       "latin": "ami korchhi"
+      },
+      "sister": {
+       "latin": "muĩ korir dhorichung"
+      }
+     },
+     {
+      "en": "I did",
+      "bangla": {
+       "text": "আমি করলাম",
+       "latin": "ami korlam"
+      },
+      "sister": {
+       "latin": "muĩ korilung"
+      }
+     }
+    ],
+    "sources": [
+     "rkt",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "what changes",
+    "rules": [
+     {
+      "rule": "I is muĩ",
+      "detail": "Not আমি ami."
+     },
+     {
+      "rule": "verbs end in -ong, -ung",
+      "detail": "korong, korilung where Bangla has kori, korlam."
+     },
+     {
+      "rule": "‘with’ is -di",
+      "detail": "The instrumental ending, where Bangla says -te or ke die."
+     }
+    ],
+    "sources": [
+     "rkt",
+     "eia"
+    ]
+   }
+  ],
+  "letters": {
+   "mode": "same",
+   "rule": "No chart: same letters as Bangla. Show the one-line note."
+  },
+  "gaps": [
+   "survival phrases",
+   "numbers",
+   "question words",
+   "case endings",
+   "everyday words"
+  ]
+ },
+ "order": 2,
+ "prev": "assamese",
+ "next": "sylheti",
+ "_status": "reviewed"
+}

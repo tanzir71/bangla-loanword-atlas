@@ -1,0 +1,688 @@
+{
+ "id": "odia",
+ "name": "Odia",
+ "native": {
+  "text": "ଓଡ଼ିଆ",
+  "script": "Orya",
+  "bn": "ওড়িয়া"
+ },
+ "iso": "or · ory",
+ "ipa": null,
+ "region": "Odisha",
+ "scripts": "Odia",
+ "closeness": {
+  "phrase": "Moderate (shared roots, different script)",
+  "levels": [
+   [
+    "",
+    3
+   ]
+  ],
+  "source": "brief"
+ },
+ "standfirst": "Odia shares Bangla’s roots and many of its borrowed words, but writes them in a rounded script shaped by palm leaves.",
+ "callout": null,
+ "mutual": [
+  "persian"
+ ],
+ "alike": [
+  [
+   "Core of the branch",
+   "Odia and the Bengali–Assamese languages are the core of Eastern Indo-Aryan.",
+   [
+    "eia"
+   ]
+  ],
+  [
+   "Same borrowed words",
+   "[[নিলাম|nilam]] is ନିଲାମ, nilāma; [[বাজার|bajar]] is ବଜାର, bôjarô.",
+   [
+    "wk-nilam",
+    "wk-bojaro"
+   ]
+  ],
+  [
+   "Counting words",
+   "Numbers take classifiers, as in Bangla.",
+   [
+    "mgram"
+   ]
+  ]
+ ],
+ "different": [
+  [
+   "A rounded script",
+   "Odia letters are curved, a legacy of writing on palm leaves.",
+   [
+    "odscript"
+   ]
+  ],
+  [
+   "Vowels kept",
+   "The inherent vowel is kept in the middle and at the end of words, where Bangla often drops it.",
+   [
+    "odscript"
+   ]
+  ],
+  [
+   "Dravidian neighbours",
+   "Telugu and other Dravidian languages left their mark.",
+   [
+    "odtel"
+   ]
+  ],
+  [
+   "Less Persian",
+   "Relatively few Persian and Arabic loans, compared with other major Indo-Aryan languages.",
+   [
+    "odlit"
+   ]
+  ],
+  [
+   "‘With’ sounds different",
+   "-e, -re or -dei, where Bangla uses -te or ke die.",
+   [
+    "eia"
+   ]
+  ]
+ ],
+ "script": {
+  "pairs": [
+   [
+    "the name",
+    "ওড়িয়া",
+    "ଓଡ଼ିଆ"
+   ],
+   [
+    "auction",
+    "নিলাম",
+    "ନିଲାମ"
+   ],
+   [
+    "market",
+    "বাজার",
+    "ବଜାର"
+   ]
+  ],
+  "note": "The curves come from palm-leaf writing, where straight lines would split the leaf.",
+  "sources": [
+   "odscript"
+  ]
+ },
+ "words": [
+  [
+   "নিলাম",
+   "nilam",
+   "auction",
+   "ନିଲାମ",
+   "nilāma",
+   "w-nilam",
+   [
+    "wk-nilam"
+   ]
+  ],
+  [
+   "বাজার",
+   "bajar",
+   "market",
+   "ବଜାର",
+   "bôjarô",
+   "w-bajar",
+   [
+    "wk-bojaro"
+   ]
+  ]
+ ],
+ "connections": [
+  "sambalpuri",
+  "desia",
+  "telugu"
+ ],
+ "beyond": {},
+ "sources": [
+  "bank-editorial",
+  "brief",
+  "eia",
+  "mgram",
+  "odgram",
+  "odia",
+  "odlit",
+  "odnum",
+  "odscript",
+  "odtel",
+  "omni-orp",
+  "wk-bojaro",
+  "wk-nilam"
+ ],
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "rows": [
+     {
+      "label": "speakers",
+      "value": "34 million (first language)",
+      "source": "odia"
+     },
+     {
+      "label": "status",
+      "value": "Official language of Odisha; second official language of Jharkhand; a classical language of India",
+      "source": "odia"
+     },
+     {
+      "label": "branch",
+      "value": "Eastern Indo-Aryan · Odia",
+      "source": "eia"
+     },
+     {
+      "label": "written in",
+      "value": "Odia script",
+      "source": "odscript"
+     }
+    ],
+    "sources": [
+     "eia",
+     "odia",
+     "odscript"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "read Bangla, write Odia",
+    "rules": [
+     {
+      "rule": "letters map one to one",
+      "detail": "[[ক → କ, ম → ମ, ল → ଲ.|ka → କ ka, ma → ମ ma, la → ଲ la.]] See the full chart below."
+     },
+     {
+      "rule": "keep the final vowel",
+      "detail": "Odia says the inherent vowel at the end of words: সাত sat → ସାତ sāta, দশ dosh → ଦଶ daśa."
+     },
+     {
+      "rule": "two extra letters",
+      "detail": "ଳ ḷa and ୱ wa have no Bangla twin."
+     }
+    ],
+    "sources": [
+     "odscript",
+     "odnum",
+     "or-roman"
+    ]
+   },
+   {
+    "kind": "phrases",
+    "title": "say it",
+    "rows": [
+     {
+      "en": "Welcome",
+      "sister": {
+       "text": "ସ୍ବାଗତ",
+       "latin": "sbāgata"
+      }
+     },
+     {
+      "en": "Hello",
+      "sister": {
+       "text": "ନମସ୍କାର",
+       "latin": "namascāra"
+      }
+     },
+     {
+      "en": "How are you?",
+      "sister": {
+       "text": "ଆପଣ କିପରି ଅଛନ୍ତି?",
+       "latin": "āpaṇa kipari achanti?"
+      }
+     },
+     {
+      "en": "I’m fine, thanks",
+      "sister": {
+       "text": "ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ",
+       "latin": "mũ bhala achi, dhanẏabād"
+      }
+     },
+     {
+      "en": "What’s your name?",
+      "sister": {
+       "text": "ଆପଣଙ୍କର ନାମ କ’ଣ?",
+       "latin": "āpaṇaṅkara nāma kaṇa?"
+      }
+     },
+     {
+      "en": "My name is …",
+      "sister": {
+       "text": "ମୋର ନାମ …",
+       "latin": "mora nāma …"
+      }
+     },
+     {
+      "en": "Where are you from?",
+      "sister": {
+       "text": "ଆପଣ କେଉଁଠାରୁ ଆସିଛନ୍ତି?",
+       "latin": "āpaṇa keũṭāru āsichanti?"
+      }
+     },
+     {
+      "en": "Good morning",
+      "sister": {
+       "text": "ସୁପ୍ରଭାତ",
+       "latin": "suprabhāta"
+      }
+     },
+     {
+      "en": "Goodbye",
+      "sister": {
+       "text": "ସୁବିଦାୟ",
+       "latin": "subidāẏa"
+      }
+     },
+     {
+      "en": "Sorry",
+      "sister": {
+       "text": "ମୁଁ ଦୁଃଖିତ",
+       "latin": "mũ duhkhita"
+      }
+     },
+     {
+      "en": "Please",
+      "sister": {
+       "latin": "daẏakari"
+      }
+     },
+     {
+      "en": "Thank you",
+      "sister": {
+       "text": "ଧନ୍ୟବାଦ୍",
+       "latin": "dhanẏabād"
+      }
+     },
+     {
+      "en": "I don’t understand",
+      "sister": {
+       "latin": "mũ bujhi pāru nāhĩ"
+      }
+     },
+     {
+      "en": "How much is this?",
+      "sister": {
+       "text": "ୟାର ଦାମ୍ କେତେ?",
+       "latin": "ẏār dāma kete?"
+      }
+     },
+     {
+      "en": "Help!",
+      "sister": {
+       "text": "ରକ୍ଷା କର!",
+       "latin": "rakhyā kara!"
+      }
+     }
+    ],
+    "sources": [
+     "omni-orp"
+    ],
+    "bangla": "bangla-reference.phrases[en]",
+    "note": "Two rows show romanization only: the source’s Odia spelling for them is damaged"
+   },
+   {
+    "kind": "numbers",
+    "title": "numbers 1–10",
+    "rows": [
+     {
+      "n": 1,
+      "sister": {
+       "text": "ଏକ",
+       "latin": "eka"
+      }
+     },
+     {
+      "n": 2,
+      "sister": {
+       "text": "ଦୁଇ",
+       "latin": "dui"
+      }
+     },
+     {
+      "n": 3,
+      "sister": {
+       "text": "ତିନି",
+       "latin": "tini"
+      }
+     },
+     {
+      "n": 4,
+      "sister": {
+       "text": "ଚାରି",
+       "latin": "cāri"
+      }
+     },
+     {
+      "n": 5,
+      "sister": {
+       "text": "ପାଞ୍ଚ",
+       "latin": "pāñca"
+      }
+     },
+     {
+      "n": 6,
+      "sister": {
+       "text": "ଛଅ",
+       "latin": "chha’a"
+      }
+     },
+     {
+      "n": 7,
+      "sister": {
+       "text": "ସାତ",
+       "latin": "sāta"
+      }
+     },
+     {
+      "n": 8,
+      "sister": {
+       "text": "ଆଠ",
+       "latin": "āṭha"
+      }
+     },
+     {
+      "n": 9,
+      "sister": {
+       "text": "ନଅ",
+       "latin": "na’a"
+      }
+     },
+     {
+      "n": 10,
+      "sister": {
+       "text": "ଦଶ",
+       "latin": "daśa"
+      }
+     }
+    ],
+    "sources": [
+     "odnum"
+    ]
+   },
+   {
+    "kind": "pronouns",
+    "title": "pronouns",
+    "rows": [
+     {
+      "en": "I",
+      "sister": {
+       "text": "ମୁଁ",
+       "latin": "mũ"
+      }
+     },
+     {
+      "en": "we",
+      "sister": {
+       "text": "ଆମେ",
+       "latin": "ame"
+      }
+     },
+     {
+      "en": "you",
+      "sister": {
+       "text": "ତୁମେ",
+       "latin": "tume"
+      }
+     },
+     {
+      "en": "you, polite",
+      "sister": {
+       "text": "ଆପଣ",
+       "latin": "āpaṇa"
+      }
+     },
+     {
+      "en": "he, she",
+      "sister": {
+       "text": "ସେ",
+       "latin": "se"
+      }
+     },
+     {
+      "en": "they",
+      "sister": {
+       "text": "ସେମାନେ",
+       "latin": "semāne"
+      }
+     }
+    ],
+    "sources": [
+     "odgram"
+    ],
+    "note": "Romanized by the bank from the Odia script"
+   },
+   {
+    "kind": "table",
+    "title": "question words",
+    "rows": [
+     {
+      "en": "what",
+      "bangla": {
+       "text": "কী",
+       "latin": "ki"
+      },
+      "sister": {
+       "text": "କ’ଣ",
+       "latin": "kaṇa"
+      }
+     },
+     {
+      "en": "how",
+      "bangla": {
+       "text": "কেমন",
+       "latin": "kemon"
+      },
+      "sister": {
+       "text": "କିପରି",
+       "latin": "kipari"
+      }
+     },
+     {
+      "en": "from where",
+      "bangla": {
+       "text": "কোথা থেকে",
+       "latin": "kotha theke"
+      },
+      "sister": {
+       "text": "କେଉଁଠାରୁ",
+       "latin": "keũṭāru"
+      }
+     },
+     {
+      "en": "how much",
+      "bangla": {
+       "text": "কত",
+       "latin": "koto"
+      },
+      "sister": {
+       "text": "କେତେ",
+       "latin": "kete"
+      }
+     }
+    ],
+    "sources": [
+     "omni-orp",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "verb endings",
+    "rules": [
+     {
+      "rule": "I: -e, -i",
+      "detail": "Habitual -e; past -il- + -i; future -ib- + -i."
+     },
+     {
+      "rule": "you: -u",
+      "detail": "The same tenses end in -u for ‘you’."
+     },
+     {
+      "rule": "ate",
+      "detail": "[[ଖା + ଇଲା = ଖାଇଲା|ଖା khā + ଇଲା ilā = ଖାଇଲା khāilā]], the past of ‘eat’. Bangla: খেল, খেলাম."
+     }
+    ],
+    "sources": [
+     "odgram",
+     "or-roman"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "saying no",
+    "rules": [
+     {
+      "rule": "nāhĩ after the verb",
+      "detail": "Like Bangla না, it follows the finite verb: mũ bujhi pāru nāhĩ ‘I don’t understand’."
+     },
+     {
+      "rule": "na- before the helper verb",
+      "detail": "In other tenses na- goes before the auxiliary."
+     }
+    ],
+    "sources": [
+     "odgram",
+     "omni-orp"
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "case endings and postpositions",
+    "rows": [
+     {
+      "en": "object, to",
+      "bangla": {
+       "text": "-কে",
+       "latin": "-ke"
+      },
+      "sister": {
+       "text": "-କୁ",
+       "latin": "-ku"
+      }
+     },
+     {
+      "en": "of",
+      "bangla": {
+       "text": "-র, -এর",
+       "latin": "-r, -er"
+      },
+      "sister": {
+       "text": "-ର",
+       "latin": "-ra"
+      }
+     },
+     {
+      "en": "in, at",
+      "bangla": {
+       "text": "-এ, -তে",
+       "latin": "-e, -te"
+      },
+      "sister": {
+       "text": "-ରେ, -ଠାରେ",
+       "latin": "-re, -ṭhāre"
+      }
+     },
+     {
+      "en": "with, by",
+      "bangla": {
+       "text": "দিয়ে",
+       "latin": "diye"
+      },
+      "sister": {
+       "text": "-ଦ୍ୱାରା, -ଦେଇ",
+       "latin": "-dwārā, -dei"
+      }
+     },
+     {
+      "en": "from",
+      "bangla": {
+       "text": "থেকে",
+       "latin": "theke"
+      },
+      "sister": {
+       "text": "-ରୁ, -ଠାରୁ",
+       "latin": "-ru, -ṭhāru"
+      }
+     },
+     {
+      "en": "for",
+      "bangla": {
+       "text": "জন্য",
+       "latin": "jonno"
+      },
+      "sister": {
+       "text": "ପାଇଁ",
+       "latin": "pāĩ"
+      }
+     }
+    ],
+    "sources": [
+     "odgram",
+     "bank-editorial"
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "plurals and counting words",
+    "rules": [
+     {
+      "rule": "-ମାନେ -māne",
+      "detail": "The common plural: ସେମାନେ semāne ‘they’. Also ଗୁଡ଼ିକ guṛika, ସବୁ sabu."
+     },
+     {
+      "rule": "one: classifier first",
+      "detail": "[[ଜଣେ ପିଲା|ଜଣେ ପିଲା (jaṇe pilā)]] ‘one child’, where Bangla says একজন."
+     },
+     {
+      "rule": "more: numeral first",
+      "detail": "[[ଦୁଇ ଜଣ ପିଲା|ଦୁଇ ଜଣ ପିଲା (dui jaṇa pilā)]] ‘two children’, like Bangla দুজন."
+     }
+    ],
+    "sources": [
+     "odgram",
+     "or-roman"
+    ]
+   },
+   {
+    "kind": "pattern",
+    "title": "sentence pattern",
+    "words": [
+     {
+      "text": "ମୋର",
+      "latin": "mora",
+      "gloss": "my"
+     },
+     {
+      "text": "ନାମ",
+      "latin": "nāma",
+      "gloss": "name"
+     },
+     {
+      "text": "…",
+      "latin": "",
+      "gloss": "…"
+     }
+    ],
+    "sources": [
+     "omni-orp"
+    ],
+    "equivalent": "ମୋର ନାମ … = আমার নাম …"
+   }
+  ],
+  "letters": {
+   "mode": "map",
+   "rule": "Generate from Unicode: the Bengali, Odia and Devanagari blocks are parallel (Odia = Bengali + 0x180, Devanagari = Bengali − 0x80). Show sister letter, Bangla letter, latin key."
+  },
+  "gaps": [
+   "everyday words"
+  ]
+ },
+ "order": 5,
+ "prev": "maithili",
+ "next": "assamese",
+ "_status": "reviewed"
+}

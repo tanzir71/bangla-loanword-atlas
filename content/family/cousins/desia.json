@@ -1,0 +1,42 @@
+{
+  "id": "desia",
+  "family": "Indo-Aryan",
+  "standfirst": "Desia gives people from different communities in the Koraput region a shared way to speak to one another.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "also called",
+            "value": "Desiya or Koraputia",
+            "source": "profile-desia"
+          },
+          {
+            "label": "in Odisha",
+            "value": "Koraput, Nabarangpur, Rayagada and Malkangiri",
+            "source": "profile-desia"
+          },
+          {
+            "label": "across the state boundary",
+            "value": "Hill areas of northern Andhra Pradesh",
+            "source": "profile-desia"
+          }
+        ],
+        "sources": [
+          "profile-desia"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-desia"
+  ],
+  "_status": "sourced"
+}

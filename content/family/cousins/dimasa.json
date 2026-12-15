@@ -1,0 +1,42 @@
+{
+  "id": "dimasa",
+  "family": "Tibeto-Burman · Bodo-Garo",
+  "standfirst": "Dimasa speakers call their language Graodima. The University of North Texas records it alongside other languages in the Bodo-Garo branch.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "name",
+            "value": "Graodima",
+            "source": "profile-dimasa"
+          },
+          {
+            "label": "where",
+            "value": "Dima Hasao and parts of Karbi Anglong, Nagaon and Cachar in Assam",
+            "source": "profile-dimasa"
+          },
+          {
+            "label": "ISO 639-3",
+            "value": "dis",
+            "source": "profile-dimasa"
+          }
+        ],
+        "sources": [
+          "profile-dimasa"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-dimasa"
+  ],
+  "_status": "sourced"
+}

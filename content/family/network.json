@@ -1,0 +1,1063 @@
+{
+ "_about": "Family network. Degree is NOT stored as truth: compute it by breadth-first search from \"bangla\" over undirected edges (the stored degree is a check). Lender edges (group lender) are derived from data/bank.json at build time; the counts here are a snapshot for tests. Every edge needs at least one source key from sources.json.",
+ "nodes": [
+  {
+   "id": "bangla",
+   "label": "Bangla",
+   "degree": 0,
+   "group": "self",
+   "native": "বাংলা",
+   "nativeScript": "Beng"
+  },
+  {
+   "id": "assamese",
+   "label": "Assamese",
+   "degree": 1,
+   "group": "sister",
+   "native": "অসমীয়া",
+   "nativeScript": "Beng",
+   "page": "/family/assamese"
+  },
+  {
+   "id": "rajbongshi",
+   "label": "Rajbongshi",
+   "degree": 1,
+   "group": "sister",
+   "native": "রংপুরী",
+   "nativeScript": "Beng",
+   "page": "/family/rajbongshi"
+  },
+  {
+   "id": "sylheti",
+   "label": "Sylheti",
+   "degree": 1,
+   "group": "sister",
+   "native": "ꠍꠤꠟꠐꠤ",
+   "nativeScript": "Sylo",
+   "page": "/family/sylheti"
+  },
+  {
+   "id": "maithili",
+   "label": "Maithili",
+   "degree": 1,
+   "group": "sister",
+   "native": "मैथिली",
+   "nativeScript": "Deva",
+   "page": "/family/maithili"
+  },
+  {
+   "id": "odia",
+   "label": "Odia",
+   "degree": 1,
+   "group": "sister",
+   "native": "ଓଡ଼ିଆ",
+   "nativeScript": "Orya",
+   "page": "/family/odia"
+  },
+  {
+   "id": "persian",
+   "label": "Persian",
+   "degree": 1,
+   "group": "lender",
+   "native": "فارسی",
+   "family": "persian",
+   "entries": 159,
+   "page": "/routes/persian"
+  },
+  {
+   "id": "arabic",
+   "label": "Arabic",
+   "degree": 1,
+   "group": "lender",
+   "native": "العربية",
+   "family": "arabic",
+   "entries": 125,
+   "page": "/routes/arabic"
+  },
+  {
+   "id": "portuguese",
+   "label": "Portuguese",
+   "degree": 1,
+   "group": "lender",
+   "native": "Português",
+   "family": "portuguese",
+   "entries": 28,
+   "page": "/routes/portuguese"
+  },
+  {
+   "id": "english",
+   "label": "English",
+   "degree": 1,
+   "group": "lender",
+   "native": "English",
+   "family": "english",
+   "entries": 23,
+   "page": "/routes/english"
+  },
+  {
+   "id": "turkic",
+   "label": "Turkic",
+   "degree": 1,
+   "group": "lender",
+   "native": "Türkî",
+   "family": "turkic",
+   "entries": 6,
+   "page": "/routes/turkic"
+  },
+  {
+   "id": "dutch",
+   "label": "Dutch",
+   "degree": 1,
+   "group": "lender",
+   "native": "Nederlands",
+   "family": "dutch",
+   "entries": 5,
+   "page": "/routes/dutch"
+  },
+  {
+   "id": "fa-hindustani",
+   "label": "Hindustani",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 8
+  },
+  {
+   "id": "fa-japanese",
+   "label": "Japanese",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 3
+  },
+  {
+   "id": "fa-malay",
+   "label": "Malay",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 3
+  },
+  {
+   "id": "fa-greek",
+   "label": "Greek",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 3
+  },
+  {
+   "id": "fa-french",
+   "label": "French",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 3
+  },
+  {
+   "id": "fa-marathi",
+   "label": "Marathi",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 2
+  },
+  {
+   "id": "fa-italian",
+   "label": "Italian",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 2
+  },
+  {
+   "id": "fa-chinese",
+   "label": "Chinese",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-sanskrit",
+   "label": "Sanskrit",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-hindi",
+   "label": "Hindi",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-burmese",
+   "label": "Burmese",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-gujarati",
+   "label": "Gujarati",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-spanish",
+   "label": "Spanish",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-tamil",
+   "label": "Tamil",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "fa-dharug",
+   "label": "Dharug",
+   "degree": 1,
+   "group": "lender",
+   "cluster": "further-afield",
+   "family": "other",
+   "roadCount": 1
+  },
+  {
+   "id": "kamrupi",
+   "label": "Kamrupi",
+   "degree": 2,
+   "group": "cousin",
+   "via": "assamese"
+  },
+  {
+   "id": "goalpariya",
+   "label": "Goalpariya",
+   "degree": 2,
+   "group": "cousin",
+   "via": "assamese"
+  },
+  {
+   "id": "hajong",
+   "label": "Hajong",
+   "degree": 2,
+   "group": "cousin",
+   "via": "assamese"
+  },
+  {
+   "id": "tai-ahom",
+   "label": "Tai Ahom",
+   "degree": 2,
+   "group": "cousin",
+   "via": "assamese",
+   "family_name": "Tai–Kadai"
+  },
+  {
+   "id": "bodo",
+   "label": "Bodo",
+   "degree": 2,
+   "group": "cousin",
+   "via": "assamese",
+   "family_name": "Tibeto-Burman"
+  },
+  {
+   "id": "garo",
+   "label": "Garo",
+   "degree": 2,
+   "group": "cousin",
+   "via": "assamese",
+   "family_name": "Tibeto-Burman"
+  },
+  {
+   "id": "shan",
+   "label": "Shan",
+   "degree": 3,
+   "group": "cousin",
+   "via": "tai-ahom",
+   "family_name": "Tai–Kadai"
+  },
+  {
+   "id": "khamti",
+   "label": "Khamti",
+   "degree": 3,
+   "group": "cousin",
+   "via": "tai-ahom",
+   "family_name": "Tai–Kadai"
+  },
+  {
+   "id": "dimasa",
+   "label": "Dimasa",
+   "degree": 3,
+   "group": "cousin",
+   "via": "bodo",
+   "family_name": "Tibeto-Burman"
+  },
+  {
+   "id": "kokborok",
+   "label": "Kokborok",
+   "degree": 3,
+   "group": "cousin",
+   "via": "bodo",
+   "family_name": "Tibeto-Burman"
+  },
+  {
+   "id": "rabha",
+   "label": "Rabha",
+   "degree": 3,
+   "group": "cousin",
+   "via": "bodo",
+   "family_name": "Tibeto-Burman"
+  },
+  {
+   "id": "surjapuri",
+   "label": "Surjapuri",
+   "degree": 2,
+   "group": "cousin",
+   "via": "rajbongshi"
+  },
+  {
+   "id": "rajbanshi-np",
+   "label": "Rajbanshi (Nepal)",
+   "degree": 2,
+   "group": "cousin",
+   "via": "rajbongshi"
+  },
+  {
+   "id": "kewat",
+   "label": "Kewat",
+   "degree": 2,
+   "group": "cousin",
+   "via": "rajbongshi"
+  },
+  {
+   "id": "bhojpuri",
+   "label": "Bhojpuri",
+   "degree": 2,
+   "group": "cousin",
+   "via": "maithili"
+  },
+  {
+   "id": "magahi",
+   "label": "Magahi",
+   "degree": 2,
+   "group": "cousin",
+   "via": "maithili"
+  },
+  {
+   "id": "sambalpuri",
+   "label": "Sambalpuri",
+   "degree": 2,
+   "group": "cousin",
+   "via": "odia"
+  },
+  {
+   "id": "desia",
+   "label": "Desia",
+   "degree": 2,
+   "group": "cousin",
+   "via": "odia"
+  },
+  {
+   "id": "telugu",
+   "label": "Telugu",
+   "degree": 2,
+   "group": "cousin",
+   "via": "odia",
+   "family_name": "Dravidian"
+  }
+ ],
+ "edges": [
+  {
+   "source": "bangla",
+   "target": "assamese",
+   "kind": "family",
+   "evidence": "Both are written in the Bengali–Assamese script and belong to the Eastern Indo-Aryan branch; the alphabets differ in only two letters.",
+   "sources": [
+    "bas",
+    "eia"
+   ]
+  },
+  {
+   "source": "bangla",
+   "target": "rajbongshi",
+   "kind": "family",
+   "evidence": "An Eastern Indo-Aryan language of the Bengali–Assamese group; many speakers also speak Bengali or Assamese.",
+   "sources": [
+    "rkt",
+    "eia"
+   ]
+  },
+  {
+   "source": "bangla",
+   "target": "sylheti",
+   "kind": "family",
+   "evidence": "Described both as a variety of Bengali and as a language of its own; many speakers write standard Bengali.",
+   "sources": [
+    "syl"
+   ]
+  },
+  {
+   "source": "bangla",
+   "target": "maithili",
+   "kind": "family",
+   "evidence": "Like Bangla, Maithili descends from Magadhi Prakrit.",
+   "sources": [
+    "mai",
+    "eia"
+   ]
+  },
+  {
+   "source": "bangla",
+   "target": "odia",
+   "kind": "family",
+   "evidence": "Odia and the Bengali–Assamese languages are the core of the Eastern Indo-Aryan branch.",
+   "sources": [
+    "eia"
+   ]
+  },
+  {
+   "source": "persian",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Lent 159 entries to the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "arabic",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Lent 125 entries to the bank (120 of them came through Persian).",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "portuguese",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Lent 28 entries to the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "english",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Lent 23 entries to the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "turkic",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Lent 6 entries to the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "dutch",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Lent 5 entries to the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-hindustani",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 8 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-japanese",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 3 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-malay",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 3 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-greek",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 3 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-french",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 3 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-marathi",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 2 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-italian",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 2 entries in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-chinese",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-sanskrit",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-hindi",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-burmese",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-gujarati",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-spanish",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-tamil",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "fa-dharug",
+   "target": "bangla",
+   "kind": "borrowing",
+   "evidence": "Appears on the road of 1 entry in the bank.",
+   "sources": [
+    "bank"
+   ]
+  },
+  {
+   "source": "assamese",
+   "target": "rajbongshi",
+   "kind": "family",
+   "evidence": "Proto-Kamarupa split in two: the western branch became proto-Kamta (Rajbongshi’s ancestor), the eastern became Assamese.",
+   "sources": [
+    "krnb"
+   ]
+  },
+  {
+   "source": "persian",
+   "target": "sylheti",
+   "kind": "borrowing",
+   "evidence": "After the conquest of Sylhet in 1303, a large number of Persian words entered Sylheti.",
+   "sources": [
+    "syl"
+   ],
+   "mutual": true
+  },
+  {
+   "source": "persian",
+   "target": "maithili",
+   "kind": "borrowing",
+   "evidence": "Maithili’s fricatives turn up mainly in Sanskrit and Perso-Arabic loans.",
+   "sources": [
+    "mgram"
+   ],
+   "mutual": true
+  },
+  {
+   "source": "persian",
+   "target": "odia",
+   "kind": "borrowing",
+   "evidence": "Modern Odia has loanwords from Persian and Arabic, though relatively few compared with other major Indo-Aryan languages.",
+   "sources": [
+    "odlit"
+   ],
+   "mutual": true
+  },
+  {
+   "source": "assamese",
+   "target": "kamrupi",
+   "kind": "family",
+   "evidence": "Grouped with Assamese in the Kamarupic branch of Eastern Indo-Aryan.",
+   "sources": [
+    "eia"
+   ]
+  },
+  {
+   "source": "assamese",
+   "target": "goalpariya",
+   "kind": "family",
+   "evidence": "Grouped with Assamese in the Kamarupic branch of Eastern Indo-Aryan.",
+   "sources": [
+    "eia"
+   ]
+  },
+  {
+   "source": "assamese",
+   "target": "hajong",
+   "kind": "family",
+   "evidence": "Grouped with Assamese in the Kamarupic branch of Eastern Indo-Aryan.",
+   "sources": [
+    "eia"
+   ]
+  },
+  {
+   "source": "assamese",
+   "target": "tai-ahom",
+   "kind": "borrowing",
+   "evidence": "The Ahom court adopted Assamese; one study counts 290 Assamese loanwords in Tai Ahom.",
+   "sources": [
+    "ahom",
+    "ahomloans"
+   ]
+  },
+  {
+   "source": "assamese",
+   "target": "bodo",
+   "kind": "contact",
+   "evidence": "Assamese grew up among Tibeto-Burman speakers; many Bodo-Kachari people shifted to Assamese.",
+   "sources": [
+    "asm"
+   ]
+  },
+  {
+   "source": "assamese",
+   "target": "garo",
+   "kind": "borrowing",
+   "evidence": "Garo kam, “work”, is borrowed from Assamese কাম.",
+   "sources": [
+    "garo"
+   ]
+  },
+  {
+   "source": "tai-ahom",
+   "target": "shan",
+   "kind": "family",
+   "evidence": "Ahom is a Southwestern Tai language with close affinities to Shan and Khamti.",
+   "sources": [
+    "ahom"
+   ]
+  },
+  {
+   "source": "tai-ahom",
+   "target": "khamti",
+   "kind": "family",
+   "evidence": "Ahom is a Southwestern Tai language with close affinities to Shan and Khamti.",
+   "sources": [
+    "ahom"
+   ]
+  },
+  {
+   "source": "bodo",
+   "target": "dimasa",
+   "kind": "family",
+   "evidence": "Boro, Garo, Rabha, Dimasa and Kokborok are Tibeto-Burman languages with closely related word structure.",
+   "sources": [
+    "bodo"
+   ]
+  },
+  {
+   "source": "bodo",
+   "target": "kokborok",
+   "kind": "family",
+   "evidence": "Boro, Garo, Rabha, Dimasa and Kokborok are Tibeto-Burman languages with closely related word structure.",
+   "sources": [
+    "bodo"
+   ]
+  },
+  {
+   "source": "bodo",
+   "target": "rabha",
+   "kind": "family",
+   "evidence": "Boro, Garo, Rabha, Dimasa and Kokborok are Tibeto-Burman languages with closely related word structure.",
+   "sources": [
+    "bodo"
+   ]
+  },
+  {
+   "source": "bodo",
+   "target": "garo",
+   "kind": "family",
+   "evidence": "Boro and Garo are Tibeto-Burman languages with closely related word structure.",
+   "sources": [
+    "bodo"
+   ]
+  },
+  {
+   "source": "rajbongshi",
+   "target": "surjapuri",
+   "kind": "family",
+   "evidence": "The KRDS lects, from Rangpur to Nepal and Bihar, share one ancestor, proto-Kamta.",
+   "sources": [
+    "krds",
+    "krnb"
+   ]
+  },
+  {
+   "source": "rajbongshi",
+   "target": "rajbanshi-np",
+   "kind": "family",
+   "evidence": "The KRDS lects, from Rangpur to Nepal and Bihar, share one ancestor, proto-Kamta.",
+   "sources": [
+    "krds",
+    "krnb"
+   ]
+  },
+  {
+   "source": "rajbongshi",
+   "target": "kewat",
+   "kind": "family",
+   "evidence": "The KRDS lects, from Rangpur to Nepal and Bihar, share one ancestor, proto-Kamta.",
+   "sources": [
+    "krds",
+    "krnb"
+   ]
+  },
+  {
+   "source": "maithili",
+   "target": "bhojpuri",
+   "kind": "family",
+   "evidence": "Bhojpuri and Magahi are sister languages and Maithili is their first cousin.",
+   "sources": [
+    "bhmm"
+   ]
+  },
+  {
+   "source": "maithili",
+   "target": "magahi",
+   "kind": "family",
+   "evidence": "Bhojpuri and Magahi are sister languages and Maithili is their first cousin.",
+   "sources": [
+    "bhmm"
+   ]
+  },
+  {
+   "source": "odia",
+   "target": "sambalpuri",
+   "kind": "family",
+   "evidence": "Part of the Odia cluster of Eastern Indo-Aryan.",
+   "sources": [
+    "eia"
+   ]
+  },
+  {
+   "source": "odia",
+   "target": "desia",
+   "kind": "family",
+   "evidence": "Part of the Odia cluster of Eastern Indo-Aryan.",
+   "sources": [
+    "eia"
+   ]
+  },
+  {
+   "source": "odia",
+   "target": "telugu",
+   "kind": "contact",
+   "evidence": "Dravidian languages, especially Telugu, have influenced Odia.",
+   "sources": [
+    "odtel"
+   ]
+  }
+ ],
+ "layout": {
+  "_about": "Desktop radial layout used in Figma (900×860 canvas, centre 450,432, rings 150/282/384). Optional: use as initial positions; any layout must keep degree rings.",
+  "canvas": [
+   900,
+   860
+  ],
+  "centre": [
+   450,
+   432
+  ],
+  "rings": {
+   "1": 150,
+   "2": 282,
+   "3": 384
+  },
+  "pos": {
+   "bangla": [
+    450,
+    432
+   ],
+   "assamese": [
+    450.0,
+    282.0
+   ],
+   "rajbongshi": [
+    571.4,
+    343.8
+   ],
+   "sylheti": [
+    598.5,
+    411.1
+   ],
+   "maithili": [
+    595.5,
+    468.3
+   ],
+   "odia": [
+    561.5,
+    532.4
+   ],
+   "portuguese": [
+    393.8,
+    571.1
+   ],
+   "english": [
+    349.6,
+    543.5
+   ],
+   "dutch": [
+    318.8,
+    504.7
+   ],
+   "turkic": [
+    302.3,
+    458.0
+   ],
+   "arabic": [
+    303.3,
+    400.8
+   ],
+   "persian": [
+    325.6,
+    348.1
+   ],
+   "tai-ahom": [
+    307.2,
+    200.5
+   ],
+   "kamrupi": [
+    354.3,
+    154.0
+   ],
+   "goalpariya": [
+    420.0,
+    161.7
+   ],
+   "hajong": [
+    482.4,
+    139.8
+   ],
+   "garo": [
+    538.6,
+    174.8
+   ],
+   "bodo": [
+    604.3,
+    181.8
+   ],
+   "surjapuri": [
+    660.7,
+    244.5
+   ],
+   "rajbanshi-np": [
+    686.5,
+    278.4
+   ],
+   "kewat": [
+    706.9,
+    315.8
+   ],
+   "bhojpuri": [
+    729.3,
+    471.2
+   ],
+   "magahi": [
+    718.2,
+    519.1
+   ],
+   "sambalpuri": [
+    680.1,
+    595.1
+   ],
+   "desia": [
+    645.9,
+    634.9
+   ],
+   "telugu": [
+    605.0,
+    667.6
+   ],
+   "shan": [
+    198.1,
+    142.2
+   ],
+   "khamti": [
+    258.0,
+    99.4
+   ],
+   "dimasa": [
+    606.2,
+    81.2
+   ],
+   "kokborok": [
+    664.7,
+    113.6
+   ],
+   "rabha": [
+    716.7,
+    155.8
+   ],
+   "fa-hindustani": [
+    366.3,
+    324.8
+   ],
+   "fa-japanese": [
+    376.3,
+    317.7
+   ],
+   "fa-malay": [
+    387.0,
+    311.5
+   ],
+   "fa-greek": [
+    398.2,
+    306.3
+   ],
+   "fa-french": [
+    409.8,
+    302.1
+   ],
+   "fa-marathi": [
+    363.7,
+    310.5
+   ],
+   "fa-italian": [
+    375.1,
+    303.2
+   ],
+   "fa-chinese": [
+    387.0,
+    297.0
+   ],
+   "fa-sanskrit": [
+    399.5,
+    291.8
+   ],
+   "fa-hindi": [
+    412.4,
+    287.8
+   ],
+   "fa-burmese": [
+    350.3,
+    304.3
+   ],
+   "fa-gujarati": [
+    362.2,
+    295.8
+   ],
+   "fa-spanish": [
+    374.9,
+    288.4
+   ],
+   "fa-tamil": [
+    388.3,
+    282.2
+   ],
+   "fa-dharug": [
+    402.1,
+    277.2
+   ],
+   "fa": [
+    379.0,
+    286.4
+   ]
+  }
+ }
+}

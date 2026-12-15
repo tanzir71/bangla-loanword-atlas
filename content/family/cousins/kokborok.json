@@ -1,0 +1,42 @@
+{
+  "id": "kokborok",
+  "family": "Tibeto-Burman",
+  "standfirst": "The Borok people of Tripura speak Kokborok. It reaches Bangla on this map through the relationship between Bodo and Kokborok.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "community",
+            "value": "Borok, also known as Tripuri",
+            "source": "profile-kokborok"
+          },
+          {
+            "label": "where",
+            "value": "Tripura and other parts of northeast India",
+            "source": "profile-kokborok"
+          },
+          {
+            "label": "official use",
+            "value": "Tripura’s tribal areas council recognised Kokborok as its official language in April 1999",
+            "source": "profile-kokborok"
+          }
+        ],
+        "sources": [
+          "profile-kokborok"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-kokborok"
+  ],
+  "_status": "sourced"
+}

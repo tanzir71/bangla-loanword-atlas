@@ -1,0 +1,44 @@
+{
+  "id": "surjapuri",
+  "family": "Eastern Indo-Aryan",
+  "standfirst": "Surjapuri speakers live in Bihar and across the border in West Bengal. The link to Rajbongshi follows a shared ancestor called Proto-Kamta.",
+  "cheatsheet": {
+    "panels": [
+      {
+        "kind": "facts",
+        "title": "quick facts",
+        "rows": [
+          {
+            "label": "in Bihar",
+            "value": "Kishanganj is one centre of Surjapuri speech",
+            "source": "profile-surjapuri"
+          },
+          {
+            "label": "across the border",
+            "value": "Neighbouring parts of West Bengal",
+            "source": "profile-surjapuri"
+          },
+          {
+            "label": "ancestry",
+            "value": "Proto-Kamta",
+            "source": "krds"
+          }
+        ],
+        "sources": [
+          "profile-surjapuri",
+          "krds"
+        ]
+      }
+    ],
+    "gaps": [
+      "numbers",
+      "pronouns",
+      "survival phrases"
+    ]
+  },
+  "sources": [
+    "profile-surjapuri",
+    "krds"
+  ],
+  "_status": "sourced"
+}

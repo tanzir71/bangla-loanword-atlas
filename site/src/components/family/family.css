@@ -1,0 +1,308 @@
+[lang="as"] {
+  font-family: var(--font-bn);
+}
+[lang="mai"] {
+  font-family: var(--family-deva, "Anek Devanagari"), sans-serif;
+}
+[lang="or"] {
+  font-family: var(--family-odia, "Anek Odia"), sans-serif;
+}
+[lang="syl"] {
+  font-family: var(--family-nagri, "Noto Sans Syloti Nagri"), sans-serif;
+}
+[lang="shn"] {
+  font-family: var(--family-myanmar, "Noto Sans Myanmar"), sans-serif;
+}
+[lang="mai"].tirhuta {
+  font-family: var(--family-tirhuta, "Noto Sans Tirhuta"), sans-serif;
+}
+.ipa,
+.family .ipa {
+  font-family: var(--family-ipa, "Noto Sans"), sans-serif;
+  line-height: 1.35;
+}
+.native-key {
+  font:
+    400 14px/1.35 var(--family-ipa, "Noto Sans"),
+    sans-serif;
+  color: var(--ink-3);
+}
+.family main,
+.family-box,
+.family-teaser {
+  overflow-wrap: anywhere;
+}
+.family main :where(div, section, article, figure),
+.family-teaser > * {
+  min-width: 0;
+}
+.family-section {
+  margin-top: 136px;
+  display: grid;
+  gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.family-row,
+.family-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.family-actions {
+  gap: 18px 24px;
+}
+.family-actions .icon {
+  vertical-align: middle;
+}
+.family-flow,
+.profile-panel,
+.relations,
+.family-legend,
+.path-steps,
+.citations,
+.rating {
+  display: grid;
+  gap: 24px;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.family-box {
+  background: var(--surface);
+  padding: 24px;
+  border-radius: 16px;
+}
+a.family-box:hover,
+.family .list-rows button:hover {
+  background: var(--well);
+}
+.family
+  :is(.t-en-label, .step-name, .relations, .family-sources, .crumbs)
+  a:hover,
+.family :is(a, button).t-en-label:hover,
+.family-teaser a.t-en-label:hover,
+.citation:is(a):hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.family-teaser {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 36px;
+}
+.family-teaser .family-flow {
+  max-width: 560px;
+  gap: 28px;
+}
+.family-teaser figure {
+  width: 576px;
+  flex-shrink: 1;
+}
+.teaser-names {
+  display: flex;
+  gap: 18px 28px;
+  flex-wrap: wrap;
+}
+.teaser-names a {
+  display: grid;
+  gap: 6px;
+}
+.teaser-names .t-bn-title:has([lang="bn-Latn"]) {
+  font-family: var(--font-sans);
+  font-size: 23px;
+}
+.family-legend {
+  gap: 8px;
+  font-size: 11px;
+}
+.family-legend.short {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+.family-legend span,
+.closeness,
+.closeness > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.closeness {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.closeness > span {
+  gap: 3px;
+}
+.closeness i {
+  width: 23px;
+  height: 6px;
+  border-radius: 3px;
+}
+.closeness small {
+  font: 11px/1.35 var(--font-mono);
+  color: var(--ink-3);
+}
+.rating {
+  gap: 9px;
+}
+.citations {
+  gap: 5px;
+}
+.citation {
+  font: 400 11px/1.45 var(--font-mono);
+  color: var(--ink-3);
+  overflow-wrap: anywhere;
+}
+.family-sources {
+  columns: 2;
+  column-gap: 40px;
+}
+.family-sources li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  break-inside: avoid;
+  padding-bottom: 10px;
+}
+.family-sources .citation {
+  font: 400 14px/1.5 var(--font-sans);
+  color: var(--ink);
+}
+.profile-panel {
+  gap: 28px;
+  padding: 48px 28px 28px;
+}
+.profile-panel h1 {
+  margin: 20px 0 8px;
+}
+.path-steps {
+  gap: 0;
+}
+.step-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.step-name:before,
+.list-rows i {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--ink);
+  flex-shrink: 0;
+}
+.step-rail {
+  margin: 5px 0 5px 5px;
+  padding: 7px 0 10px 21px;
+  border-left: 1.5px solid var(--ink);
+  display: grid;
+  gap: 6px;
+}
+.step-rail p,
+.relations p.t-en-small {
+  color: var(--ink-2);
+}
+.relations {
+  gap: 14px;
+}
+.relations .family-actions {
+  margin-top: 10px;
+}
+.profile-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-height: 88dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  z-index: 20;
+  border-radius: 24px 24px 0 0;
+  background: var(--surface);
+  padding: 0 20px max(24px, env(safe-area-inset-bottom));
+  display: grid;
+  gap: 16px;
+  outline: none;
+}
+.profile-sheet .sheet-handle {
+  display: grid;
+  place-items: center;
+  min-height: 30px;
+  margin-bottom: -12px;
+  touch-action: none;
+  cursor: grab;
+}
+.sheet-handle span {
+  width: 40px;
+  height: 4px;
+  background: var(--line);
+  border-radius: 3px;
+}
+.profile-sheet button {
+  text-align: left;
+}
+.profile-sheet .t-en-h2 {
+  font-size: 26px;
+}
+@media (max-width: 1199px) {
+  .family-section {
+    margin-top: 88px;
+  }
+  .family-teaser .family-flow {
+    flex: 1;
+  }
+  .family-teaser figure {
+    width: 49%;
+  }
+  .teaser-names {
+    gap: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .family-section {
+    margin-top: 64px;
+    gap: 18px;
+  }
+  .family-teaser {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .family-teaser figure {
+    width: 100%;
+  }
+  .family-teaser .family-flow {
+    gap: 20px;
+  }
+  .family-teaser .t-en-lead,
+  .family .t-en-lead {
+    font-size: 16px;
+  }
+  .family-sources {
+    columns: 1;
+  }
+  .family-box {
+    padding: 18px;
+  }
+  .family-actions {
+    gap: 16px;
+  }
+  .teaser-names .t-bn-title {
+    font-size: 22px;
+  }
+  .family .chip,
+  .family-teaser .chip {
+    max-width: 100%;
+  }
+  .family-legend.short {
+    gap: 12px;
+  }
+  .family-legend.short svg {
+    width: 23px;
+  }
+  .family-legend.short span {
+    gap: 4px;
+  }
+}
