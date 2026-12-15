@@ -38,7 +38,7 @@ export function Meter() {
   return (
     <div className="meter">
       <p className="meta">how sure are we about the origins</p>
-      <div className="coverage" aria-label={total + " entries"}>
+      <div className="coverage" role="img" aria-label={total + " entries"}>
         {coverage.map(({ status, count }) => (
           <i key={status} style={{ flex: count }} />
         ))}

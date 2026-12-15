@@ -383,3 +383,19 @@
     font-size: 11px;
   }
 }
+.entry-page .section {
+  margin-top: 136px;
+}
+@media (max-width: 1199px) {
+  .entry-page .section {
+    margin-top: 104px;
+  }
+}
+@media (max-width: 767px) {
+  .entry-page .section {
+    margin-top: 72px;
+  }
+  .entry-page .road:not(.no-map) {
+    margin-top: 28px;
+  }
+}

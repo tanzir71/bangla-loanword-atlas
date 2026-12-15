@@ -10,7 +10,11 @@ function Brand() {
   const script = useEdition(),
     link = useLink();
   return (
-    <a className="pill brand" aria-label="Dhar atlas" href={link()}>
+    <a
+      className="pill brand"
+      aria-label={script === "bn" ? "ধার - Dhar atlas" : "Dhar atlas"}
+      href={link()}
+    >
       {script === "bn" ? <span lang="bn">ধার</span> : "dhar"}
     </a>
   );

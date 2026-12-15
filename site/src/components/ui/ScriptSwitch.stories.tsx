@@ -14,3 +14,6 @@ export const PhoneticMobile = () => (
     <ScriptSwitch compact />
   </EditionProvider>
 );
+
+BanglaMobile.parameters = { viewport: { defaultViewport: "mobile2" } };
+PhoneticMobile.parameters = BanglaMobile.parameters;
