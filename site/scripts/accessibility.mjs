@@ -9,6 +9,10 @@ try {
   const context = await browser.newContext({ reducedMotion: "reduce" });
   const page = await context.newPage();
   page.on("pageerror", (e) => failures.push(e.message));
+  page.on("response", (response) => {
+    if (response.status() >= 400)
+      failures.push([response.status(), response.url()]);
+  });
   async function audit(path, width, isStory = false) {
     await page.setViewportSize({ width, height: 900 });
     const response = await page.goto(site + path);
