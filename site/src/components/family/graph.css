@@ -134,3 +134,21 @@
     font-size: 13px;
   }
 }
+
+.node-hit {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  width: clamp(14px, 3%, 28px);
+  aspect-ratio: 1;
+}
+.node-hit.small {
+  width: 1.15%;
+}
+.node-hit:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.net-tip {
+  z-index: 2;
+}

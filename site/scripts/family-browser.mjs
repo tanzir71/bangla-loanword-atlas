@@ -243,7 +243,7 @@ try {
     "0.2",
   );
   await page.locator(".explorer-toolbar button").first().click();
-  await page.locator('[data-node="sylheti"]').press("Enter");
+  await page.locator('[data-select="sylheti"]').press("Enter");
   await page.waitForSelector(".profile-panel");
   assert.match(await page.locator(".profile-panel").innerText(), /Persian/);
   await page.keyboard.press("Escape");

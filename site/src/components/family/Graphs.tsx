@@ -347,34 +347,7 @@ export function DegreeGraph({
                   "net-dot net-" + n.group + (chosen ? " selected" : "")
                 }
                 data-node={n.id}
-                role={preview ? undefined : "button"}
-                tabIndex={preview ? undefined : 0}
-                aria-label={
-                  preview
-                    ? undefined
-                    : [
-                        n.label,
-                        chosen
-                          ? ordinal(n.degree)
-                          : n.group === "sister"
-                            ? ph && n.nativeScript === "Beng"
-                              ? nativeLatin[n.id]
-                              : n.native
-                            : n.entries,
-                      ]
-                        .filter(Boolean)
-                        .join(" ")
-                }
-                aria-pressed={preview ? undefined : chosen}
                 onClick={() => onSelect?.(n.id)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    e.preventDefault();
-                    onSelect?.(n.id);
-                  }
-                }}
-                onFocus={() => setHover(n.id)}
-                onBlur={() => setHover("")}
                 onMouseEnter={() => !preview && setHover(n.id)}
                 onMouseLeave={() => setHover("")}
               >
@@ -443,6 +416,33 @@ export function DegreeGraph({
           )}
         </g>
       </svg>
+
+      {/* Keep controls outside the image role so assistive technology can expose them. */}
+      {!preview &&
+        ordered
+          .filter((n) => n.degree)
+          .map((n) => {
+            const [x, y] = pos[n.id];
+            return (
+              <button
+                key={n.id}
+                type="button"
+                className={"node-hit" + (n.cluster ? " small" : "")}
+                data-select={n.id}
+                aria-label={n.label}
+                aria-pressed={selectedId === n.id}
+                style={{ left: x / 9 + "%", top: y / 8.6 + "%" }}
+                onClick={() => onSelect?.(n.id)}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") onSelect?.("");
+                }}
+                onFocus={() => setHover(n.id)}
+                onBlur={() => setHover("")}
+                onMouseEnter={() => setHover(n.id)}
+                onMouseLeave={() => setHover("")}
+              />
+            );
+          })}
       {hovered && parent && (
         <div
           className="net-tip"
