@@ -301,6 +301,7 @@ export function ArrivalMap({
         </>
       )}
       {custom?.map((pin) => {
+        if (small && !pin.form && !pin.label) return null;
         const [x, y] = place(pin.place, variant);
         const location =
           variant === "crop-dom"
@@ -319,7 +320,12 @@ export function ArrivalMap({
             {pin.label}{" "}
             {pin.form && (
               <b
-                lang={pin.script}
+                lang={
+                  pin.script === "bn" && script === "latin"
+                    ? "bn-Latn"
+                    : (pin.script ??
+                      (pin.place === "lisbon" ? "pt" : undefined))
+                }
                 dir={pin.script === "ar" || pin.script === "fa" ? "rtl" : "ltr"}
               >
                 {pin.script === "bn" && entry ? (

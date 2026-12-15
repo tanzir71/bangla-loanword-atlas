@@ -18,7 +18,8 @@
     "assets": "npm run maps && tsx scripts/search.ts",
     "check-links": "node scripts/check-links.mjs",
     "postbuild": "node scripts/aliases.mjs",
-    "accessibility": "node scripts/accessibility.mjs"
+    "accessibility": "node scripts/accessibility.mjs",
+    "visual": "node scripts/visual.mjs"
   },
   "dependencies": {
     "@fontsource/anek-bangla": "^5.2.0",

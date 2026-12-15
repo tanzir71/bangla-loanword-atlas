@@ -1,0 +1,94 @@
+{
+  "tiles": {
+    "Handle with care": [
+      "w-khalas"
+    ],
+    "Breath and body": [
+      "w-dom",
+      "w-panja",
+      "w-kodom"
+    ],
+    "Force and nerve": [
+      "w-jor",
+      "w-beporoa",
+      "w-takot"
+    ],
+    "Motion and road": [
+      "w-rowna",
+      "w-lagam",
+      "w-sofor"
+    ],
+    "City, ground and walls": [
+      "w-shurongo",
+      "w-shohor",
+      "w-elaka"
+    ],
+    "Word, proof and answer": [
+      "w-jobab",
+      "w-khobor",
+      "w-hajir"
+    ],
+    "Things you can hold": [
+      "w-janala",
+      "w-baranda",
+      "w-balti"
+    ],
+    "Sky, weather and light": [
+      "w-asman",
+      "w-chokmok",
+      "w-roshnai"
+    ],
+    "Mind and mood": [
+      "w-mejaj",
+      "w-kheyal",
+      "w-khoshmejaj"
+    ],
+    "Time and turn": [
+      "w-bodol",
+      "w-lohoma",
+      "w-fursot"
+    ],
+    "Craft, metal and tools": [
+      "w-karigor",
+      "w-noksha",
+      "w-ispat"
+    ],
+    "Worth and trade": [
+      "w-nilam",
+      "w-ojon",
+      "w-hishab"
+    ],
+    "Heat, powder and noise": [
+      "w-barud",
+      "w-awaj",
+      "w-gorom"
+    ],
+    "Game and stake": [
+      "w-turup",
+      "w-baji",
+      "w-tekka"
+    ],
+    "Set phrases": [
+      "p-ekdom-na",
+      "p-ekdom-shoja"
+    ],
+    "Mark and trace": [
+      "w-dag",
+      "w-porda",
+      "w-ayna"
+    ],
+    "Water and ships": [
+      "w-doriya",
+      "w-kinara",
+      "w-jahaj"
+    ]
+  },
+  "mobile": [
+    "Breath and body",
+    "Force and nerve",
+    "Motion and road",
+    "Things you can hold",
+    "Worth and trade",
+    "Water and ships"
+  ]
+}
