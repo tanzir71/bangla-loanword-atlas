@@ -16,7 +16,8 @@
     "prestorybook": "npm run assets",
     "prebuild-storybook": "npm run assets",
     "assets": "npm run maps && tsx scripts/search.ts",
-    "check-links": "node scripts/check-links.mjs"
+    "check-links": "node scripts/check-links.mjs",
+    "postbuild": "node scripts/aliases.mjs"
   },
   "dependencies": {
     "@fontsource/anek-bangla": "^5.2.0",

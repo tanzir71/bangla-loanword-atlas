@@ -1,3 +1,4 @@
+import { alternates } from "../../../../lib/metadata";
 import { notFound } from "next/navigation";
 import { entries, headline, index } from "../../../../lib/bank";
 import { stories } from "../../../../lib/content";
@@ -20,6 +21,7 @@ export async function generateMetadata({ params }: Props) {
   const description = stories.get(id)?.summary ?? e.meaning;
   return {
     title,
+    alternates: alternates((await params).script, "word/" + id + "/"),
     description,
     openGraph: { title, description, type: "article" },
   };

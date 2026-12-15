@@ -4,9 +4,11 @@ import Markdown from "react-markdown";
 import gfm from "remark-gfm";
 import { Mixed } from "../../../components/ui/Edition";
 import { SourcesPage } from "../../../components/sections/Browse";
-export const metadata = {
-  title: "Sources and method - Bangla Loanword Atlas - ধার",
-};
+import { metadataFor } from "../../../lib/metadata";
+export const generateMetadata = metadataFor(
+  "sources/",
+  "Sources and method - Bangla Loanword Atlas - ধার",
+);
 const rich = (children: ReactNode) =>
   Children.map(children, (c) =>
     typeof c === "string" ? <Mixed text={c} /> : c,
