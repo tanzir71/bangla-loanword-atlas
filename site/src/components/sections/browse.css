@@ -1,0 +1,150 @@
+.browse {
+  padding-top: 64px;
+}
+.browse h1 {
+  margin: 32px 0;
+}
+.language-banner {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  gap: 48px;
+}
+.language-banner p {
+  margin: 16px 0;
+  color: var(--ink-2);
+}
+.language-banner h1 span {
+  font-weight: 400;
+}
+.browse-group {
+  margin-top: 72px;
+}
+.browse-group h2 {
+  margin-bottom: 28px;
+}
+.theme-banner {
+  margin: 36px 0 40px;
+  width: min(100%, 550px);
+  background: var(--surface);
+  padding: 32px;
+  border-radius: 24px;
+}
+.sorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: end;
+  margin-bottom: 32px;
+}
+.sorts label {
+  display: grid;
+  gap: 8px;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.sorts select,
+.sorts button {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+.sorts select {
+  background: var(--surface);
+  max-width: 100%;
+}
+.directory {
+  display: grid;
+  gap: 6px;
+  margin-top: 16px;
+}
+.directory a {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 2fr 1fr 0.5fr;
+  align-items: center;
+  padding: 16px 24px;
+  gap: 16px;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.directory a:hover {
+  background: var(--well);
+}
+.directory .meta {
+  color: var(--ink-2);
+}
+.prose,
+.browse > .meter {
+  max-width: 820px;
+}
+.prose p,
+.prose li {
+  margin: 16px 0;
+}
+.prose h2 {
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 500;
+  margin: 48px 0 20px;
+}
+.prose li {
+  list-style: disc;
+  margin-left: 20px;
+}
+.prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.table-wrap {
+  overflow: auto;
+  border-radius: 16px;
+}
+.prose table {
+  background: var(--surface);
+  text-align: left;
+  font-size: 14px;
+  width: 100%;
+}
+.prose :is(td, th) {
+  padding: 12px 16px;
+  vertical-align: top;
+}
+.prose th {
+  background: var(--well);
+}
+@media (max-width: 767px) {
+  .browse {
+    padding-top: 32px;
+  }
+  .language-banner {
+    display: block;
+  }
+  .sorts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .sorts label {
+    min-width: 0;
+  }
+  .sorts select {
+    padding: 0 8px;
+  }
+  .directory a {
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 14px;
+  }
+  .directory a > span:nth-child(3) {
+    grid-column: 1/-1;
+  }
+  .directory a > span:nth-child(even) {
+    text-align: right;
+  }
+  .prose table {
+    min-width: 520px;
+  }
+}
