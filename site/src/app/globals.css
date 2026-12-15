@@ -1,1 +1,95 @@
 @import "tailwindcss";
+@import "../styles/tokens.css";
+@import "@fontsource/anek-bangla/bengali-400.css";
+@import "@fontsource/anek-bangla/bengali-500.css";
+@import "@fontsource/geist/latin-400.css";
+@import "@fontsource/geist/latin-500.css";
+@import "@fontsource/jetbrains-mono/latin-400.css";
+@import "@fontsource/rubik/arabic-400.css";
+@import "@fontsource/noto-sans-arabic/arabic-400.css";
+@import "@fontsource/tiro-devanagari-hindi/devanagari-400.css";
+@import "@fontsource/anek-gujarati/gujarati-400.css";
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-well: var(--well);
+  --color-land: var(--land);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-on-ink: var(--on-ink);
+  --color-lang-persian: var(--lang-persian);
+  --color-lang-text-persian: var(--lang-text-persian);
+  --color-lang-arabic: var(--lang-arabic);
+  --color-lang-text-arabic: var(--lang-text-arabic);
+  --color-lang-portuguese: var(--lang-portuguese);
+  --color-lang-text-portuguese: var(--lang-text-portuguese);
+  --color-lang-english: var(--lang-english);
+  --color-lang-text-english: var(--lang-text-english);
+  --color-lang-turkic: var(--lang-turkic);
+  --color-lang-text-turkic: var(--lang-text-turkic);
+  --color-lang-dutch: var(--lang-dutch);
+  --color-lang-text-dutch: var(--lang-text-dutch);
+  --color-lang-other: var(--lang-other);
+  --color-lang-text-other: var(--lang-text-other);
+  --spacing-xs: var(--space-xs);
+  --spacing-s: var(--space-s);
+  --spacing-m: var(--space-m);
+  --spacing-l: var(--space-l);
+  --spacing-xl: var(--space-xl);
+  --spacing-2xl: var(--space-2xl);
+  --spacing-3xl: var(--space-3xl);
+}
+@theme {
+  --radius-s: 8px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-pill: 999px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16px/1.6 var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+[lang="bn"] {
+  font-family: var(--font-bn);
+}
+:is([lang="ar"], [lang="fa"], [lang="ur"]) {
+  font-family: var(--font-ar);
+}
+:is([lang="hi"], [lang="mr"], [lang="sa"]) {
+  font-family: var(--font-deva);
+}
+[lang="gu"] {
+  font-family: var(--font-gujr);
+}
+button,
+summary {
+  cursor: pointer;
+}
+a,
+button {
+  transition:
+    color 0.15s,
+    background-color 0.15s;
+}
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+:target {
+  scroll-margin-top: 108px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
