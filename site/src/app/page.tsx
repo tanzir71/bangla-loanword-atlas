@@ -1,3 +1,5 @@
+import { WordWall } from "../components/sections/atlas/WordWall";
+import { ThemesGrid, Footer } from "../components/sections/atlas/End";
 import { Nav } from "../components/ui/Nav";
 import {
   Hero,
@@ -12,7 +14,10 @@ export default function Atlas() {
         <Hero />
         <LanguageStrip />
         <WaysIn />
+        <WordWall />
+        <ThemesGrid />
       </main>
+      <Footer />
     </div>
   );
 }

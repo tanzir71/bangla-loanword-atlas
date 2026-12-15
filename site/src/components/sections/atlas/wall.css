@@ -1,0 +1,349 @@
+.wall-head,
+.controls,
+.segmented,
+.foot-links,
+.foot-top,
+.wall-label > div,
+.wall-label a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wall-head,
+.foot-top {
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.segmented {
+  gap: 0;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--surface);
+  width: max-content;
+}
+.segmented button {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-radius: 999px;
+  line-height: 18px;
+}
+.segmented button:hover {
+  background: var(--well);
+}
+.segmented button[aria-pressed="true"] {
+  color: var(--paper);
+  background: var(--ink);
+}
+.wall-note {
+  margin: 28px 0 24px;
+  color: var(--ink-2);
+}
+.wall-row {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 56px;
+  padding: 36px 0;
+  margin-bottom: 8px;
+}
+.wall-label {
+  position: relative;
+}
+.wall-label i,
+.accordion i {
+  display: block;
+  border-radius: 8px;
+  width: 24px;
+  height: 4px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.wall-label > div {
+  padding-top: 12px;
+  gap: 12px;
+}
+.wall-label a:hover strong {
+  text-decoration: underline;
+}
+.wall-label .native {
+  font-size: 14px;
+  color: var(--ink-3);
+}
+.wall-label p {
+  margin-top: 6px;
+}
+.wall-label p + p {
+  font-size: 11px;
+  max-width: 230px;
+}
+.word-grid {
+  display: grid;
+  --cols: 8;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  row-gap: 14px;
+  align-content: start;
+}
+.word-grid li {
+  line-height: 1;
+  min-width: 0;
+}
+.wall-word {
+  position: relative;
+  display: inline-block;
+  border-radius: 8px;
+  margin-left: -10px;
+  padding: 0 10px;
+  vertical-align: top;
+}
+.wall-word > span:first-child {
+  display: inline-block;
+  white-space: nowrap;
+}
+.wall-word:is(:hover, :focus-visible) {
+  color: var(--paper) !important;
+  background: var(--ink);
+}
+.pop {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 5;
+  padding-top: 10px;
+}
+.pop.right {
+  left: auto;
+  right: 0;
+}
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 32px;
+}
+.all-themes {
+  background: var(--well);
+  justify-content: space-between;
+}
+.all-themes:hover {
+  background: var(--land);
+}
+.all-mobile.mobile {
+  display: none;
+}
+footer {
+  margin-top: 160px;
+}
+.foot-top {
+  align-items: start;
+  gap: 36px;
+}
+.foot-top > div:first-child {
+  max-width: 360px;
+}
+.foot-top > div:last-child {
+  width: min(520px, 50%);
+}
+.foot-top p.t-en-small {
+  margin-top: 12px;
+  color: var(--ink-2);
+}
+.foot-links {
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+footer > p.meta {
+  margin-top: 40px;
+  max-width: 780px;
+  font-size: 11px;
+}
+.coverage {
+  display: flex;
+  gap: 2px;
+  height: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.coverage i {
+  background: var(--ink);
+  border-radius: 4px;
+}
+.coverage i + i {
+  background: var(--ink-2);
+}
+.coverage i:last-child {
+  background: var(--well);
+}
+.meter .meta:last-child {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--ink-2);
+}
+.filters .controls {
+  flex-direction: column;
+  align-items: start;
+  margin: 20px 0;
+}
+.filters select,
+.filters > .chip {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  margin-top: 8px;
+}
+.filters select {
+  background: var(--surface);
+  margin-bottom: 16px;
+}
+@media (max-width: 1199px) {
+  .wall-head {
+    align-items: start;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .wall-row {
+    grid-template-columns: 170px 1fr;
+    gap: 24px;
+  }
+  .word-grid {
+    --cols: 5;
+  }
+  .theme-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .wall-label > div {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 767px) {
+  .theme-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .theme-grid:not(.expanded) .tile:nth-child(n + 7),
+  .theme-grid .all-themes {
+    display: none;
+  }
+  .all-mobile.mobile {
+    display: inline-flex;
+    margin-top: 20px;
+    padding: 0 16px;
+  }
+  .wall-head {
+    margin-bottom: 28px;
+  }
+  .wall-head .controls {
+    max-width: calc(100% + 32px);
+    overflow: auto;
+    margin: 0 -16px;
+    padding: 0 16px;
+    scrollbar-width: none;
+    align-self: stretch;
+  }
+  .segmented button {
+    min-height: 40px;
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+  .wall-row {
+    display: block;
+    padding: 0;
+    margin-bottom: 32px;
+  }
+  .wall-row.collapsed {
+    margin-bottom: 8px;
+  }
+  .wall-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 12px;
+  }
+  .wall-label p {
+    margin: 0;
+    font-size: 11px;
+  }
+  .wall-label > div {
+    padding: 0;
+  }
+  .wall-label i,
+  .accordion i {
+    width: 16px;
+    position: static;
+  }
+  .wall-label strong,
+  .accordion strong {
+    font-size: 16px;
+  }
+  .wall-label a {
+    min-height: 40px;
+  }
+  .collapse-group {
+    margin-left: auto;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+  .accordion {
+    border-radius: 14px;
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    align-items: center;
+    padding: 14px 16px;
+    background: var(--surface);
+  }
+  .accordion .meta {
+    margin-left: auto;
+  }
+  .word-grid {
+    --cols: 3;
+    row-gap: 6px;
+  }
+  .wall-word {
+    margin: 0;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0;
+  }
+  .wall-word .t-bn-wall {
+    font-size: 18px;
+  }
+  .wall-word .t-ph-wall {
+    font-size: 16px;
+  }
+  .wall-word > span:first-child {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    width: max-content;
+    max-width: calc(200vw / 3 - 24px);
+  }
+  .word-grid .chip {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  footer {
+    margin-top: 88px;
+  }
+  .foot-top {
+    flex-direction: column;
+  }
+  .foot-top > div:last-child {
+    width: 100%;
+  }
+  .meter .meta:last-child {
+    gap: 8px;
+    font-size: 10px;
+  }
+  .foot-links {
+    gap: 6px;
+  }
+  .foot-links .chip {
+    font-size: 12px;
+  }
+}
