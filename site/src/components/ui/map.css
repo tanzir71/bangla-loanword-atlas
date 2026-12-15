@@ -140,3 +140,14 @@
     padding: 3px 6px;
   }
 }
+.map-pin:empty {
+  display: none;
+}
+@media (max-width: 767px) {
+  .mobile .arrival.mobile .map-pin[href] {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    background: transparent;
+  }
+}

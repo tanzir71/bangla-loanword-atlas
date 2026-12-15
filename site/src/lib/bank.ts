@@ -152,3 +152,17 @@ export function roadFor(e: Entry, story?: Story): Story["chapters"] {
   ];
 }
 export { default as copy } from "../../../content/atlas.json";
+
+import selections from "../../../content/themes.json";
+export const mobileThemes = selections.mobile;
+export const themeExamples = (name: string) =>
+  selections.tiles[name as keyof typeof selections.tiles]?.map((id) =>
+    index.get(id)!,
+  ) ?? [];
+
+import nilam from "../../../content/stories/w-nilam.json";
+import dom from "../../../content/stories/w-dom.json";
+export const previewStops = (entry: Entry): Stop[] => {
+  const story = [nilam, dom].find((s) => s.id === entry.id);
+  return story ? (story.journey as Stop[]) : journeyFor(entry);
+};

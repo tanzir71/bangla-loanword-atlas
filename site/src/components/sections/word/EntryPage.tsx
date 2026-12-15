@@ -233,7 +233,11 @@ function Usage({ entry: e, story }: Props) {
             </h3>
             {e.title && (
               <p className="t-en-h3">
-                {e.title} ({e.latin})
+                {e.title} (
+                <span lang="bn-Latn">
+                  {wordForm(e, "latin").replace(/^./, (c) => c.toUpperCase())}
+                </span>
+                )
               </p>
             )}
             <blockquote className="t-en-h2">“{e.line}”</blockquote>

@@ -224,7 +224,7 @@ footer > p.meta {
     gap: 12px;
     margin-top: 24px;
   }
-  .theme-grid:not(.expanded) .tile:nth-child(n + 7),
+  .theme-grid:not(.expanded) .tile:not(.featured),
   .theme-grid .all-themes {
     display: none;
   }
@@ -345,5 +345,26 @@ footer > p.meta {
   }
   .foot-links .chip {
     font-size: 12px;
+  }
+}
+.word-tip .t-mono-small .dot:only-child {
+  outline: 1px solid var(--land);
+  outline-offset: 1px;
+  margin-right: 3px;
+}
+@media (max-width: 767px) {
+  .word-grid .wall-word {
+    min-width: 40px;
+  }
+  .wall-word .t-ph-wall {
+    font-size: 17px;
+  }
+  .wall-head .controls {
+    padding-bottom: 3px;
+  }
+}
+@media (min-width: 768px) and (max-width: 920px) {
+  .word-grid {
+    --cols: 4;
   }
 }

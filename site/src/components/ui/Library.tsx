@@ -2,12 +2,13 @@
 import { Fragment, type ReactNode } from "react";
 import {
   family,
-  journeyFor,
+  previewStops,
   languages,
   gloss,
   routeName,
   themeMix,
-  wallOrder,
+  themeExamples,
+  mobileThemes,
   total,
 } from "../../lib/bank";
 import { families, type Family, type Entry, type Stop } from "../../lib/types";
@@ -133,14 +134,17 @@ export function MixBar({ mix }: { mix: Record<Family, number> }) {
 }
 export function ThemeTile({ name, items }: { name: string; items: Entry[] }) {
   const link = useLink(),
-    examples = wallOrder(items.filter((e) => e.tier !== "avoid")).slice(0, 3);
+    examples = themeExamples(name);
   return (
-    <a className="tile" href={link("theme/" + slug(name) + "/")}>
+    <a
+      className={"tile" + (mobileThemes.includes(name) ? " featured" : "")}
+      href={link("theme/" + slug(name) + "/")}
+    >
       <div className="split">
         <span className="t-en-label">{name}</span>
         <span className="meta">{items.length}</span>
       </div>
-      <div>
+      <div className="examples">
         {(examples.length ? examples : items.slice(0, 3)).map((e) => (
           <Fragment key={e.id}>
             <Word entry={e} />{" "}
@@ -281,7 +285,7 @@ export function WordPopover({ entry: e }: { entry: Entry }) {
         </span>
       </span>
       <span className="t-mono-small">
-        {journeyFor(e).map((s, i) => (
+        {previewStops(e).map((s, i) => (
           <span key={i}>
             <Dot family={s.family} />{" "}
             {s.script === "bn" ? (

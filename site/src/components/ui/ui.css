@@ -309,7 +309,6 @@ body:has(dialog[open]) {
   animation: rise 0.25s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .word-tip .dot {
-  background: var(--paper) !important;
   width: 6px;
   height: 6px;
 }
@@ -481,5 +480,30 @@ body:has(dialog[open]) {
     height: auto;
     min-height: 48px;
     padding: 6px 12px;
+  }
+}
+.tile .meta {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.tile .split {
+  gap: 6px;
+}
+.tile .examples {
+  display: flex;
+  align-items: baseline;
+  gap: 0 9px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 767px) {
+  .tile .examples .t-bn-word {
+    font-size: 18px;
+  }
+  .tile .examples .t-ph-word {
+    font-size: 16px;
+  }
+  .tile .examples {
+    gap: 0 7px;
   }
 }

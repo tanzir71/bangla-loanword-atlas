@@ -82,3 +82,18 @@ for (const file of readdirSync(resolve("../content/stories")).filter((f) =>
     throw Error(file + ": " + String(e));
   }
 }
+
+import { themes, themeExamples, copy } from "./bank";
+for (const { name } of themes) {
+  const examples = themeExamples(name);
+  if (!examples.length || examples.some((e) => e?.theme !== name))
+    throw Error("Invalid tile examples for " + name);
+}
+for (const text of [
+  copy.hero,
+  copy.lead,
+  copy.origins,
+  copy.routes,
+  ...Object.values(copy.stories).flatMap(Object.values),
+])
+  validateText(text);
