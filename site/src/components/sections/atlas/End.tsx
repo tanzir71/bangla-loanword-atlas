@@ -1,4 +1,5 @@
 "use client";
+import { BuilderCredit } from "../../ui/BuilderCredit";
 import { useState } from "react";
 import { coverage, themes, total, updated } from "../../../lib/bank";
 import { repo } from "../../../lib/paths";
@@ -91,11 +92,14 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <p className="meta">
-        Origins come from English Wiktionary and Wikipedia (CC BY-SA), restated
-        in new words. Meanings, cautions and singing notes were written for the
-        bank, not taken from a dictionary.
-      </p>
+      <div className="foot-bottom">
+        <p className="meta">
+          Origins come from English Wiktionary and Wikipedia (CC BY-SA),
+          restated in new words. Meanings, cautions and singing notes were
+          written for the bank, not taken from a dictionary.
+        </p>
+        <BuilderCredit />
+      </div>
     </footer>
   );
 }

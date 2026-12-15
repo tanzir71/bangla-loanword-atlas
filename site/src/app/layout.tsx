@@ -5,6 +5,17 @@ import { description, title } from "../lib/metadata";
 export const metadata = {
   title,
   description,
+  icons: {
+    icon: [
+      {
+        url: base + "/icons/favicon-32.png",
+        sizes: "32x32",
+        type: "image/png",
+      },
+      { url: base + "/icons/dhar.svg", sizes: "any", type: "image/svg+xml" },
+    ],
+    apple: { url: base + "/icons/apple-touch-icon.png", sizes: "180x180" },
+  },
   openGraph: {
     title,
     description,

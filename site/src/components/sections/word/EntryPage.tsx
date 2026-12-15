@@ -30,6 +30,7 @@ import {
   SourceRow,
   WordCard,
 } from "../../ui/Library";
+import { BuilderCredit } from "../../ui/BuilderCredit";
 import { Road } from "./Road";
 import "./word.css";
 
@@ -520,6 +521,9 @@ export function EntryPage({ id, story }: { id: string; story?: Story }) {
         </section>
         <NextCards entry={e} />
       </main>
+      <footer className="mt-12">
+        <BuilderCredit />
+      </footer>
       <StickyBar entry={e} />
     </div>
   );
