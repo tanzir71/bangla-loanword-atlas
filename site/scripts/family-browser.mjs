@@ -140,6 +140,8 @@ const paths = [
   "rajbongshi/",
   "maithili/",
   "odia/",
+  "chatgaiya/",
+  "cousins/rohingya/",
   "cousins/kokborok/",
 ];
 try {
@@ -171,15 +173,48 @@ try {
           width;
         const issues = await page.evaluate(inspect);
         if (issues.length) errors.push([name, issues.slice(0, 8)]);
-        if (["", "assamese/", "cousins/shan/"].includes(path))
+        if (
+          [
+            "",
+            "assamese/",
+            "cousins/shan/",
+            "chatgaiya/",
+            "cousins/rohingya/",
+          ].includes(path)
+        )
           await page.screenshot({
             path: folder + "/" + name + ".png",
             fullPage: true,
             animations: "disabled",
           });
+        if (path === "chatgaiya/" || path === "cousins/rohingya/") {
+          const comparison = page.locator(".comparison");
+          assert.equal(
+            await comparison.locator(".regional tbody tr").count(),
+            3,
+          );
+          assert.equal(await comparison.locator(".number-label").count(), 10);
+          assert.match(await comparison.innerText(), /kuyir/);
+          assert.ok((await comparison.locator("a.citation").count()) >= 6);
+          await page.locator('.family-header a[href^="#comparison"]').click();
+          assert.equal(
+            new URL(page.url()).hash,
+            "#" + (await comparison.getAttribute("id")),
+          );
+          assert.ok(
+            (await comparison
+              .locator("a.t-en-label")
+              .evaluate((a) => a.href)) ===
+              site +
+                edition +
+                "/family/" +
+                (path === "chatgaiya/" ? "cousins/rohingya/" : "chatgaiya/"),
+          );
+        }
         if (!path) {
-          assert.equal(await page.locator(".net-dot:visible").count(), 45);
-          assert.equal(await page.locator(".list-rows button").count(), 45);
+          assert.equal(await page.locator(".sister-card").count(), 6);
+          assert.equal(await page.locator(".net-dot:visible").count(), 47);
+          assert.equal(await page.locator(".list-rows button").count(), 47);
           if (width >= 768)
             assert.equal(
               await page
@@ -219,6 +254,8 @@ try {
     ["bn/family/assamese/", 1440],
     ["latin/family/sylheti/", 390],
     ["bn/family/cousins/shan/", 1440],
+    ["bn/family/chatgaiya/", 390],
+    ["latin/family/cousins/rohingya/", 1440],
   ]) {
     await open(route, width);
     const { violations } = await new AxeBuilder({ page }).analyze();
@@ -245,7 +282,7 @@ try {
   await page.keyboard.press("Escape");
   await page.waitForSelector(".network-intro");
   await page.locator(".explorer-toolbar button").nth(2).click();
-  assert.equal(await page.locator(".net-dot").count(), 45);
+  assert.equal(await page.locator(".net-dot").count(), 47);
   assert.equal(
     await page
       .locator('[data-node="assamese"] circle')
@@ -257,6 +294,16 @@ try {
   await page.locator('[data-select="sylheti"]').press("Enter");
   await page.waitForSelector(".profile-panel");
   assert.match(await page.locator(".profile-panel").innerText(), /Persian/);
+  await page.keyboard.press("Escape");
+  await page.getByPlaceholder("Find a language").fill("Chittagonian");
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".profile-panel");
+  assert.match(page.url(), /select=chatgaiya/);
+  await page.keyboard.press("Escape");
+  await page.locator('[data-select="rohingya"]').press("Enter");
+  await page.waitForSelector(".profile-panel");
+  assert.equal(await page.locator(".draw-path").count(), 2);
+  assert.match(await page.locator(".path-steps").innerText(), /Chatgaiya/);
   await page.keyboard.press("Escape");
   await page.getByPlaceholder("Find a language").fill("Kokborok");
   await page.keyboard.press("Enter");
@@ -296,7 +343,8 @@ try {
   });
   assert.deepEqual(errors, []);
   console.log(
-    "64 responsive layouts, mobile tabs, navigation, graph, clipboard, bottom sheet and print passed",
+    paths.length * 8 +
+      " responsive layouts, mobile tabs, navigation, graph, clipboard, bottom sheet and print passed",
   );
 } finally {
   if (errors.length) console.error(JSON.stringify(errors.slice(0, 12)));

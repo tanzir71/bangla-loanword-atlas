@@ -114,9 +114,9 @@ a.family-box:hover,
   flex-shrink: 1;
 }
 .teaser-names {
-  display: flex;
-  gap: 18px 28px;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 24px;
 }
 .teaser-names a {
   display: grid;
@@ -272,6 +272,7 @@ a.family-box:hover,
     width: 49%;
   }
   .teaser-names {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
   }
 }

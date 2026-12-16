@@ -145,13 +145,16 @@ export const sisterSchema = z.strictObject({
   ipa: text.nullable(),
   region: text,
   scripts: text,
-  closeness: z.strictObject({
-    phrase: text,
-    levels: z
-      .array(z.tuple([z.string(), z.number().min(0).max(5).multipleOf(0.5)]))
-      .min(1),
-    source: z.literal("brief"),
-  }),
+  closeness: z.union([
+    z.strictObject({
+      phrase: text,
+      levels: z
+        .array(z.tuple([z.string(), z.number().min(0).max(5).multipleOf(0.5)]))
+        .min(1),
+      source: z.literal("brief"),
+    }),
+    z.strictObject({ phrase: text, source: text.refine((s) => s !== "brief") }),
+  ]),
   callout: fact.nullable(),
   mutual: z.array(id),
   alike: z.array(fact),
@@ -186,6 +189,17 @@ export const cousinSchema = z.strictObject({
   path: z.array(id).optional(),
   mutual: z.array(id).optional(),
   alsoThrough: z.record(id, z.array(id)).optional(),
+  comparison: z
+    .strictObject({
+      with: id,
+      title: text,
+      intro: text,
+      headings: z.tuple([text, text, text]),
+      rows: z.array(z.tuple([text, text, text])).min(1),
+      sources: refs,
+      notes: z.array(fact).min(1),
+    })
+    .optional(),
   cheatsheet,
 });
 const refCell = z.object({ text, latin: text });

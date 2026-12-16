@@ -1,10 +1,15 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
-import { graph, sisters, nativeLatin } from "../../lib/family-data";
+import {
+  graph,
+  sisters,
+  nativeLatin,
+  matchesLanguage,
+} from "../../lib/family-data";
 import { ordinal, relation, destination } from "../../lib/family";
 import type { Edge, FamilyNode } from "../../lib/family-schema";
 import { useEdition, useLink } from "../ui/Edition";
-import { Legend } from "./Common";
+import { Legend, Citations } from "./Common";
 import "./graph.css";
 const ink = "var(--ink)",
   secondary = "var(--ink-2)",
@@ -40,6 +45,8 @@ const radius = (n: FamilyNode) =>
 const dash = (e: Edge) =>
   e.kind === "borrowing" ? "5 4" : e.kind === "contact" ? "0.5 4" : undefined;
 const anchors: Record<string, string> = {
+  chatgaiya: "start",
+  rohingya: "start",
   assamese: "start",
   portuguese: "bottom",
   kamrupi: "top",
@@ -60,6 +67,7 @@ function direction(n: FamilyNode, x: number, y: number) {
   );
 }
 const nativeLang: Record<string, string> = {
+  chatgaiya: "bn",
   assamese: "as",
   rajbongshi: "bn",
   maithili: "mai",
@@ -117,7 +125,7 @@ export function GraphLabel({
         {n.label}
         {selected ? (
           <tspan className="net-count"> {ordinal(n.degree)}</tspan>
-        ) : detail && n.group === "sister" ? (
+        ) : detail && n.group === "sister" && name !== n.label ? (
           <tspan
             className="net-native"
             dx="3"
@@ -198,10 +206,7 @@ export function DegreeGraph({
           graph
             .neighbours(n.id)
             .some((p) => graph.edge(n.id, p).kind === filter.relation)) &&
-        (!query ||
-          [n.label, n.native, nativeLatin[n.id]].some((k) =>
-            k?.toLowerCase().includes(query),
-          )))
+        (!query || matchesLanguage(n, query)))
     );
   }
   const visible = (n: FamilyNode) =>
@@ -592,6 +597,7 @@ export function EgoGraph({ sisterId }: { sisterId: string }) {
       <Legend short />
       <figcaption className="t-en-small">
         Mutual connection: {graph.node(mutual).label}. {evidence.evidence}
+        <Citations ids={evidence.sources} />
       </figcaption>
     </figure>
   );

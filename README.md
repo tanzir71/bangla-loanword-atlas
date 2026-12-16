@@ -12,7 +12,7 @@ Run `node scripts/build.mjs --check` to validate the bank without writing files.
 
 ## Language family network
 
-[Explore the network](https://tanzir71.github.io/bangla-loanword-atlas/family/) or follow the [path to Shan](https://tanzir71.github.io/bangla-loanword-atlas/family/?select=shan). The five comparisons and nineteen cousin profiles draw on [family data](content/family/) and its [source register](content/family/sources.json). A degree counts steps across documented family, borrowing and contact links. Closeness ratings are editorial.
+[Explore the network](https://tanzir71.github.io/bangla-loanword-atlas/family/) or follow the [path to Shan](https://tanzir71.github.io/bangla-loanword-atlas/family/?select=shan). Compare [Chatgaiya and Rohingya](https://tanzir71.github.io/bangla-loanword-atlas/bn/family/cousins/rohingya/#comparison) across the Naf River. The sister comparisons and cousin profiles draw on [family data](content/family/) and its [source register](content/family/sources.json). A degree counts steps across documented family, borrowing and contact links. Closeness ratings are editorial.
 
 Run `node scripts/check-family.mjs` from the repository root to check the supplied network snapshot. From `site/`, `npm run family` also validates every profile and citation with Zod and collects the pages for the static build. The app calculates the shortest paths and lender counts from the current bank. Adding a cousin to the network creates an automatic profile. A matching JSON file under `content/family/cousins/` adds sourced material.
 

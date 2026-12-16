@@ -262,5 +262,61 @@
  "or-roman": {
   "title": "Library of Congress · Odia romanization table",
   "url": "https://www.loc.gov/catdir/cpso/romanization/odia-oriya.pdf"
+ },
+ "ctg-glotto": {
+  "title": "Glottolog · Chittagonian (ctg)",
+  "url": "https://glottolog.org/resource/languoid/id/chit1275"
+ },
+ "rhg-glotto": {
+  "title": "Glottolog · Rohingya (rhg)",
+  "url": "https://glottolog.org/resource/languoid/id/rohi1238"
+ },
+ "ctg-hoque": {
+  "title": "M. A. Hoque · Chittagonian Variety, IIUC Studies 12 (2015), pp. 41–49",
+  "url": "https://doi.org/10.3329/iiucs.v12i0.30580"
+ },
+ "ctg-grammar": {
+  "title": "Dipto et al. · Bangla dialect features (2025), p. 3",
+  "url": "https://aclanthology.org/2025.ijcnlp-short.17.pdf#page=3"
+ },
+ "ctg-kothon": {
+  "title": "Faisal et al. · Kothon (2026), table 7",
+  "url": "https://doi.org/10.1016/j.dib.2026.112789"
+ },
+ "ctg-phrasebook": {
+  "title": "Wikivoyage contributors · Chittagonian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Chittagonian_phrasebook"
+ },
+ "twb-regions": {
+  "title": "What Matters? 17 · Chittagonian and Rohingya (2019), pp. 1–2",
+  "url": "https://translatorswithoutborders.org/wp-content/uploads/2019/01/What-Matters-Humanitarian-Feedback-Bulletin_Issue_17_English.pdf#page=1"
+ },
+ "twb-education": {
+  "title": "Translators without Borders · Rohingya language guidance for education, pp. 3–4",
+  "url": "https://clearglobal.org/wp-content/uploads/2019/07/Education-Guide-1.pdf#page=3"
+ },
+ "twb-meaning": {
+  "title": "Translators without Borders · Bangladesh field interviews (2019), p. 10",
+  "url": "https://clearglobal.org/wp-content/uploads/2019/09/ENG-Bangladesh-Report_online_FINAL.pdf#page=10"
+ },
+ "twb-safety": {
+  "title": "Translators without Borders · Cross-border trends (2019), p. 17",
+  "url": "https://clearglobal.org/wp-content/uploads/2019/09/ENG-Cross-border-Report_online_FINAL.pdf#page=17"
+ },
+ "unicef-cxb": {
+  "title": "UNICEF Bangladesh · Communication in Cox’s Bazar (2020), p. 16",
+  "url": "https://www.unicef.org/bangladesh/media/4451/file/Case%20Study%205_CXB%20C4D.pdf.pdf#page=16"
+ },
+ "rhg-unicode": {
+  "title": "The Unicode Standard · Hanifi Rohingya, §16.14",
+  "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-16/#G73728"
+ },
+ "twb-facts": {
+  "title": "Translators without Borders · Rohingya language factsheet",
+  "url": "https://clearglobal.org/wp-content/uploads/2022/06/Rohingya-language-factsheet.pdf"
+ },
+ "rhg-name": {
+  "title": "Omniglot · Rohingya alphabets and language",
+  "url": "https://www.omniglot.com/writing/rohingya.htm"
  }
 }

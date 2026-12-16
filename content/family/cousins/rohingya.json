@@ -1,0 +1,251 @@
+{
+ "id": "rohingya",
+ "name": "Rohingya",
+ "iso": "rhg",
+ "family": "Eastern Indo-Aryan",
+ "degree": 2,
+ "path": [
+  "bangla",
+  "chatgaiya",
+  "rohingya"
+ ],
+ "standfirst": "People in Maungdaw and southern Cox’s Bazar can hear familiar words across the Naf River. Rohingya and Chatgaiya are closely related, but even a word as ordinary as “afternoon” can cause confusion.",
+ "sources": [
+  "rhg-glotto",
+  "rhg-unicode",
+  "twb-regions",
+  "twb-meaning",
+  "rhg-name"
+ ],
+ "comparison": {
+  "with": "chatgaiya",
+  "title": "Chatgaiya and Rohingya",
+  "intro": "Chatgaiya varies from north to south. Around Cox’s Bazar and Teknaf, its vocabulary and pronunciation are closer to Rohingya than in northern Chattogram. Notice which two rows match.",
+  "headings": [
+   "Speech variety",
+   "Dog",
+   "Pregnancy"
+  ],
+  "rows": [
+   [
+    "Northern Chatgaiya",
+    "kuttei",
+    "gorbito"
+   ],
+   [
+    "Southern Chatgaiya",
+    "kuyir",
+    "shom-ola"
+   ],
+   [
+    "Rohingya",
+    "kuyir",
+    "shom-ola"
+   ]
+  ],
+  "sources": [
+   "twb-regions"
+  ],
+  "notes": [
+   [
+    "Counting to seven",
+    "Both languages use sair for four. In a guide for teachers, researchers recorded shaat for seven in Chatgaiya and hät in Rohingya. The words for zero differ too. Chatgaiya speakers said shun-no and Rohingya speakers said sifir.",
+    [
+     "twb-education"
+    ]
+   ],
+   [
+    "When is bikal?",
+    "A Rohingya interviewee in Cox’s Bazar explained that when a Bangladeshi speaker said bikal to mean “afternoon”, he understood it as “night”.",
+    [
+     "twb-meaning"
+    ]
+   ],
+   [
+    "Different sources for new words",
+    "Chittagonian interpreters used nirafot, from Bangla, when talking about safety. Newly arrived Rohingya speakers often used hefazot. UNICEF also records words entering Rohingya from Burmese, Arabic, Persian and Urdu.",
+    [
+     "twb-safety",
+     "unicef-cxb"
+    ]
+   ],
+   [
+    "How much gets through?",
+    "In a study reported by Translators without Borders, more than 30% of Rohingya participants had trouble understanding a simple sentence in Chatgaiya. That result describes one listening task. Understanding varies by region and by speaker.",
+    [
+     "twb-regions",
+     "twb-facts"
+    ]
+   ]
+  ]
+ },
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "sources": [
+     "rhg-unicode",
+     "rhg-glotto",
+     "twb-facts",
+     "rhg-name"
+    ],
+    "rows": [
+     {
+      "label": "Language",
+      "value": "Eastern Indo-Aryan",
+      "source": "rhg-name"
+     },
+     {
+      "label": "ISO 639-3",
+      "value": "rhg",
+      "source": "rhg-glotto"
+     },
+     {
+      "label": "Spoken in",
+      "value": "Rakhine State in Myanmar and communities in Bangladesh, including Cox’s Bazar",
+      "source": "twb-facts"
+     },
+     {
+      "label": "Writing",
+      "value": "Hanifi Rohingya, Arabic, Myanmar and Latin scripts",
+      "source": "rhg-unicode"
+     }
+    ]
+   },
+   {
+    "kind": "numbers",
+    "title": "numbers 1–10",
+    "sources": [
+     "twb-education"
+    ],
+    "rows": [
+     {
+      "n": 1,
+      "sister": {
+       "latin": "ek"
+      }
+     },
+     {
+      "n": 2,
+      "sister": {
+       "latin": "dui"
+      }
+     },
+     {
+      "n": 3,
+      "sister": {
+       "latin": "theen"
+      }
+     },
+     {
+      "n": 4,
+      "sister": {
+       "latin": "sair"
+      }
+     },
+     {
+      "n": 5,
+      "sister": {
+       "latin": "fās"
+      }
+     },
+     {
+      "n": 6,
+      "sister": {
+       "latin": "so"
+      }
+     },
+     {
+      "n": 7,
+      "sister": {
+       "latin": "hät"
+      }
+     },
+     {
+      "n": 8,
+      "sister": {
+       "latin": "āāshto"
+      }
+     },
+     {
+      "n": 9,
+      "sister": {
+       "latin": "no"
+      }
+     },
+     {
+      "n": 10,
+      "sister": {
+       "latin": "dosh"
+      }
+     }
+    ],
+    "note": "Spellings follow the field guide on page 4. The Bangla column uses the atlas’s usual spelling."
+   },
+   {
+    "kind": "rules",
+    "title": "how Hanifi works",
+    "sources": [
+     "rhg-unicode"
+    ],
+    "rules": [
+     {
+      "rule": "From right to left",
+      "detail": "Hanifi Rohingya letters join along a line, much as Arabic letters do."
+     },
+     {
+      "rule": "A script designed for Rohingya",
+      "detail": "The Rohingya Language Committee developed the alphabet in the 1980s under the guidance of Maulana Mohammed Hanif."
+     }
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "in the classroom",
+    "sources": [
+     "twb-education"
+    ],
+    "rules": [
+     {
+      "rule": "A ruler made of two words",
+      "detail": "The word fit-haim combines a form of English “feet” with the Rohingya word for “stick”."
+     },
+     {
+      "rule": "A pencil with two histories",
+      "detail": "In let-holom, the first part comes from English “lead”. The second goes back to Arabic qalam, “pen”."
+     },
+     {
+      "rule": "From English to Rohingya",
+      "detail": "The same education guide records eshkul for school and shok for chalk."
+     }
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "two ways to add",
+    "sources": [
+     "twb-education"
+    ],
+    "rules": [
+     {
+      "rule": "Learning maths in Myanmar",
+      "detail": "Researchers recorded pong for addition among newly arrived Rohingya speakers. The term comes from Burmese."
+     },
+     {
+      "rule": "Learning maths in Bangladesh",
+      "detail": "Some people who had lived longer in Bangladesh used zug, from Bangla [[যোগ|jog]]. Schooling and contact can change which words feel familiar."
+     }
+    ]
+   }
+  ],
+  "gaps": []
+ },
+ "_status": "sourced",
+ "native": {
+  "text": "Ruáingga",
+  "script": "Latn",
+  "latin": "Ruáingga",
+  "gloss": "Rohingya"
+ }
+}

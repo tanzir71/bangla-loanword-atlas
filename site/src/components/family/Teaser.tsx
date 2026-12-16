@@ -1,11 +1,12 @@
 "use client";
-import { graph, sisters } from "../../lib/family-data";
-import { useLink } from "../ui/Edition";
+import { graph, sisters, sisterCaption } from "../../lib/family-data";
+import { useEdition, useLink } from "../ui/Edition";
 import { Button, Icon, SectionHead } from "../ui/Library";
 import { Native } from "./Common";
 import { DegreeGraph } from "./Graphs";
 export function FamilyTeaser() {
   const link = useLink(),
+    ph = useEdition() === "latin",
     [one, two, three] = graph.counts;
   return (
     <section id="family" className="family-teaser family-section">
@@ -15,10 +16,15 @@ export function FamilyTeaser() {
           title="The lenders are only half the family"
         />
         <p className="t-en-lead text-ink-2">
-          The six colours on the map are Bangla’s first-degree connections:
-          languages that lent it words. Bangla also has five sisters from the
-          same Magadhan root, and through them it is related to languages it
-          never borrowed from.
+          The map above shows where borrowed words came from. Explore Bangla’s
+          sister languages below, or compare{" "}
+          <a
+            className="underline"
+            href={link("family/cousins/rohingya/#comparison")}
+          >
+            Chatgaiya and Rohingya
+          </a>{" "}
+          across the Naf River.
         </p>
         <div className="teaser-names">
           {sisters.map((s) => (
@@ -26,7 +32,7 @@ export function FamilyTeaser() {
               <span className="t-bn-title">
                 <Native id={s.id} paired={false} />
               </span>
-              <span className="meta">{s.name.toLowerCase()}</span>
+              <span className="meta">{sisterCaption(s, ph).toLowerCase()}</span>
             </a>
           ))}
         </div>

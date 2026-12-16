@@ -86,6 +86,13 @@ check(
   sisters.length === network.nodes.filter((n) => n.group === "sister").length,
   "Missing sister page",
 );
+for (const [i, s] of sisters.entries()) {
+  check(
+    s.prev === sisters.at(i - 1)?.id &&
+      s.next === sisters[(i + 1) % sisters.length].id,
+    "Broken sister paging " + s.id,
+  );
+}
 const cousins = files("cousins").map((file) => {
   const c = cousinSchema.parse(read(file));
   checkRefs(c);
@@ -93,6 +100,16 @@ const cousins = files("cousins").map((file) => {
     file === "cousins/" + c.id && graph.node(c.id).group === "cousin",
     "Bad cousin " + file,
   );
+  if (c.comparison) {
+    const { with: parentId } = c.comparison;
+    const parent = sisters.find((s) => s.id === parentId);
+    check(
+      parent?.connections.includes(c.id) &&
+        graph.parents(c.id).includes(c.comparison.with),
+      "Comparison needs a direct sister connection " + file,
+    );
+    for (const [, , sources] of c.comparison.notes) checkRefs({ sources });
+  }
   if (c.path)
     check(
       c.path.join("/") === graph.shortestPath(c.id).join("/"),

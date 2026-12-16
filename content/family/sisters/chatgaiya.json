@@ -1,0 +1,512 @@
+{
+ "id": "chatgaiya",
+ "name": "Chatgaiya",
+ "aka": "Chittagonian",
+ "native": {
+  "text": "চাটগাঁইয়া",
+  "script": "Beng"
+ },
+ "iso": "ctg",
+ "ipa": null,
+ "region": "Chattogram and Cox’s Bazar, Bangladesh",
+ "scripts": "Bengali and Latin",
+ "closeness": {
+  "phrase": "Spoken Chatgaiya can be hard for a standard Bangla speaker to follow.",
+  "source": "ctg-hoque"
+ },
+ "standfirst": "In Chatgaiya, a nasal vowel can turn ar (“and”) into ãr (“my”). Further south, around Cox’s Bazar, you’ll hear words shared with Rohingya.",
+ "callout": [
+  "A language or a dialect?",
+  "People in Bangladesh often describe Chatgaiya as a regional variety of Bangla. Glottolog lists it separately as Chittagonian. We give it a sister page here so you can compare the two.",
+  [
+   "ctg-glotto",
+   "ctg-hoque",
+   "twb-regions"
+  ]
+ ],
+ "mutual": [
+  "persian"
+ ],
+ "alike": [
+  [
+   "The verb can come last",
+   "In both languages, you can name the person first, the object next and the action last.",
+   [
+    "ctg-hoque",
+    "ctg-grammar"
+   ]
+  ],
+  [
+   "A familiar question",
+   "Listen for nam ki at the end of the question “What’s your name?” You’ll hear those two words in both languages.",
+   [
+    "ctg-hoque"
+   ]
+  ],
+  [
+   "Counting together",
+   "The education guide records ek and dui for one and two in both Bangla and Chatgaiya.",
+   [
+    "twb-education"
+   ]
+  ]
+ ],
+ "different": [
+  [
+   "Where the negative goes",
+   "For “I don’t go”, compare Bangla [[আমি যাই না|ami jai na]] with Chatgaiya [[আই ন যাই|ai no jai]]. The negative moves from after the verb to before it.",
+   [
+    "ctg-grammar"
+   ]
+  ],
+  [
+   "A change of sound",
+   "Listen to how the word for food begins. Standard Bangla starts with a k followed by a puff of air. In the Chatgaiya form xabar, air flows continuously, as in the ch of German Bach.",
+   [
+    "ctg-hoque"
+   ]
+  ],
+  [
+   "More than one local form",
+   "A standard Bangla speaker might say [[সাথে|shathe]] for “with”. The Kothon collection records several Chatgaiya forms, including [[অতে|ote]] and [[লগে|loge]].",
+   [
+    "ctg-kothon"
+   ]
+  ]
+ ],
+ "script": {
+  "pairs": [
+   [
+    "I",
+    "আমি",
+    "আঁই"
+   ],
+   [
+    "my",
+    "আমার",
+    "আঁর"
+   ]
+  ],
+  "note": "Chatgaiya speakers sometimes use Bengali letters. In the examples, look for the crescent and dot above the first letter in the Chatgaiya forms. It marks a nasal vowel, written with a tilde in ãi and ãr.",
+  "sources": [
+   "ctg-hoque",
+   "ctg-phrasebook",
+   "ctg-grammar"
+  ]
+ },
+ "words": [
+  [
+   "নাম",
+   "nam",
+   "name",
+   "নাম",
+   "nam",
+   "",
+   [
+    "ctg-hoque"
+   ]
+  ],
+  [
+   "কী",
+   "ki",
+   "what",
+   "কী",
+   "ki",
+   "",
+   [
+    "ctg-hoque"
+   ]
+  ],
+  [
+   "আর",
+   "ar",
+   "and",
+   "আর",
+   "ar",
+   "",
+   [
+    "ctg-hoque",
+    "ctg-phrasebook"
+   ],
+   "In Chatgaiya, adding a nasal sound changes the meaning to “my”."
+  ],
+  [
+   "তুই",
+   "tui",
+   "you, intimate",
+   "তুই",
+   "tui",
+   "",
+   [
+    "ctg-hoque"
+   ],
+   "Hoque records this form between people who are close."
+  ]
+ ],
+ "connections": [
+  "rohingya"
+ ],
+ "beyond": {},
+ "sources": [
+  "ctg-glotto",
+  "ctg-hoque",
+  "ctg-phrasebook",
+  "twb-regions",
+  "bank-editorial"
+ ],
+ "cheatsheet": {
+  "panels": [
+   {
+    "kind": "facts",
+    "title": "quick facts",
+    "sources": [
+     "ctg-glotto",
+     "twb-regions",
+     "ctg-phrasebook"
+    ],
+    "rows": [
+     {
+      "label": "Also known as",
+      "value": "Chittagonian or Chatgaya",
+      "source": "ctg-glotto"
+     },
+     {
+      "label": "Region",
+      "value": "Chattogram and Cox’s Bazar in southeastern Bangladesh",
+      "source": "twb-regions"
+     },
+     {
+      "label": "Writing",
+      "value": "Bengali script and Latin transcriptions",
+      "source": "ctg-phrasebook"
+     },
+     {
+      "label": "Related language",
+      "value": "Rohingya, especially close to varieties spoken in the south",
+      "source": "twb-regions"
+     }
+    ]
+   },
+   {
+    "kind": "rules",
+    "title": "reading the sounds",
+    "sources": [
+     "ctg-hoque",
+     "ctg-phrasebook"
+    ],
+    "rules": [
+     {
+      "rule": "A mark above the vowel",
+      "detail": "Compare [[আর|ar]] (“and”) with [[আঁর|ãr]] (“my”). The second vowel lets air through the nose."
+     },
+     {
+      "rule": "Two ways to write one sound",
+      "detail": "Hoque writes ãi for “I”. The phrasebook writes añi for the same word. Both show that the vowel is nasal."
+     }
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "questions and replies",
+    "sources": [
+     "ctg-hoque",
+     "ctg-phrasebook"
+    ],
+    "rows": [
+     {
+      "en": "How are you?",
+      "bangla": {
+       "text": "তুমি কেমন আছ?",
+       "latin": "tumi kemon achho?"
+      },
+      "sister": {
+       "text": "তুঁই কেন আছো?",
+       "latin": "Tũi ken aso?"
+      }
+     },
+     {
+      "en": "I’m fine",
+      "bangla": {
+       "text": "আমি ভালো আছি।",
+       "latin": "ami bhalo achhi."
+      },
+      "sister": {
+       "text": "আঁই গম আছি।",
+       "latin": "Ãi gom asi."
+      }
+     },
+     {
+      "en": "Where are you?",
+      "bangla": {
+       "text": "তুমি কোথায়?",
+       "latin": "tumi kothay?"
+      },
+      "sister": {
+       "text": "তুঁই হন্ডে?",
+       "latin": "Tũi honde?"
+      }
+     },
+     {
+      "en": "What’s your name?",
+      "bangla": {
+       "text": "তোমার নাম কী?",
+       "latin": "tomar nam ki?"
+      },
+      "sister": {
+       "text": "তোঁয়ার নাম কী?",
+       "latin": "Tõar nam ki?"
+      }
+     },
+     {
+      "en": "My name is …",
+      "bangla": {
+       "text": "আমার নাম …",
+       "latin": "amar nam …"
+      },
+      "sister": {
+       "text": "আঁর নাম …",
+       "latin": "Ãr nam …"
+      }
+     }
+    ],
+    "note": "The Latin spellings here follow Hoque’s use of a tilde for nasal vowels."
+   },
+   {
+    "kind": "numbers",
+    "title": "numbers 1–10",
+    "sources": [
+     "twb-education"
+    ],
+    "rows": [
+     {
+      "n": 1,
+      "sister": {
+       "latin": "ek"
+      }
+     },
+     {
+      "n": 2,
+      "sister": {
+       "latin": "dui"
+      }
+     },
+     {
+      "n": 3,
+      "sister": {
+       "latin": "theen"
+      }
+     },
+     {
+      "n": 4,
+      "sister": {
+       "latin": "sair"
+      }
+     },
+     {
+      "n": 5,
+      "sister": {
+       "latin": "fās"
+      }
+     },
+     {
+      "n": 6,
+      "sister": {
+       "latin": "so"
+      }
+     },
+     {
+      "n": 7,
+      "sister": {
+       "latin": "shaat"
+      }
+     },
+     {
+      "n": 8,
+      "sister": {
+       "latin": "aashto"
+      }
+     },
+     {
+      "n": 9,
+      "sister": {
+       "latin": "no"
+      }
+     },
+     {
+      "n": 10,
+      "sister": {
+       "latin": "dosh"
+      }
+     }
+    ],
+    "note": "Spellings follow the field guide on page 4. The Bangla column uses the atlas’s usual spelling."
+   },
+   {
+    "kind": "pronouns",
+    "title": "pronouns",
+    "sources": [
+     "ctg-hoque",
+     "ctg-phrasebook"
+    ],
+    "rows": [
+     {
+      "en": "I",
+      "sister": {
+       "text": "আঁই",
+       "latin": "ãi"
+      }
+     },
+     {
+      "en": "you",
+      "sister": {
+       "text": "তুঁই",
+       "latin": "tũi"
+      }
+     },
+     {
+      "en": "you, polite",
+      "sister": {
+       "text": "অনে",
+       "latin": "ône"
+      }
+     },
+     {
+      "en": "he, she",
+      "sister": {
+       "latin": "ité, ití"
+      }
+     }
+    ],
+    "note": "The phrasebook uses ité for “he” and ití for “she”. Forms of address vary with familiarity."
+   },
+   {
+    "kind": "rules",
+    "title": "verbs and negatives",
+    "sources": [
+     "ctg-grammar",
+     "ctg-phrasebook",
+     "ctg-hoque"
+    ],
+    "rules": [
+     {
+      "rule": "Find the verb",
+      "detail": "In the phrase añi bát hài (“I eat rice”), hài is the verb. It comes last."
+     },
+     {
+      "rule": "Listen just before it",
+      "detail": "In [[আই ন যাই|ai no jai]] (“I don’t go”), the short negative [[ন|no]] comes right before [[যাই|jai]] (“go”)."
+     }
+    ]
+   },
+   {
+    "kind": "vocab",
+    "title": "everyday words",
+    "sources": [
+     "ctg-kothon",
+     "ctg-hoque",
+     "ctg-phrasebook"
+    ],
+    "rows": [
+     {
+      "en": "girl",
+      "bangla": {
+       "text": "মেয়ে",
+       "latin": "meye"
+      },
+      "sister": {
+       "text": "মাইয়া",
+       "latin": "maiya"
+      }
+     },
+     {
+      "en": "pond",
+      "bangla": {
+       "text": "পুকুর",
+       "latin": "pukur"
+      },
+      "sister": {
+       "text": "পইর",
+       "latin": "poir"
+      }
+     },
+     {
+      "en": "with",
+      "bangla": {
+       "text": "সাথে",
+       "latin": "shathe"
+      },
+      "sister": {
+       "text": "লগে",
+       "latin": "loge"
+      }
+     },
+     {
+      "en": "I did",
+      "bangla": {
+       "text": "করেছিলাম",
+       "latin": "korechhilam"
+      },
+      "sister": {
+       "text": "গইরলাম",
+       "latin": "goirlam"
+      }
+     },
+     {
+      "en": "my",
+      "bangla": {
+       "text": "আমার",
+       "latin": "amar"
+      },
+      "sister": {
+       "text": "আঁর",
+       "latin": "ãr"
+      }
+     },
+     {
+      "en": "where",
+      "bangla": {
+       "text": "কোথায়",
+       "latin": "kothay"
+      },
+      "sister": {
+       "text": "হন্ডে",
+       "latin": "honde"
+      }
+     },
+     {
+      "en": "good",
+      "bangla": {
+       "text": "ভালো",
+       "latin": "bhalo"
+      },
+      "sister": {
+       "text": "গম",
+       "latin": "gom"
+      }
+     },
+     {
+      "en": "how",
+      "bangla": {
+       "text": "কেমন",
+       "latin": "kemon"
+      },
+      "sister": {
+       "text": "কেন",
+       "latin": "ken"
+      }
+     }
+    ],
+    "note": "The first four examples come from Kothon, table 7. Each is one of several recorded forms. Latin spellings in this list are reading aids."
+   }
+  ],
+  "letters": {
+   "mode": "same",
+   "rule": "Show the shared Bengali script with the nasal vowel examples from Hoque."
+  },
+  "gaps": []
+ },
+ "order": 6,
+ "prev": "odia",
+ "next": "assamese",
+ "_status": "sourced"
+}

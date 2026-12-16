@@ -1,5 +1,12 @@
 import { it, expect } from "vitest";
-import { graph, sisters, profile, cousinNodes } from "../family-data";
+import {
+  graph,
+  sisters,
+  profile,
+  cousinNodes,
+  matchesLanguage,
+  sources,
+} from "../family-data";
 import { buildGraph, degrees } from "../family";
 import { networkSchema, cousinSchema, sisterSchema } from "../family-schema";
 import { letters, placement, hasRows, priority } from "../learning";
@@ -7,7 +14,7 @@ import { entries, groups } from "../bank";
 import raw from "../../../../content/family/network.json";
 import { scriptRuns } from "../script-runs";
 it("calculates undirected distances and the path to Shan", () => {
-  expect(graph.counts).toEqual([26, 14, 5]);
+  expect(graph.counts).toEqual([27, 15, 5]);
   expect(graph.shortestPath("shan")).toEqual([
     "bangla",
     "assamese",
@@ -19,7 +26,35 @@ it("calculates undirected distances and the path to Shan", () => {
   expect(graph.alsoThrough("shan")).toEqual({ "tai-ahom": ["khamti"] });
   expect(graph.node("persian").entries).toEqual(groups.persian.length);
   expect(graph.node("fa-hindi").degree).toBe(1);
-  expect(degrees(graph.edges).size).toBe(46);
+  expect(degrees(graph.edges).size).toBe(48);
+});
+it("connects Chatgaiya and Rohingya with a cited comparison in both directions", () => {
+  const s = sisters.find((s) => s.id === "chatgaiya")!;
+  expect(sisters).toHaveLength(6);
+  expect(s.connections).toContain("rohingya");
+  expect(graph.shortestPath("rohingya")).toEqual([
+    "bangla",
+    "chatgaiya",
+    "rohingya",
+  ]);
+  expect(graph.mutuals(s.id)).toContain("persian");
+  expect(s.closeness.source).not.toBe("brief");
+  for (const name of ["Chatgaiya", "চাটগাঁইয়া", "Chittagonian", "ctg"])
+    expect(matchesLanguage(graph.node(s.id), name)).toBe(true);
+  const cousin = profile("rohingya")!;
+  expect(cousin.comparison?.with).toBe(s.id);
+  expect(cousin.comparison?.rows).toHaveLength(3);
+  for (const refs of [
+    cousin.comparison!.sources,
+    ...cousin.comparison!.notes.map((n) => n[2]),
+  ])
+    for (const ref of refs) expect(sources[ref].url).toMatch(/^https:/);
+  for (const page of [s, cousin]) {
+    const panel = page.cheatsheet.panels.find((p) => p.kind === "numbers");
+    expect(panel?.rows.map((row) => row.n)).toEqual([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
+    ]);
+  }
 });
 it("derives lenders from the current bank even with stale snapshot degrees", () => {
   const net = networkSchema.parse(raw);
@@ -28,7 +63,7 @@ it("derives lenders from the current bank even with stale snapshot degrees", () 
     entries: [...entries, { origin: { languages: ["Fixture"] } }],
   });
   expect(g.node("assamese").degree).toBe(1);
-  expect(g.counts).toEqual([27, 14, 5]);
+  expect(g.counts).toEqual([28, 15, 5]);
   expect(g.shortestPath("fa-fixture")).toEqual(["bangla", "fa-fixture"]);
   expect(g.edge("fa-fixture", "bangla").sources).toEqual(["bank"]);
 });
@@ -52,7 +87,7 @@ it("breaks equal paths by family, contact, borrowing, then node order", () => {
   );
 });
 it("validates all profile schemas and rejects a missing row source", () => {
-  expect(cousinNodes).toHaveLength(19);
+  expect(cousinNodes).toHaveLength(20);
   for (const n of cousinNodes)
     expect(cousinSchema.safeParse(profile(n.id)).success).toBe(true);
   for (const s of sisters) expect(sisterSchema.safeParse(s).success).toBe(true);

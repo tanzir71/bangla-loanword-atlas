@@ -55,6 +55,15 @@
    "page": "/family/odia"
   },
   {
+   "id": "chatgaiya",
+   "label": "Chatgaiya",
+   "degree": 1,
+   "group": "sister",
+   "native": "চাটগাঁইয়া",
+   "nativeScript": "Beng",
+   "page": "/family/chatgaiya"
+  },
+  {
    "id": "persian",
    "label": "Persian",
    "degree": 1,
@@ -390,6 +399,15 @@
    "group": "cousin",
    "via": "odia",
    "family_name": "Dravidian"
+  },
+  {
+   "id": "rohingya",
+   "label": "Rohingya",
+   "degree": 2,
+   "group": "cousin",
+   "via": "chatgaiya",
+   "family_name": "Eastern Indo-Aryan",
+   "page": "/family/cousins/rohingya"
   }
  ],
  "edges": [
@@ -852,6 +870,36 @@
    "sources": [
     "odtel"
    ]
+  },
+  {
+   "source": "bangla",
+   "target": "chatgaiya",
+   "kind": "family",
+   "evidence": "Chatgaiya, also called Chittagonian, is closely related to Bangla. The two share much of their grammar, but their sound systems differ.",
+   "sources": [
+    "ctg-hoque",
+    "ctg-glotto"
+   ]
+  },
+  {
+   "source": "chatgaiya",
+   "target": "rohingya",
+   "kind": "family",
+   "evidence": "Rohingya is closely related to Chatgaiya. Speakers around Cox’s Bazar and Teknaf share more words and pronunciations with Rohingya speakers than those in northern Chattogram do.",
+   "sources": [
+    "twb-regions",
+    "unicef-cxb"
+   ]
+  },
+  {
+   "source": "persian",
+   "target": "chatgaiya",
+   "kind": "borrowing",
+   "evidence": "Hoque traces the Chatgaiya word doboz, meaning “strong”, to Persian.",
+   "sources": [
+    "ctg-hoque"
+   ],
+   "mutual": true
   }
  ],
  "layout": {
@@ -1057,6 +1105,14 @@
    "fa": [
     379.0,
     286.4
+   ],
+   "chatgaiya": [
+    489,
+    576.8
+   ],
+   "rohingya": [
+    523.3,
+    704.3
    ]
   }
  }

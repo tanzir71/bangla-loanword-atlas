@@ -5,7 +5,12 @@ import { Footer } from "../sections/atlas/End";
 import "../sections/atlas/wall.css";
 import { Chip, SectionHead } from "../ui/Library";
 import { useEdition, useLink } from "../ui/Edition";
-import { graph, profile, nativeLatin } from "../../lib/family-data";
+import {
+  graph,
+  profile,
+  nativeLatin,
+  sisterCaption,
+} from "../../lib/family-data";
 import { destination, ordinal } from "../../lib/family";
 import type { Sister } from "../../lib/family-schema";
 import { hasRows } from "../../lib/learning";
@@ -22,6 +27,7 @@ import { Rating } from "./Hub";
 import { Relationships } from "./Profiles";
 import { EgoGraph } from "./Graphs";
 import { Cheatsheet, CheatPanel, Form } from "./Cheatsheet";
+import { Comparison, comparisonSources } from "./Comparison";
 import "./pages.css";
 
 function Shell({ id, children }: { id: string; children: ReactNode }) {
@@ -87,6 +93,8 @@ const glyphs: Record<string, string> = {
 function Scripts({ s }: { s: Sister }) {
   const ph = useEdition() === "latin";
   const banglaKeys: Record<string, string> = {
+    আমি: "ami",
+    আমার: "amar",
     র: "r",
     ক্ষ: "kṣa",
     বাজার: "bajar",
@@ -94,6 +102,8 @@ function Scripts({ s }: { s: Sister }) {
     পানি: "pani",
   };
   const sisterKeys: Record<string, string> = {
+    আঁই: "ãi",
+    আঁর: "ãr",
     ৰ: "r",
     ৱ: "wa",
     ক্ষ: "kṣa",
@@ -235,9 +245,18 @@ export function SisterPage({ sister: s }: { sister: Sister }) {
   const link = useLink(),
     ph = useEdition() === "latin",
     previous = graph.node(s.prev),
-    next = graph.node(s.next);
+    next = graph.node(s.next),
+    related = s.connections
+      .map(profile)
+      .filter((c) => c?.comparison?.with === s.id),
+    otherConnections = s.connections.filter(
+      (id) => !related.some((c) => c?.id === id),
+    );
   const refs = [
     ...s.sources,
+    ...s.script.sources,
+    ...related.flatMap(comparisonSources),
+    ...("levels" in s.closeness ? [] : [s.closeness.source]),
     "unicode-indic",
     ...(s.id === "sylheti" ? ["unicode-nagri"] : []),
     ...s.words.flatMap((w) => w[6]),
@@ -270,16 +289,30 @@ export function SisterPage({ sister: s }: { sister: Sister }) {
             )}
           </h1>
           <div className="family-row name-line">
-            <h2 className="t-en-display">{s.name}</h2>
+            <h2 className="t-en-display">{sisterCaption(s, ph)}</h2>
             {s.ipa && <span className="ipa">{s.ipa}</span>}
             {s.native.bn && (
               <span>
                 <ScriptText text={ph ? nativeLatin[s.id] : s.native.bn} />
               </span>
             )}
-            {s.aka && <span className="meta">{s.aka}</span>}
+            {s.aka && s.aka !== sisterCaption(s, ph) && (
+              <span className="meta">{s.aka}</span>
+            )}
           </div>
           <p className="t-en-lead text-ink-2">{s.standfirst}</p>
+          {related.map(
+            (c) =>
+              c && (
+                <a
+                  key={c.id}
+                  className="t-en-label"
+                  href={"#comparison-" + c.id}
+                >
+                  Compare with {graph.node(c.id).label} ↓
+                </a>
+              ),
+          )}
           {s.callout && (
             <div className="family-box">
               <h3 className="t-en-h3">{s.callout[0]}</h3>
@@ -291,7 +324,17 @@ export function SisterPage({ sister: s }: { sister: Sister }) {
             {[
               ["spoken in", s.region],
               ["written in", s.scripts],
-              ["closeness · editorial", <Rating key="rating" sister={s} />],
+              [
+                "levels" in s.closeness
+                  ? "closeness · editorial"
+                  : "spoken comprehension",
+                <div key="rating">
+                  <Rating sister={s} />
+                  {!("levels" in s.closeness) && (
+                    <Citations ids={[s.closeness.source]} />
+                  )}
+                </div>,
+              ],
             ].map(([label, value]) => (
               <div key={String(label)}>
                 <dt className="t-mono-small text-ink-3">{label}</dt>
@@ -306,23 +349,26 @@ export function SisterPage({ sister: s }: { sister: Sister }) {
       <Differences s={s} />
       <Scripts s={s} />
       <Shared s={s} />
-      <section className="family-section">
-        <SectionHead
-          eyebrow={"04 · through " + s.name}
-          title={"Through " + s.name}
-        />
-        {s.connections.length ? (
-          <div className="through-grid">
-            {s.connections.map((id) => (
-              <ThroughCard key={id} id={id} parent={s.id} />
-            ))}
-          </div>
-        ) : (
-          <div className="family-box well">
-            No cousins mapped through {s.name} yet.
-          </div>
-        )}
-      </section>
+      {related.map((c) => c && <Comparison key={c.id} c={c} fromSister />)}
+      {(otherConnections.length > 0 || !related.length) && (
+        <section className="family-section">
+          <SectionHead
+            eyebrow={"04 · through " + s.name}
+            title={"Through " + s.name}
+          />
+          {otherConnections.length ? (
+            <div className="through-grid">
+              {otherConnections.map((id) => (
+                <ThroughCard key={id} id={id} parent={s.id} />
+              ))}
+            </div>
+          ) : (
+            <div className="family-box well">
+              No cousins mapped through {s.name} yet.
+            </div>
+          )}
+        </section>
+      )}
       <SourceList ids={refs} number="05 · " />
       <nav className="sister-paging" aria-label="Sister languages">
         <a href={link(destination(previous))}>← {previous.label}</a>
@@ -349,6 +395,7 @@ export function CousinPage({ id }: { id: string }) {
       : ["quick facts", "numbers", "pronouns", "survival phrases"];
   const refs = [
     ...(c?.sources ?? []),
+    ...comparisonSources(c),
     ...panels.flatMap((p) => p.sources),
     ...path.slice(1).flatMap((x, i) => graph.edge(path[i], x).sources),
     ...siblings.flatMap((x) => graph.edge(parent, x).sources),
@@ -373,7 +420,7 @@ export function CousinPage({ id }: { id: string }) {
           )}
           <div className="family-row name-line">
             <h1 className="t-en-display">{n.label}</h1>
-            {c?.native && (
+            {c?.native && c.native.text !== c.native.latin && (
               <span className="meta">
                 {c.native.latin} · “{c.native.gloss}”
               </span>
@@ -383,17 +430,27 @@ export function CousinPage({ id }: { id: string }) {
             <ScriptText text={c?.standfirst ?? edge.evidence} />
           </p>
           <p className="meta">{c?.family ?? n.family_name}</p>
+          {c?.comparison && (
+            <a href="#comparison" className="t-en-label">
+              Compare with {graph.node(c.comparison.with).label} ↓
+            </a>
+          )}
         </div>
         <div className="family-box">
           <Relationships id={id} />
         </div>
       </header>
+      {c?.comparison && <Comparison c={c} />}
       <section className="family-section">
         <SectionHead eyebrow="cheatsheet" title={n.label + " at a glance"} />
-        <div className="through-grid">
-          {panels.filter(hasRows).map((p) => (
-            <CheatPanel key={p.title} panel={p} name={n.label} />
-          ))}
+        <div className={c?.comparison ? "family-pairs" : "through-grid"}>
+          {panels
+            .filter(
+              (p) => hasRows(p) && !(c?.comparison && p.kind === "numbers"),
+            )
+            .map((p) => (
+              <CheatPanel key={p.title} panel={p} name={n.label} />
+            ))}
           {gaps.length > 0 && (
             <div className="family-box">
               <GapRow gaps={gaps} />

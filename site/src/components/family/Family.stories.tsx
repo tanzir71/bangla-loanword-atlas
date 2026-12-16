@@ -128,4 +128,8 @@ export const Connections = () => <List select={() => {}} />;
 export const FamilyTeaser = () => <Teaser />;
 export const NetworkHub = () => <Hub />;
 export const SisterPage = () => <Compare sister={as} />;
+export const Chatgaiya = () => (
+  <Compare sister={sisters.find((s) => s.id === "chatgaiya")!} />
+);
+export const Rohingya = () => <Relative id="rohingya" />;
 export const CousinPage = () => <Relative id="shan" />;
